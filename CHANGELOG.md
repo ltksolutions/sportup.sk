@@ -6,6 +6,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Added
 
+- **Externé zdroje** (`docs/zdroje/`) — stratégia Európskej komisie *Reinforcing the European Sport Model* (november 2026, CC BY 4.0) s README a odkazom na článok SOŠV; pre SportUp kľúčové akcie 8 (národné Data Hubs pre šport a pohyb) a 9 (Koalícia pre investície do športu).
 **Marketingová kampaň pre sociálne siete (`marketing/social/`)**
 
 - **Dvojdielna štruktúra komunikácie** — Časť 1 „čo prinesie dobrý informačný systém pre šport a cestovný ruch celej spoločnosti" (podklad `website/portal.html`), Časť 2 „reálne použitia v praxi pre všetky typy osôb a organizácií" (podklad `website/priklady.html`). Formát: obrázkové carousely.
