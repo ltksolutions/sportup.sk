@@ -79,3 +79,11 @@ SPDX-License-Identifier = "EUPL-1.2"
 # precedence = "aggregate"
 # SPDX-FileCopyrightText = "© Linotype GmbH"
 # SPDX-License-Identifier = "LicenseRef-Helvetica-Commercial"
+
+# ─── Externé zdroje tretích strán (docs/zdroje/eu/) ───
+# Dokumenty Európskej komisie; posledná zhodná anotácia má prednosť.
+[[annotations]]
+path = "docs/zdroje/eu/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 European Union"
+SPDX-License-Identifier = "CC-BY-4.0"
