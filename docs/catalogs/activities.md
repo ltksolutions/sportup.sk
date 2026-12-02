@@ -2,7 +2,7 @@
 
 > Aktivita je **merná jednotka** SportUp.sk. Nemeriame len, kto je registrovaný, ale ako často sa ľudia skutočne hýbu a ako sa využívajú športoviská. Použité v `Activity.activity_type`.
 
-**15 typov v 8 skupinách.** Zoznam je zhodný s [activity.sportup.sk](https://activity.sportup.sk/aktivity) (rozhodnutia: ADR-015 a ADR-016 v repozitári `ltksolutions/activity`, 16. 11. 2026).
+**20 typov v 8 skupinách.** Zoznam je zhodný s [activity.sportup.sk](https://activity.sportup.sk/aktivity) (rozhodnutia: ADR-015 a ADR-016 zo 16. 11. 2026 a ADR-017 z 2. 12. 2026 v repozitári `ltksolutions/activity`).
 
 Nezamieňať s číselníkom [`sport-roles.md`](sport-roles.md): ten obsahuje **druhy športovej činnosti osôb** (roly: tréner, rozhodca, dobrovoľník…), nie typy aktivít.
 
@@ -18,6 +18,7 @@ Udalosť v čase, ktorú zapisuje ten, kto šport organizuje: zväz, klub, škol
 | `sport_code` | šport z [`sports.md`](sports.md) |
 | `participants` | kto, a v akej roli z [`sport-roles.md`](sport-roles.md) |
 | `organizer_id` | kto aktivitu organizuje a zapísal |
+| `recorded_by` | `organizer` (zapísal organizátor cez certifikovanú aplikáciu) alebo `self` (zapísala osoba sama, dobrovoľne); štatistiky ich uvádzajú oddelene |
 
 ## Typy aktivít
 
@@ -26,7 +27,12 @@ Udalosť v čase, ktorú zapisuje ten, kto šport organizuje: zväz, klub, škol
 | `training` | Tréning | Tréning | áno | kondičný, technický, taktický, regeneračný |
 | `camp` | Tábor a sústredenie | Tréning | áno | viacdňový program s ubytovaním a dozorom; pri deťoch safeguarding |
 | `match` | Zápas a pretek | Zápas a pretek | áno | účasť hráča, pretekára alebo člena družstva; zápas či pretek určuje šport |
-| `exercise` | Cvičenie a pohyb | Cvičenie a pohyb | áno | pravidelné aj príležitostné cvičenie mimo súťaží: joga, fitness, beh, turistika; šport pre všetkých |
+| `exercise` | Cvičenie a pohyb | Cvičenie a pohyb | áno | pravidelné aj príležitostné cvičenie mimo súťaží, ktoré zapisuje organizátor: joga, fitness, beh v skupine |
+| `course` | Kurz a lekcia | Cvičenie a pohyb | áno | opakovaná lekcia s lektorom: plávanie, cvičenie seniorov, zdravotné cvičenie |
+| `school_pe` | Školská telesná výchova | Cvičenie a pohyb | áno | hodina telesnej výchovy; zapisuje škola, pre štát len súhrnné počty |
+| `public_event` | Podujatie pre verejnosť | Cvičenie a pohyb | áno | nesúťažné podujatie: beh pre všetkých, cyklojazda, slet, Európsky týždeň športu |
+| `hiking` | Turistika | Cvičenie a pohyb | áno | turistika, cykloturistika, pohyb v prírode – s oddielom aj individuálne |
+| `self_tracked` | Vlastný záznam | Cvičenie a pohyb | áno | beh, bicykel, chôdza, aktívna doprava z aplikácie alebo hodiniek; **len dobrovoľne**, dá sa vypnúť a zmazať |
 | `referee` | Rozhodca | Rozhodovanie a kontrola | áno | rozhodovanie zápasu alebo preteku |
 | `delegate` | Delegát | Rozhodovanie a kontrola | nie | práca delegáta zápasu vrátane hodnotenia rozhodcu |
 | `doping_control` | Antidopingová kontrola | Rozhodovanie a kontrola | nie | priebeh a výsledok kontroly; **citlivé**, bez zdravotných údajov |
@@ -40,6 +46,19 @@ Udalosť v čase, ktorú zapisuje ten, kto šport organizuje: zväz, klub, škol
 | `fans` | Fanúšikovia | Podpora a fanúšikovia | nie | návšteva podujatia, hlasovanie, kvíz |
 
 **Skupina** slúži na štatistiky a výstupy pre štát a samosprávu. Meriame **všetky** aktivity v športe. **Pohybové** aktivity sú v dátach oddeliteľné, aby sa z nich dali počítať štatistiky pohybu populácie a pravidelnosti.
+
+## Šport pre všetkých: kto organizuje a kto zapisuje
+
+Šesť typov skupiny Cvičenie a pohyb pokrýva šport pre všetkých. Európska komisia v stratégii *Reinforcing the European Sport Model* (2026) uznáva aj neformálny a digitálne podporovaný pohyb a navrhuje národné dátové huby pre šport a pohyb ([`docs/zdroje/`](../zdroje/README.md)).
+
+| Aktivita | Typický organizátor | Kto zapisuje |
+|---|---|---|
+| pravidelné cvičenie, kurzy | telovýchovné jednoty, sokolské a orolské jednoty, asociácie športu pre všetkých, kluby, fitness centrá | organizátor cez svoju aplikáciu |
+| školská telesná výchova a krúžky | školy, školské športové asociácie | škola cez školský systém |
+| podujatia pre verejnosť | obce a mestá, spolky, kluby, usporiadatelia | usporiadateľ |
+| turistika a pohyb v prírode | turistické kluby, oddiely | oddiel alebo osoba sama |
+| firemné pohybové programy | zamestnávatelia, poskytovatelia benefitov | zamestnávateľ alebo poskytovateľ |
+| vlastný pohyb | osoba sama | osoba, dobrovoľne (`self_tracked`) |
 
 ## Pravidelnosť
 

@@ -6,6 +6,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Added
 
+- **Typy aktivít pre šport pre všetkých** (`docs/catalogs/activities.md`, `website/aktivita.html`) — 5 nových pohybových typov `school_pe`, `course`, `public_event`, `hiking`, `self_tracked` (dobrovoľne), pole `recorded_by` a tabuľka, kto šport pre všetkých organizuje a zapisuje; 20 typov v 8 skupinách (ADR-017 v `ltksolutions/activity`).
 - **Externé zdroje** (`docs/zdroje/`) — stratégia Európskej komisie *Reinforcing the European Sport Model* (november 2026, CC BY 4.0) s README a odkazom na článok SOŠV; pre SportUp kľúčové akcie 8 (národné Data Hubs pre šport a pohyb) a 9 (Koalícia pre investície do športu).
 **Marketingová kampaň pre sociálne siete (`marketing/social/`)**
 
