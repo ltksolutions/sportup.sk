@@ -6,6 +6,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Added
 
+- **Osobné aktivity a QR kód na mieste** (`website/aktivita.html`, `website/sportoviska.html`) — dve dobrovoľné cesty: zdieľanie vlastného pohybu a QR kód na športovisku či trase s hodnotením stavu miesta. Návšteva sa započíta do 200 m od súradníc kódu, poloha sa neukladá. Koncepcia, nie fungujúca služba.
 - **Stránka Športoviská** (`website/sportoviska.html`) — návrh národného katalógu športovísk: jeden záznam a jeden identifikátor, kto ho zakladá, otvorené dáta pre šport aj cestovný ruch, prínos a odkaz na ukážku v portáli.
 - **Stránka Financie** (`website/financie.html`) — návrh verejného katalógu investícií a financovania športu v jednej štandardizovanej forme: kto, čo, ako, povinne pri verejných zdrojoch a dobrovoľne pri komerčných.
 - **Trojuholník športoviská · aktivity · financie** — nový komponent `.triad` v `styles.css`, na úvodnej strane a na všetkých troch stránkach. Položky Športoviská a Financie sú v menu všetkých stránok, v `sitemap.xml` a majú vlastné OG obrázky.
@@ -38,6 +39,11 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 - **Číselník rolí premenovaný** — `docs/catalogs/activity-types.md` → `docs/catalogs/sport-roles.md` (obsahuje druhy športovej činnosti osôb, nie typy aktivít); odkazy upravené.
 - **Odhad nákladov v2.0** (`interne/odhad-nakladov/`, mimo verejného repozitára) — kompletne prepracovaný podľa aktuálnej 6-fázovej štruktúry z `ROADMAP.md` (F1–F6) namiesto pôvodného modelu F1–F7. Explicitne zahŕňa produkčnú realizáciu Verejného portálu vo fáze F4 (prototyp `portal.html` ostáva sunk cost v rámci Fázy 0). Nová prácnosť 2 289 MD / 20 mesiacov, CAPEX a TCO prepočítané pre varianty A/B/C. Vytvorené vo formátoch xlsx (plne prepočítateľný model), docx a pptx (prezentácia pre MCRŠ).
 - **REUSE.toml** — doplnené anotácie pre `marketing/**` (CC-BY-4.0) a `marketing/social/tools/**` (EUPL-1.2, override). Lint validovaný.
+
+### Fixed
+
+- **Číselníky – osobné (hobby) aktivity** (`website/ciselniky.html`) — doplnené dobrovoľné zdieľanie pohybu (`self_tracked`, ADR-017) a QR kód na mieste, text je v súlade so stránkou Aktivita.
+- **Kontakt** (`website/kontakt.html`) — odkaz „Postupné budovanie“ vedie na existujúcu kotvu `technologie.html#roadmap`.
 
 ### Notes
 
