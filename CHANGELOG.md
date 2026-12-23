@@ -39,6 +39,11 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 - **Odhad nákladov v2.0** (`interne/odhad-nakladov/`, mimo verejného repozitára) — kompletne prepracovaný podľa aktuálnej 6-fázovej štruktúry z `ROADMAP.md` (F1–F6) namiesto pôvodného modelu F1–F7. Explicitne zahŕňa produkčnú realizáciu Verejného portálu vo fáze F4 (prototyp `portal.html` ostáva sunk cost v rámci Fázy 0). Nová prácnosť 2 289 MD / 20 mesiacov, CAPEX a TCO prepočítané pre varianty A/B/C. Vytvorené vo formátoch xlsx (plne prepočítateľný model), docx a pptx (prezentácia pre MCRŠ).
 - **REUSE.toml** — doplnené anotácie pre `marketing/**` (CC-BY-4.0) a `marketing/social/tools/**` (EUPL-1.2, override). Lint validovaný.
 
+### Fixed
+
+- **Číselníky – hobby aktivity** (`website/ciselniky.html`) — doplnený dobrovoľný vlastný záznam pohybu (`self_tracked`), text je v súlade so stránkou Aktivita a ADR-017.
+- **Kontakt** (`website/kontakt.html`) — odkaz „Postupné budovanie“ vedie na existujúcu kotvu `technologie.html#roadmap`.
+
 ### Notes
 
 - Marketingové materiály sú vo verziovaní, ale **nie sú deployované** — `vercel.json` publikuje len adresár `website/`.
