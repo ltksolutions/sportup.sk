@@ -6,6 +6,9 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Added
 
+- **Stránka Športoviská** (`website/sportoviska.html`) — návrh národného katalógu športovísk: jeden záznam a jeden identifikátor, kto ho zakladá, otvorené dáta pre šport aj cestovný ruch, prínos a odkaz na ukážku v portáli.
+- **Stránka Financie** (`website/financie.html`) — návrh verejného katalógu investícií a financovania športu v jednej štandardizovanej forme: kto, čo, ako, povinne pri verejných zdrojoch a dobrovoľne pri komerčných.
+- **Trojuholník športoviská · aktivity · financie** — nový komponent `.triad` v `styles.css`, na úvodnej strane a na všetkých troch stránkach. Položky Športoviská a Financie sú v menu všetkých stránok, v `sitemap.xml` a majú vlastné OG obrázky.
 - **Typy aktivít pre šport pre všetkých** (`docs/catalogs/activities.md`, `website/aktivita.html`) — 5 nových pohybových typov `school_pe`, `course`, `public_event`, `hiking`, `self_tracked` (dobrovoľne), pole `recorded_by` a tabuľka, kto šport pre všetkých organizuje a zapisuje; 20 typov v 8 skupinách (ADR-017 v `ltksolutions/activity`).
 - **Externé zdroje** (`docs/zdroje/`) — stratégia Európskej komisie *Reinforcing the European Sport Model* (november 2026, CC BY 4.0) s README a odkazom na článok SOŠV; pre SportUp kľúčové akcie 8 (národné Data Hubs pre šport a pohyb) a 9 (Koalícia pre investície do športu).
 **Marketingová kampaň pre sociálne siete (`marketing/social/`)**
@@ -29,6 +32,8 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Changed
 
+- **Aktivita – ochrana údajov** (`website/aktivita.html`, tabuľka subjektov na `index.html`) — štát dostáva záznamy bez mien s kódom osoby (pseudonymizácia, nie anonymizácia), samospráva súhrnné údaje.
+- **Hlavné menu** — zrušený zdedený limit šírky 70 znakov, pre ktorý by dlhšie menu na počítači pretieklo; `404.html` má rovnaké menu ako ostatné stránky.
 - **Open Graph obrázky** — všetkých 8 (`website/og-*.png`, nový `og-aktivita.png`) má správne logo s horami (`SportUp-dark-mountain.svg`, ako v hlavičke webu) namiesto samotného nápisu; hory v pozadí odstránené (podľa DS v2 len v logu). Úvodná strana má v OG nový popis o meraní aktivity. Generuje ich skript `marketing/social/tools/og_images.py` zo šablóny `website/brand/og-source.html`; URL obrázkov majú `?v=20261117`, aby siete načítali nové verzie.
 - **Číselník rolí premenovaný** — `docs/catalogs/activity-types.md` → `docs/catalogs/sport-roles.md` (obsahuje druhy športovej činnosti osôb, nie typy aktivít); odkazy upravené.
 - **Odhad nákladov v2.0** (`interne/odhad-nakladov/`, mimo verejného repozitára) — kompletne prepracovaný podľa aktuálnej 6-fázovej štruktúry z `ROADMAP.md` (F1–F6) namiesto pôvodného modelu F1–F7. Explicitne zahŕňa produkčnú realizáciu Verejného portálu vo fáze F4 (prototyp `portal.html` ostáva sunk cost v rámci Fázy 0). Nová prácnosť 2 289 MD / 20 mesiacov, CAPEX a TCO prepočítané pre varianty A/B/C. Vytvorené vo formátoch xlsx (plne prepočítateľný model), docx a pptx (prezentácia pre MCRŠ).

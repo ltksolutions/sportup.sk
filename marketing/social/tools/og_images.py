@@ -47,6 +47,18 @@ PAGES = {
         lead="Nie počet registrácií, ale ako pravidelne sa ľudia hýbu "
              "a ako sa skutočne využívajú športoviská.",
     ),
+    "sportoviska": dict(
+        eyebrow="SportUp.sk · Športoviská",
+        title="Jedno športovisko, <em>jeden záznam</em>",
+        lead="Návrh národného katalógu športovísk: otvorené dáta "
+             "pre šport aj cestovný ruch.",
+    ),
+    "financie": dict(
+        eyebrow="SportUp.sk · Financie",
+        title="Koľko peňazí je v športe <em>a čo za ne vzniklo</em>",
+        lead="Návrh verejného katalógu investícií a financovania športu "
+             "v jednej spoločnej forme.",
+    ),
     "dokumentacia": dict(
         eyebrow="SportUp.sk · Dokumentácia",
         title="Architektúra, dátový model a <em>technológie</em> otvorene",

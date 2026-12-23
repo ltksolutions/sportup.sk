@@ -149,9 +149,13 @@ section { margin-bottom: 2.5rem; }
   list-style: none;
   align-items: center;
   flex-shrink: 0;
+  /* Zruší všeobecné pravidlo pre ul (70ch), inak menu na počítači pretečie. */
+  max-width: none;
+  margin: 0;
+  padding: 0;
 }
 
-.nav-links li { white-space: nowrap; }
+.nav-links li { white-space: nowrap; margin-bottom: 0; }
 
 .nav-links a {
   color: rgba(255, 255, 255, 0.75);
@@ -755,6 +759,48 @@ section { margin-bottom: 2.5rem; }
 
 .callout.warning { border-left-color: var(--warning); background: var(--warning-soft); }
 .callout.warning h4 { color: var(--warning); }
+
+/* Trojuholník: športoviská · aktivity · financie */
+.triad {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 2rem;
+  align-items: center;
+  background: var(--navy);
+  color: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  margin: 2rem 0;
+}
+.triad-figure { width: 100%; max-width: 360px; height: auto; display: block; margin: 0 auto; }
+.triad-side { text-decoration: none; }
+.triad-line { stroke: var(--white); stroke-width: 6; stroke-linecap: round; transition: stroke 0.15s; }
+.triad-hit { stroke: transparent; stroke-width: 44; }
+.triad-side text { fill: var(--white); font-family: var(--font-sans); font-size: 16px; font-weight: 600; }
+.triad-side:hover .triad-line,
+.triad-side.is-current .triad-line { stroke: var(--blue); }
+.triad-quote { font-size: 1.25rem; line-height: 1.4; font-weight: 700; margin-bottom: 1rem; }
+.triad-note { color: rgba(255, 255, 255, 0.82); }
+.triad-links { list-style: none; padding: 0; margin: 0; max-width: none; }
+.triad-links li { margin: 0; border-top: 1px solid rgba(255, 255, 255, 0.14); }
+.triad-links a {
+  display: flex;
+  align-items: center;
+  column-gap: 0.75rem;
+  min-height: 44px;
+  padding: 0.5rem 0;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.92rem;
+}
+.triad-links strong { color: var(--white); flex: 0 0 6.5rem; }
+.triad-links a:hover strong,
+.triad-links a[aria-current] strong { text-decoration: underline; text-underline-offset: 4px; }
+.triad-links a:focus-visible { outline: 2px solid var(--white); outline-offset: 2px; }
+
+@media (max-width: 700px) {
+  .triad { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; padding: 1.5rem 1.25rem; }
+  .triad-figure { max-width: 300px; }
+}
 
 /* Tables */
 .table-wrap {
