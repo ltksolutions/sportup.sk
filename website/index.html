@@ -84,7 +84,9 @@
     </button>
     <ul class="nav-links">
       <li><a href="index.html">Úvod</a></li>
+      <li><a href="sportoviska.html">Športoviská</a></li>
       <li><a href="aktivita.html">Aktivita</a></li>
+      <li><a href="financie.html">Financie</a></li>
       <li><a href="portal.html">Verejný portál</a></li>
       <li><a href="priklady.html">Príklady</a></li>
       <li><a href="ucely.html">Účely</a></li>
@@ -132,6 +134,28 @@
 </div>
 
 <p><a href="aktivita.html">Ako meriame aktivitu →</a></p>
+</section>
+
+<section id="trojuholnik">
+<span class="section-number">Tri strany jedného celku</span>
+<h2>Kde, koľko ľudí a za koľko</h2>
+<p>Katalóg športovísk ukáže, kde sa dá športovať. Aktivity povedia, koľko ľudí sa hýbe a ako často. Katalóg financií doplní, koľko to stojí a kto to platí.</p>
+<div class="triad">
+<svg class="triad-figure" viewBox="-20 0 360 240" aria-hidden="true" focusable="false">
+<a href="sportoviska.html" class="triad-side" tabindex="-1"><line class="triad-hit" x1="160" y1="24" x2="52" y2="196"/><line class="triad-line" x1="160" y1="24" x2="52" y2="196"/><text x="84" y="104" text-anchor="end">Športoviská</text></a>
+<a href="aktivita.html" class="triad-side" tabindex="-1"><line class="triad-hit" x1="160" y1="24" x2="268" y2="196"/><line class="triad-line" x1="160" y1="24" x2="268" y2="196"/><text x="236" y="104" text-anchor="start">Aktivity</text></a>
+<a href="financie.html" class="triad-side" tabindex="-1"><line class="triad-hit" x1="52" y1="196" x2="268" y2="196"/><line class="triad-line" x1="52" y1="196" x2="268" y2="196"/><text x="160" y="226" text-anchor="middle">Financie</text></a>
+</svg>
+<div class="triad-body">
+<blockquote class="triad-quote">Športoviská, aktivity, financie. Keď chýba jedna strana, trojuholník sa rozpadne.</blockquote>
+<p class="triad-note">Až keď prepojíme športoviská, aktivity a financie, uvidíme, čo verejné peniaze športu naozaj priniesli.</p>
+<ul class="triad-links">
+<li><a href="sportoviska.html"><strong>Športoviská</strong><span>kde sa športuje</span></a></li>
+<li><a href="aktivita.html"><strong>Aktivity</strong><span>koľko ľudí a ako často</span></a></li>
+<li><a href="financie.html"><strong>Financie</strong><span>koľko to stojí a kto to platí</span></a></li>
+</ul>
+</div>
+</div>
 </section>
 
 <section>
@@ -280,7 +304,7 @@
 <tr><td><strong>Klub</strong></td><td>Správa členov, prestupy, prihlášky na súťaže</td><td>CRUD nad vlastnými členmi v rámci pravidiel zväzu</td></tr>
 <tr><td><strong>Obec / mesto</strong></td><td>Vlastné športové programy, správa dotácií, evidencia mládežníckych športovcov</td><td>Dáta v rámci územnej pôsobnosti</td></tr>
 <tr><td><strong>VÚC</strong></td><td>Krajské športové programy, analytika, koordinácia</td><td>Agregované a vlastné dáta v rámci kraja</td></tr>
-<tr><td><strong>Ministerstvo CR a športu SR</strong></td><td>Uznanie športov, dotačná politika, prepojenie so stratégiou cestovného ruchu</td><td>Agregované dáta, dohľad, audit</td></tr>
+<tr><td><strong>Ministerstvo CR a športu SR</strong></td><td>Uznanie športov, dotačná politika, prepojenie so stratégiou cestovného ruchu</td><td>Záznamy o aktivitách bez mien, agregované dáta, dohľad, audit</td></tr>
 <tr><td><strong>Prevádzkovateľ športoviska</strong></td><td>Evidencia športoviska, rezervácie, využívanie</td><td>Vlastné športovisko + jeho využitie</td></tr>
 <tr><td><strong>Komerčný subjekt</strong></td><td>Ubytovanie, doprava, zľavy pre športovcov</td><td>Verifikačné volania — áno/nie, žiadne PII</td></tr>
 <tr><td><strong>Lekár / zdravotník</strong></td><td>Zdravotné prehliadky, anti-doping, úrazy</td><td>Citlivé zdravotné údaje so samostatným scope</td></tr>
