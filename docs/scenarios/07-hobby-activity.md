@@ -1,4 +1,4 @@
-# Scenár 07 — Voľnočasová (hobby) aktivita
+# Scenár 07 — Hobby aktivita
 
 ## Východisko
 

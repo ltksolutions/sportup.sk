@@ -29,7 +29,7 @@ Tu už ide o **konkrétnu aktivitu**, nie šport ako taký. Pozri [`../domain/en
 
 - `oficialne_organizovana` — riadi národný zväz
 - `neoficialne_organizovana` — riadi škola, klub, mesto, obec, VÚC, ministerstvo školstva, CVČ
-- `hobby` — neorganizovaná voľnočasová aktivita
+- `hobby` — neorganizovaná osobná aktivita
 
 ## Schéma záznamu
 

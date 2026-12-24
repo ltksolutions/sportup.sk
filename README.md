@@ -15,7 +15,7 @@
 
 SportUp.sk je koncepčný návrh nového informačného systému športu pre Slovenskú republiku. Cieľom je nahradiť existujúce čiastkové registre jednotným dátovým ekosystémom, ktorý:
 
-- **eviduje všetky osoby v športe** — športovcov (profesionálov, amatérov, voľnočasových), trénerov, rozhodcov, delegátov, lekárov, dobrovoľníkov, organizátorov a ďalších
+- **eviduje všetky osoby v športe** — športovcov (profesionálov, amatérov aj ľudí v športe pre všetkých), trénerov, rozhodcov, delegátov, lekárov, dobrovoľníkov, organizátorov a ďalších
 - **eviduje všetky organizácie** zapojené do športu — zväzy, kluby, mestá a obce, VÚC, školy, akadémie, štátne orgány, komerčné subjekty
 - **eviduje šport a aktivity v dvoch osách** — uznané/neuznané, olympijské/neolympijské, organizované/neorganizované
 - **udržiava verejný register športovísk** — slúži športu aj cestovnému ruchu (v súlade s pôsobnosťou MCRŠ SR)

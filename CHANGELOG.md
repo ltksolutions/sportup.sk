@@ -34,6 +34,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Changed
 
+- **Šport pre všetkých** (`website/ciselniky.html`, `ekosystem.html`, `priklady.html`, `docs/`) — pojem „voľnočasový“ nahradený: rola sa volá „Športovec v športe pre všetkých“ (kód `volnocasovy_sportovec` ostáva), scenár 07 je „Hobby aktivita“.
 - **Aktivita – QR kód** (`website/aktivita.html`) — spresnené: poloha neopustí telefón, vzdialenosť si vypočíta zariadenie.
 - **Aktivita – ochrana údajov** (`website/aktivita.html`, tabuľka subjektov na `index.html`) — štát dostáva záznamy bez mien s kódom osoby (pseudonymizácia, nie anonymizácia), samospráva súhrnné údaje.
 - **Hlavné menu** — zrušený zdedený limit šírky 70 znakov, pre ktorý by dlhšie menu na počítači pretieklo; `404.html` má rovnaké menu ako ostatné stránky.

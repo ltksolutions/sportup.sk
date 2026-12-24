@@ -128,6 +128,8 @@
 
 **Sport** — Druh športu (napr. Futbal, Atletika, Šach). Pozri [`catalogs/sports.md`](catalogs/sports.md).
 
+**Športovec v športe pre všetkých** (`volnocasovy_sportovec`) — Osoba, ktorá vykonáva šport rekreačne, mimo formálnej súťažnej štruktúry. Eviduje sa, ak sa zúčastňuje organizovaných (aj neoficiálne organizovaných) podujatí.
+
 ## T
 
 **TIC** — Turistické informačné centrum.
@@ -143,8 +145,6 @@
 ## V
 
 **Verification status** — Úroveň overenia identity. Hodnoty: `unverified`, `self_declared`, `verified_by_organization`, `verified_by_eid`, `verified_by_rfo`. Niektoré operácie vyžadujú minimálnu úroveň.
-
-**Voľnočasový športovec** — Osoba, ktorá vykonáva šport rekreačne, mimo formálnej súťažnej štruktúry. Eviduje sa, ak sa zúčastňuje organizovaných (aj neoficiálne organizovaných) podujatí.
 
 **VÚC** — Vyšší územný celok. Samosprávny kraj.
 

@@ -6,7 +6,7 @@
 
 SportUp.sk je **centrálny informačný systém športu Slovenskej republiky**. Slúži ako:
 
-1. **Jednotný register osôb v športe** — športovcov všetkých kategórií (profesionálnych, amatérskych, voľnočasových), trénerov, rozhodcov, delegátov, lekárov, dobrovoľníkov a ďalších osôb zapojených do športového ekosystému
+1. **Jednotný register osôb v športe** — športovcov všetkých kategórií (profesionálnych, amatérskych aj v športe pre všetkých), trénerov, rozhodcov, delegátov, lekárov, dobrovoľníkov a ďalších osôb zapojených do športového ekosystému
 2. **Register organizácií** — zväzov, klubov, miest a obcí, VÚC, štátnych orgánov, vzdelávacích inštitúcií a komerčných subjektov
 3. **Katalóg športov a aktivít** — uznané aj neuznané, olympijské aj neolympijské, organizované aj neorganizované
 4. **Verejný register športovísk** — slúži športu aj cestovnému ruchu

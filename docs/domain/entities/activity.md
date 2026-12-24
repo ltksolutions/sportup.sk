@@ -45,7 +45,7 @@ Riadi iný subjekt — škola, klub, mesto, obec, VÚC, ministerstvo školstva, 
 
 ### Hobby (neorganizované)
 
-Voľnočasová aktivita bez organizátora. **Eviduje sa len agregátne, nie personálne.** Je to spôsob, ako zachytiť aktivitu v komunite bez toho, aby sme registrovali konkrétne osoby.
+Osobná aktivita bez organizátora. **Eviduje sa len agregátne, nie personálne.** Je to spôsob, ako zachytiť aktivitu v komunite bez toho, aby sme registrovali konkrétne osoby.
 
 ```json
 {
