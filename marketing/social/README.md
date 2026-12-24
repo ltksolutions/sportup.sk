@@ -75,23 +75,28 @@ Konkrétne scenáre pre všetky typy osôb a organizácií v športe.
 
 ## Vizuálna identita
 
-Podľa [`website/brand/BRAND.md`](../../website/brand/BRAND.md) a Design Manual v2.0:
+Podľa [Design Systemu v2](../../website/brand/design-system/README.md) a
+[`website/brand/BRAND.md`](../../website/brand/BRAND.md):
 
 | Prvok | Hodnota |
 |---|---|
-| Pozadie | Navy `#1A2D47` (akcentové slidy `#132236`) |
-| Akcent, CTA, labely | Blue `#388FC3` |
-| Hlavný text | White `#FFFFFF` |
-| Sekundárny text | `#9AA8B8` |
-| Nadpisy | Poppins Bold |
-| Telo textu | Poppins Regular |
-| Labely, badge | Poppins SemiBold / Bold |
-| Logo | `website/brand/logo/SportUp-dark.png` (wordmark, dark variant) |
+| Pozadie | biela `#FFFFFF`, zvýraznené slidy `#F3F6F9` |
+| Prvý a záverečný slide | Navy `#1A2D47`, text biely, akcent `#7FB8DE` |
+| Hlavný text | Navy `#1A2D47` |
+| Sekundárny text | `#4A5A70` |
+| Akcentový text, labely | `#2A6F9B` |
+| Výplne a grafika | Blue `#388FC3` |
+| Písmo | Inter 400, 600, 700 z `website/fonts/` |
+| Logo | `SportUp-primary.svg` na bielej, `SportUp-dark.svg` na navy |
 
-Farebné akcenty v porovnávacích slidoch: stav *dnes* `#C65A50`, stav *so SportUp* `#6EB282`.
+V porovnávacích slidoch je stav *dnes* na sivej ploche a stav *so SportUp* na svetlomodrej.
 
-Vrstvy športu v diagramoch (`P2`): voľnočasový `#7AB778`, organizovaný `#6DAFE0`,
-elitný `#D65E4E`. Pri zvýraznení jednej vrstvy sa ostatné stlmia.
+Diagramy v `P2` sú mozaika z kruhov: vrcholový a reprezentačný šport `#1A2D47`,
+súťažný šport `#D5DBE3`, šport pre všetkých `#388FC3`. Pri diagrame je vždy text
+a poznámka, že pomer kruhov je ilustračný.
+
+> **Stav:** podľa Design Systemu v2 je pregenerovaný `P2`. Ostatné carousely majú
+> ešte pôvodný tmavý vzhľad s písmom Poppins, pozri `NEXT.md`.
 
 ---
 
@@ -103,10 +108,10 @@ python3 tools/render.py          # všetky carousely, oba formáty + PDF
 python3 tools/render.py P1       # len konkrétny carousel
 ```
 
-**Závislosti:** Python 3, [Pillow](https://pypi.org/project/Pillow/), rodina fontov Poppins.
-Fonty sa hľadajú v `~/Library/Fonts`, `/Library/Fonts`, `/usr/share/fonts/truetype/poppins`
-a `tools/fonts/`. Ak nie sú nainštalované, stiahni TTF z
-[Google Fonts](https://fonts.google.com/specimen/Poppins) do `tools/fonts/`.
+**Závislosti:** Python 3, [Pillow](https://pypi.org/project/Pillow/), Playwright
+a Chrome/Chromium (`pip install pillow playwright; playwright install chromium`).
+Cestu k vlastnému prehliadaču možno zadať v premennej `OG_CHROME`. Písmo a logo sa
+čítajú z `website/`, pripojenie na internet netreba.
 
 ### Export textov do TXT
 
@@ -141,7 +146,8 @@ Skript dĺžku kontroluje sám a upozorní pri prekročení aj pri priblížení
 3. Texty príspevkov ulož do `texty/<ID>-<názov>.md`.
 4. Spusti `python3 tools/render.py <ID>`.
 
-Layout je **auto-fit** — ak sa obsah nezmestí, skript sám zmenšuje veľkosť písma.
+Layout je **auto-fit** — ak sa obsah nezmestí, skript sám zmenšuje veľkosť písma,
+a ak nestačí ani to, skončí chybou.
 Ak je text priveľmi dlhý aj po zmenšení, treba ho skrátiť (karta by nemala
 obsahovať viac než ~5 odsekov).
 
@@ -153,23 +159,23 @@ obsahovať viac než ~5 odsekov).
 |---|---|
 | `slide(path, headline, ...)` | štandardný slide |
 | `slide(..., example=, ex_label=)` | slide s kartou konkrétneho príkladu (odseky oddeľuje `\|`) |
-| `slide(..., badge=)` | modrý badge nad nadpisom |
+| `slide(..., badge=)` | badge nad nadpisom |
 | `slide(..., kicker=)` | malý modrý nadpis nad hlavným |
-| `slide(..., accent=True)` | tmavší podklad pre zvýraznené slidy |
-| `slide(..., cta=True)` | modrý nadpis pre záverečnú výzvu |
+| `slide(..., accent=True)` | jemná plocha pre zvýraznené slidy |
+| `slide(..., cta=True)` | záverečná výzva na navy ploche |
 | `slide_vs(path, headline, before, after)` | porovnanie *dnes* vs. *so SportUp* |
 | `slide_image(path, headline, image, caption=)` | slide so snímkou obrazovky z `tools/assets/` |
 | `set_format("square"\|"portrait")` | prepnutie výstupného rozmeru |
 | `build_pdf(png_dir, out_pdf)` | zlúčenie slidov do PDF pre LinkedIn |
 
-**`diagrams.py`** — diagramy pyramídy športu:
+**`diagrams.py`** — diagramy druhov športu (mozaika z kruhov):
 
 | Funkcia | Použitie |
 |---|---|
-| `diagram_slide(..., kind="concentric")` | pohľad zhora — sústredné kruhy |
-| `diagram_slide(..., kind="pyramid", highlight=)` | pohľad zboku; `highlight`: `base` / `mid` / `tip` |
-| `diagram_slide(..., age_marks=True)` | pyramída s vekovými čiarami U23 / U15 / U4–5 |
-| `legend_slide(path, title, rows)` | diagram zhora s legendou vrstiev |
+| `diagram_slide(..., kind="above")` | pohľad zhora — sústredné kruhy |
+| `diagram_slide(..., highlight=)` | pohľad zboku; `highlight`: `top` / `org` / `all` |
+| `diagram_slide(..., age_marks=True)` | pohľad zboku s vekovými čiarami U23 / U15 / U4–5 |
+| `legend_slide(path, title)` | diagram zhora s legendou druhov športu |
 
 ---
 
@@ -197,7 +203,7 @@ marketing/social/
 │       └── <folder>-linkedin.pdf
 └── tools/
     ├── brand_slides.py             šablóna a brand konštanty
-    ├── diagrams.py                 diagramy pyramídy športu
+    ├── diagrams.py                 diagramy druhov športu
     ├── render.py                   definície carouselov + spustenie
     ├── export_txt.py               export textov z .md do čistého .txt
     └── assets/                     snímky obrazovky použité v slidoch

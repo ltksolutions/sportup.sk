@@ -217,45 +217,35 @@ def P2(o):
             body="Záleží na tom, odkiaľ sa naň pozeráte.", hsize=60)
 
     D.diagram_slide(f"{o}/02.png", "Pohľad zhora",
-                    subtitle="Takto o športe hovoríme.", kind="concentric")
+                    subtitle="Takto o športe hovoríme.", kind="above",
+                    note="Ilustrácia pozornosti, nie počtu ľudí.")
 
-    D.legend_slide(f"{o}/03.png", "V strede pozornosti:",
-                   [(D.RED, "Elitný a reprezentačný šport"),
-                    (D.BLUE_L, "Organizovaný šport (kluby, zväzy, školy)"),
-                    (D.GREEN, "Voľnočasový šport")])
+    D.legend_slide(f"{o}/03.png", "V strede pozornosti:")
 
     B.slide(f"{o}/04.png",
             "Lenže tento pohľad je fikcia.", accent=True,
-            body="Zhora vyzerá elitný šport ako jadro všetkého. Vidno len plochu — "
+            body="Zhora vyzerá vrcholový šport ako jadro všetkého. Vidno len plochu — "
                  "nie počty ľudí.", hsize=62)
 
     D.diagram_slide(f"{o}/05.png", "Pohľad zboku",
-                    subtitle="Takto to vyzerá v realite.", accent=True,
-                    lines=["Výška = úroveň  ·  Šírka = počet športovcov"])
+                    subtitle="Takto to vyzerá v realite. Čo šport, to kopec.",
+                    lines="Výška = úroveň  ·  Šírka = počet športovcov")
 
-    D.diagram_slide(f"{o}/06.png", None, kind="pyramid", highlight="tip",
-                    caption="Elitný a reprezentačný šport", label_col=D.RED,
-                    lines=["Špička pyramídy. Najviac pozornosti,",
-                           "najviac titulkov — a najmenej ľudí.",
-                           "Stojí na všetkom, čo je pod ňou."])
+    D.diagram_slide(f"{o}/06.png", highlight="top",
+                    lines="Vrchol kopca. Najviac pozornosti, najviac titulkov — "
+                          "a najmenej ľudí. Stojí na všetkom, čo je pod ním.")
 
-    D.diagram_slide(f"{o}/07.png", None, kind="pyramid", highlight="mid",
-                    caption="Organizovaný šport", label_col=D.BLUE_L,
-                    lines=["Školy, kluby, zväzy, športové organizácie.",
-                           "Jediná časť, ktorú dnes systém eviduje —",
-                           "a netvorí ani polovicu reálnych športovcov."])
+    D.diagram_slide(f"{o}/07.png", highlight="org",
+                    lines="Amatéri aj profesionáli v pravidelných súťažiach zväzov. "
+                          "Časť, ktorú dnes systém eviduje.")
 
-    D.diagram_slide(f"{o}/08.png", None, kind="pyramid", highlight="base",
-                    caption="Voľnočasový šport", label_col=D.GREEN,
-                    lines=["Ebike. Beh. Rýchla chôdza. Plávanie.",
-                           "Príležitostný zápas s kamarátmi.",
-                           "Najviac ľudí. A v systéme nie sú vôbec."])
+    D.diagram_slide(f"{o}/08.png", highlight="all",
+                    lines="Ebike. Beh. Rýchla chôdza. Plávanie. Joga. Príležitostný "
+                          "zápas s kamarátmi. Najviac ľudí. A v systéme nie sú vôbec.")
 
-    D.diagram_slide(f"{o}/09.png", "A ešte jedna vec.", accent=True,
-                    age_marks=True,
-                    lines=["Čím nižšie v pyramíde, tým mladší športovci.",
-                           "Základňa sú deti v škôlkach a na prvom stupni.",
-                           "Tam sa rozhoduje, či pri pohybe zostanú."])
+    D.diagram_slide(f"{o}/09.png", "A ešte jedna vec.", age_marks=True,
+                    lines="Čím nižšie na kopci, tým mladší športovci. Základňa sú deti "
+                          "v škôlkach a na prvom stupni. Tam sa rozhoduje, či pri pohybe zostanú.")
 
     B.slide(f"{o}/10.png",
             "Kde všetci títo ľudia športujú?",
@@ -276,8 +266,8 @@ def P2(o):
 
     B.slide(f"{o}/12.png",
             "Preto register nemôže byť len o registrovaných.", accent=True,
-            body="SportUp pokrýva celú pyramídu — od príležitostného behu, cez "
-                 "klubový šport, až po reprezentáciu.", hsize=56)
+            body="Návrh SportUp pokrýva celý kopec — od príležitostného behu cez "
+                 "súťaže zväzov až po reprezentáciu.", hsize=56)
 
     B.slide(f"{o}/13.png",
             "Pozri si celý koncept.", cta=True, body="sportup.sk", hsize=62)
@@ -600,6 +590,7 @@ def main():
             print(f"  {folder}/{fmt}: {len(list(d.glob('*.png')))} slidov")
         B.build_pdf(base / "square", base / f"{folder}-linkedin.pdf")
         print(f"  {folder}: PDF pre LinkedIn")
+    B.close()
 
 
 if __name__ == "__main__":

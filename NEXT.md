@@ -6,10 +6,7 @@ Posledná revízia: 24. 12. 2026
 
 ## Rozhodnúť
 
-- [ ] **Marketingové carousely podľa DS v2** – `marketing/social/` používa Poppins a staré názvy vrstiev (voľnočasový / organizovaný / elitný). Rozhodnúť, či nové a pregenerované carousely prejdú na Inter a kategórie vrcholový a reprezentačný · súťažný · šport pre všetkých.
-
-### Plán (pripravený 16. 11., odložený)
-- **Karusely:** B1 generátor (`brand_slides.py`, `diagrams.py`, `render.py`) na Inter (TTF do `tools/fonts/`, OFL do REUSE), farby DS v2 a nové kategórie · B2 texty P2, G1, R5 · B3 pregenerovanie (cca 14 MB). Odhad 2–3 h. Pred začatím: ktoré karusely sú už zverejnené.
+- [ ] **Marketingové carousely podľa DS v2** – generátor a `P2` sú hotové. Ostáva pregenerovať `G1`, `P1`, `R1`–`R5` a opraviť texty: `G1` názvy druhov športu, slidy 10 (overiť NKÚ), 11 (vypustiť „nejde o náhradu, ale o doplnenie“) a 12 (ukážka, nie hotový systém, nová snímka portálu) · `P1` „polovica informácií je zastaraná“ je neoverené · `R1`, `R5` súhrnné údaje bez mien namiesto „anonymné“ · `KALENDAR.md` bez dátumov okolo konferencie 3. 9. 2026.
 
 ## Rozpracované
 

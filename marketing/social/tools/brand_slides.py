@@ -3,289 +3,212 @@
 """
 SportUp — generátor carousel slidov pre sociálne siete.
 
-Vizuálna identita podľa website/brand/BRAND.md (Design Manual v2.0):
-  Navy  #1A2D47 — pozadie
-  Blue  #388FC3 — akcent, CTA, linky
-  White #FFFFFF — hlavný text
-  Poppins — Bold (nadpisy), Regular (telo), SemiBold (labely)
+Vizuál podľa website/brand/design-system/ (verzia 2): biela plocha, text navy,
+písmo Inter, modrá ako jediná akcentová farba. Prvý a záverečný slide sú navy.
 
 Formáty:
   square   1080×1080  — LinkedIn, Facebook
   portrait 1080×1350  — Instagram (4:5)
 
-Závislosti: Pillow, Poppins TTF (systémové fonty alebo tools/fonts/).
+Slide je HTML stránka, ktorú odfotí Chromium. Písmo a logo sa čítajú
+z website/, pripojenie na internet netreba.
+
+Závislosti: Pillow (PDF), Playwright a Chrome/Chromium. Cestu k vlastnému
+prehliadaču možno zadať v premennej OG_CHROME.
 Použitie:   python3 tools/render.py
 """
-from PIL import Image, ImageChops, ImageDraw, ImageFont
+import os
+import re
+import tempfile
+from html import escape as _escape
 from pathlib import Path
 
-# ── Oficiálna paleta (BRAND.md) ────────────────────────────────────────────
-NAVY   = (26, 45, 71)      # #1A2D47
-NAVY_D = (19, 34, 54)      # tmavší navy — akcentové slidy
-CARD   = (36, 58, 88)      # karta na navy podklade
-BLUE   = (56, 143, 195)    # #388FC3
-WHITE  = (255, 255, 255)
-MUTED  = (154, 168, 184)   # sekundárny text na navy
-RED    = (198, 90, 80)     # stav "dnes" v porovnaniach
-GREEN  = (110, 178, 130)   # stav "so SportUp"
+from PIL import Image
+from playwright.sync_api import sync_playwright
 
 REPO = Path(__file__).resolve().parents[3]
-LOGO_PATH = REPO / "website" / "brand" / "logo" / "SportUp-dark.png"
-
-FONT_DIRS = [
-    Path.home() / "Library" / "Fonts",
-    Path("/Library/Fonts"),
-    Path("/usr/share/fonts/truetype/poppins"),
-    Path(__file__).resolve().parent / "fonts",
-]
-
-# ── Formát ─────────────────────────────────────────────────────────────────
-W, H = 1080, 1080
-M = 84
-TOP, BOTTOM = 236, 924
+FONTS = REPO / "website" / "fonts"
+LOGO = REPO / "website" / "brand" / "logo"
+ASSETS = Path(__file__).resolve().parent / "assets"
 
 FORMATS = {"square": (1080, 1080), "portrait": (1080, 1350)}
+W, H = FORMATS["square"]
+
+CSS = """
+@font-face { font-family: Inter; font-weight: 400 700; src: url('%(fonts)s/inter-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB; }
+@font-face { font-family: Inter; font-weight: 400 700; src: url('%(fonts)s/inter-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212; }
+:root {
+  --surface: #FFFFFF; --surface-2: #F3F6F9; --navy: #1A2D47; --muted: #4A5A70; --line: #D5DBE3;
+  --blue: #388FC3; --blue-ink: #2A6F9B; --blue-tint: #E3EFF8; --on-navy: #FFFFFF; --blue-on-navy: #7FB8DE;
+  --mosaic-grey: #D5DBE3; --k: 1;
+}
+* { box-sizing: border-box; margin: 0; }
+body { width: %(w)dpx; height: %(h)dpx; padding: 64px 84px 56px; display: flex; flex-direction: column;
+  background: var(--surface); color: var(--navy); font: 400 32px/1.5 Inter; }
+header img { display: block; width: 216px; height: auto; }
+main { flex: 1; min-height: 0; margin: 36px 0 28px; display: flex; flex-direction: column; justify-content: center;
+  overflow: hidden; }
+footer { padding-top: 22px; border-top: 2px solid var(--line); font-weight: 700; font-size: 28px; line-height: 1.3;
+  color: var(--blue-ink); }
+h1 { font-size: calc(var(--hs) * var(--k)); line-height: 1.16; font-weight: 700; letter-spacing: -.02em; text-wrap: balance; }
+.kicker { margin-bottom: 20px; font-size: 25px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--blue-ink); }
+.badge { align-self: flex-start; margin-bottom: 24px; padding: 7px 22px; border-radius: 999px; font-size: 26px;
+  font-weight: 600; background: var(--blue-tint); color: var(--navy); }
+.body { margin-top: 24px; font-size: calc(33px * var(--k)); color: var(--muted); text-wrap: pretty; }
+.card { margin-top: 36px; padding: 30px 34px; border-radius: 12px; background: var(--surface-2);
+  font-size: calc(31px * var(--k)); line-height: 1.42; }
+.card.plus { background: var(--blue-tint); }
+.card p + p { margin-top: calc(20px * var(--k)); }
+.vs .card { margin-top: 26px; }
+.vs .card p + p { margin-top: calc(10px * var(--k)); }
+.label { margin-bottom: 14px; font-size: 24px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--blue-ink); }
+.vs .card:not(.plus) .label { color: var(--muted); }
+.shot { flex: 0 1 auto; min-height: 0; margin: 32px auto 0; max-width: 100%%; object-fit: contain;
+  border: 2px solid var(--line); border-radius: 12px; }
+.note { margin-top: 20px; font-size: 25px; line-height: 1.4; color: var(--muted); }
+.diagram { display: block; flex: none; margin: 32px auto 0; }
+.diagram:first-child { margin-top: 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 10px 20px; margin-top: 28px; font-size: 24px; font-weight: 600; line-height: 1.4; }
+.legend span { display: flex; align-items: center; gap: 9px; }
+.legend.rows { flex-direction: column; gap: 18px; font-size: 32px; }
+.legend.rows span { gap: 16px; }
+i { flex: none; width: 24px; height: 24px; border-radius: 50%%; }
+.legend:not(.rows) i { width: 18px; height: 18px; }
+.top { background: var(--navy); fill: var(--navy); }
+.org { background: var(--mosaic-grey); fill: var(--mosaic-grey); }
+.all { background: var(--blue); fill: var(--blue); }
+.off { fill: none; stroke: var(--line); stroke-width: 2; }
+.dark { background: var(--navy); color: var(--on-navy); }
+.dark .kicker, .dark footer { color: var(--blue-on-navy); }
+.dark .body { color: var(--on-navy); }
+.dark footer { border-color: #3B4F6E; }
+.soft { background: var(--surface-2); }
+.soft .card { background: var(--surface); }
+"""
+
+# Zmenšuje písmo, kým sa obsah nezmestí. Vráti false, ak nestačí ani najmenšie.
+FIT = """() => {
+  const m = document.querySelector('main');
+  for (let k = 1; k >= 0.76; k -= 0.02) {
+    document.documentElement.style.setProperty('--k', k);
+    if (m.scrollHeight <= m.clientHeight && m.scrollWidth <= m.clientWidth) return true;
+  }
+  return false;
+}"""
+
+_play = _browser = _page = None
 
 
 def set_format(name):
-    global W, H, TOP, BOTTOM
+    global W, H
     W, H = FORMATS[name]
-    TOP = 236 + (H - 1080) // 3
-    BOTTOM = H - 156
 
 
-def _font_file(weight):
-    for d in FONT_DIRS:
-        p = d / f"Poppins-{weight}.ttf"
-        if p.exists():
-            return str(p)
-    raise FileNotFoundError(
-        f"Poppins-{weight}.ttf sa nenašiel. Nainštaluj Poppins alebo ulož TTF "
-        f"do {FONT_DIRS[-1]}"
-    )
+def _get_page():
+    global _play, _browser, _page
+    if _page is None:
+        _play = sync_playwright().start()
+        _browser = _play.chromium.launch(executable_path=os.environ.get("OG_CHROME") or None)
+        _page = _browser.new_page()
+    return _page
 
 
-_font_cache = {}
+def close():
+    """Zavrie prehliadač po dokončení generovania."""
+    global _play, _browser, _page
+    if _browser:
+        _browser.close()
+        _play.stop()
+    _play = _browser = _page = None
 
 
-def f(size, weight="SemiBold"):
-    key = (size, weight)
-    if key not in _font_cache:
-        _font_cache[key] = ImageFont.truetype(_font_file(weight), size)
-    return _font_cache[key]
+def shoot(path, content, tone=""):
+    """Vykreslí obsah slidu do PNG. tone: '' biely, 'soft' jemná plocha, 'dark' navy."""
+    logo = LOGO / ("SportUp-dark.svg" if tone == "dark" else "SportUp-primary.svg")
+    css = CSS % {"fonts": FONTS.as_uri(), "w": W, "h": H}
+    html = (f'<!DOCTYPE html><html lang="sk"><meta charset="utf-8"><style>{css}</style>'
+            f'<body class="{tone}"><header><img src="{logo.as_uri()}" alt=""></header>'
+            f"<main>{content}</main><footer>sportup.sk</footer></body></html>")
+    page = _get_page()
+    page.set_viewport_size({"width": W, "height": H})
+    # Dočasný súbor mimo repozitára: z file:// sa načíta logo aj písmo.
+    with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf-8") as tmp:
+        tmp.write(html)
+    try:
+        page.goto(Path(tmp.name).as_uri(), wait_until="load")
+        page.evaluate("document.fonts.ready.then(() => 1)")
+        if not page.evaluate("[...document.fonts].some(f => f.status === 'loaded')"):
+            raise RuntimeError("Písmo Inter sa nenačítalo z website/fonts/.")
+        if page.evaluate("[...document.images].some(i => !i.naturalWidth)"):
+            raise RuntimeError(f"{path}: obrázok alebo logo sa nenačítalo.")
+        if not page.evaluate(FIT):
+            raise ValueError(f"{path}: text sa nezmestí ani po zmenšení, treba ho skrátiť.")
+        page.screenshot(path=str(path))
+    finally:
+        os.unlink(tmp.name)
 
 
-_logo_cache = {}
+def escape(text):
+    """HTML text so slovenským zalomením: predložka ani pomlčka neostane sama."""
+    text = re.sub(r"(?<!\w)([aikosuvzAIKOSUVZ]) ", "\\1\u00a0", text)
+    return _escape(text.replace(" — ", "\u00a0— "))
 
 
-def logo_for(bg):
-    """Logo s podkladom zladeným na farbu pozadia slidu (bez numpy)."""
-    if bg not in _logo_cache:
-        lg = Image.open(LOGO_PATH).convert("RGB")
-        lw = 300
-        lg = lg.resize((lw, int(lg.height * lw / lg.width)))
-        if bg != NAVY:
-            # maska: pixely blízke NAVY = podklad loga → prefarbiť na bg
-            diff = ImageChops.difference(lg, Image.new("RGB", lg.size, NAVY))
-            mask = diff.convert("L").point(lambda v: 255 if v <= 12 else 0)
-            lg.paste(Image.new("RGB", lg.size, bg), mask=mask)
-        _logo_cache[bg] = lg
-    return _logo_cache[bg]
+def heading(text, size):
+    return f'<h1 style="--hs:{round(size * 1.12)}px">{escape(text)}</h1>'
 
 
-def wrap(d, text, fnt, max_w):
-    out, cur = [], ""
-    for word in text.split():
-        test = (cur + " " + word).strip()
-        if d.textlength(test, font=fnt) <= max_w:
-            cur = test
-        else:
-            if cur:
-                out.append(cur)
-            cur = word
-    if cur:
-        out.append(cur)
-    return out
-
-
-def canvas(accent=False):
-    bg = NAVY_D if accent else NAVY
-    img = Image.new("RGB", (W, H), bg)
-    d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, W, 10], fill=BLUE)          # akcentová linka
-    img.paste(logo_for(bg), (M - 10, 52))
-    return img, d
-
-
-def foot(d, txt="sportup.sk"):
-    d.text((M, H - 104), txt, font=f(30, "Bold"), fill=BLUE)
-
-
-def card_lines(d, text, size, max_w):
+def card(text, label=None, cls=""):
     """Odseky oddeľuje znak | ."""
-    lines = []
-    for para in text.split("|"):
-        lines += wrap(d, para.strip(), f(size, "Regular"), max_w) + [""]
-    return lines[:-1]
-
-
-def draw_card(d, x, y, w, text, label=None, col=BLUE, size=30):
-    lines = card_lines(d, text, size, w - 64)
-    hgt = (50 if label else 0) + len(lines) * int(size * 1.5) + 52
-    d.rounded_rectangle([x, y, x + w, y + hgt], radius=18, fill=CARD)
-    d.rectangle([x, y, x + 7, y + hgt], fill=col)
-    yy = y + 26
-    if label:
-        d.text((x + 30, yy), label.upper(), font=f(23, "Bold"), fill=col)
-        yy += 50
-    for ln in lines:
-        d.text((x + 30, yy), ln, font=f(size, "Regular"), fill=WHITE)
-        yy += int(size * 1.5)
-    return y + hgt
-
-
-def _measure(d, headline, hs, body, bb, example, ex_label, be, badge, kicker):
-    h = 0
-    if kicker:
-        h += 58
-    if badge:
-        h += 92
-    h += len(wrap(d, headline, f(hs, "Bold"), W - 2 * M)) * int(hs * 1.28)
-    if body:
-        h += 24 + len(wrap(d, body, f(bb, "Regular"), W - 2 * M)) * int(bb * 1.5)
-    if example:
-        h += (32 + (50 if ex_label else 0)
-              + len(card_lines(d, example, be, W - 2 * M - 64)) * int(be * 1.5) + 52)
-    return h
+    head = f'<div class="label">{escape(label)}</div>' if label else ""
+    paras = "".join(f"<p>{escape(p.strip())}</p>" for p in text.split("|"))
+    return f'<div class="card {cls}">{head}{paras}</div>'
 
 
 def slide(path, headline, example=None, ex_label=None, body=None, badge=None,
-          kicker=None, accent=False, cta=False, hsize=58, ex_col=BLUE):
-    """Štandardný slide. Auto-fit zmenšuje písmo, kým sa obsah nezmestí."""
-    img, d = canvas(accent)
-    avail = BOTTOM - TOP
-    hs, bb, be = hsize, 32, 30
-    for _ in range(40):
-        if _measure(d, headline, hs, body, bb, example, ex_label, be, badge, kicker) <= avail:
-            break
-        if be > 24:
-            be -= 1
-        elif bb > 24:
-            bb -= 1
-        elif hs > 40:
-            hs -= 2
-        else:
-            break
-    total = _measure(d, headline, hs, body, bb, example, ex_label, be, badge, kicker)
-    y = TOP + (0 if example else max(0, (avail - total) // 3))
-
+          kicker=None, accent=False, cta=False, hsize=58):
+    """Štandardný slide. Prvý (01) a záverečný (cta) sú na navy ploche."""
+    dark = cta or Path(path).stem == "01"
+    out = ""
     if kicker:
-        d.text((M, y), kicker.upper(), font=f(26, "Bold"), fill=BLUE)
-        y += 58
+        out += f'<div class="kicker">{escape(kicker)}</div>'
     if badge:
-        fb = f(26, "Bold")
-        bw = d.textlength(badge, font=fb) + 42
-        d.rounded_rectangle([M, y, M + bw, y + 54], radius=27, fill=BLUE)
-        d.text((M + 21, y + 10), badge, font=fb, fill=WHITE)
-        y += 92
-    fh = f(hs, "Bold")
-    for ln in wrap(d, headline, fh, W - 2 * M):
-        d.text((M, y), ln, font=fh, fill=BLUE if cta else WHITE)
-        y += int(hs * 1.28)
+        out += f'<div class="badge">{escape(badge)}</div>'
+    out += heading(headline, hsize)
     if body:
-        y += 24
-        for ln in wrap(d, body, f(bb, "Regular"), W - 2 * M):
-            d.text((M, y), ln, font=f(bb, "Regular"), fill=MUTED)
-            y += int(bb * 1.5)
+        out += f'<p class="body">{escape(body)}</p>'
     if example:
-        y += 32
-        draw_card(d, M, y, W - 2 * M, example, ex_label, ex_col, be)
-    foot(d)
-    img.save(path)
+        out += card(example, ex_label)
+    shoot(path, out, "dark" if dark else "soft" if accent else "")
 
 
 def slide_vs(path, headline, before, after, hsize=52):
     """Porovnávací slide: stav dnes vs. stav so SportUp."""
-    img, d = canvas(True)
-    top = TOP - 36
-    avail = BOTTOM - top
-    hs, bs = hsize, 29
-
-    def meas():
-        h = len(wrap(d, headline, f(hs, "Bold"), W - 2 * M)) * int(hs * 1.28) + 36
-        for t in (before, after):
-            h += 50 + len(card_lines(d, t, bs, W - 2 * M - 64)) * int(bs * 1.5) + 78
-        return h
-
-    for _ in range(40):
-        if meas() <= avail:
-            break
-        if bs > 23:
-            bs -= 1
-        elif hs > 40:
-            hs -= 2
-        else:
-            break
-
-    y = top
-    for ln in wrap(d, headline, f(hs, "Bold"), W - 2 * M):
-        d.text((M, y), ln, font=f(hs, "Bold"), fill=WHITE)
-        y += int(hs * 1.28)
-    y += 36
-    for txt, lab, col in ((before, "Dnes", RED), (after, "So SportUp", GREEN)):
-        y = draw_card(d, M, y, W - 2 * M, txt, lab, col, bs) + 26
-    foot(d)
-    img.save(path)
-
-
-ASSETS = Path(__file__).resolve().parent / "assets"
+    shoot(path, f'<div class="vs">{heading(headline, hsize)}{card(before, "Dnes")}'
+                f'{card(after, "So SportUp", "plus")}</div>')
 
 
 def slide_image(path, headline, image, body=None, caption=None, accent=False,
                 hsize=52):
-    """Slide so snímkou obrazovky. Obrázok sa vloží pod nadpis, orámovaný.
+    """Slide so snímkou obrazovky pod nadpisom.
 
     image — názov súboru v tools/assets/ alebo absolútna cesta.
     caption — krátky popisok pod obrázkom (napr. zdroj alebo vysvetlenie).
     """
-    img, d = canvas(accent)
     src = Path(image)
     if not src.is_absolute():
         src = ASSETS / image
-    shot = Image.open(src).convert("RGB")
-
-    y = TOP - 30
-    fh = f(hsize, "Bold")
-    for ln in wrap(d, headline, fh, W - 2 * M):
-        d.text((M, y), ln, font=fh, fill=WHITE)
-        y += int(hsize * 1.28)
+    out = heading(headline, hsize)
     if body:
-        y += 18
-        for ln in wrap(d, body, f(30, "Regular"), W - 2 * M):
-            d.text((M, y), ln, font=f(30, "Regular"), fill=MUTED)
-            y += 45
-    y += 30
-
-    max_w = W - 2 * M
-    cap_lines = wrap(d, caption, f(25, "Regular"), max_w) if caption else []
-    cap_h = (len(cap_lines) * 34 + 20) if cap_lines else 0
-    max_h = BOTTOM - y - cap_h
-    if max_h < 120:
-        raise ValueError("Pre obrázok neostal priestor — skráť nadpis alebo body.")
-    shot.thumbnail((max_w, max_h), Image.LANCZOS)
-
-    sx = M + (max_w - shot.width) // 2
-    # jemný rám okolo snímky
-    d.rounded_rectangle([sx - 6, y - 6, sx + shot.width + 6, y + shot.height + 6],
-                        radius=14, fill=BLUE)
-    img.paste(shot, (sx, y))
-    y += shot.height + 20
-
-    for ln in cap_lines:
-        d.text((M, y), ln, font=f(25, "Regular"), fill=MUTED)
-        y += 34
-    foot(d)
-    img.save(path)
+        out += f'<p class="body">{escape(body)}</p>'
+    out += f'<img class="shot" src="{src.as_uri()}" alt="">'
+    if caption:
+        out += f'<p class="note">{escape(caption)}</p>'
+    shoot(path, out, "soft" if accent else "")
 
 
 def build_pdf(png_dir, out_pdf):
@@ -294,5 +217,5 @@ def build_pdf(png_dir, out_pdf):
     if not files:
         return None
     ims = [Image.open(p).convert("RGB") for p in files]
-    ims[0].save(out_pdf, save_all=True, append_images=ims[1:], resolution=72)
+    ims[0].save(out_pdf, save_all=True, append_images=ims[1:], resolution=72, quality=92)
     return out_pdf
