@@ -14,5 +14,6 @@
 | Consent | [`consent.md`](consent.md) |
 | Document | [`document.md`](document.md) |
 | EventParticipation | [`event-participation.md`](event-participation.md) |
+| Checkpoint, SiteVisit, SiteFeedback | [`site-visit.md`](site-visit.md) |
 
 Vyššia úroveň v [`../README.md`](../README.md).

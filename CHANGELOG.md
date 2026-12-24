@@ -6,6 +6,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Added
 
+- **Dátový model QR návštev** (ADR-0004, `docs/domain/entities/site-visit.md`, scenár 12) — entity Checkpoint, SiteVisit a SiteFeedback. Návšteva je záznam o mieste, nie o človeku: poloha sa overí v telefóne a neodosiela sa, jedna návšteva na zariadenie, QR bod a deň, prepojenie s účtom je voliteľné cez `self_tracked`, platby SportUp nespracúva.
 - **Osobné aktivity a QR kód na mieste** (`website/aktivita.html`, `website/sportoviska.html`) — dve dobrovoľné cesty: zdieľanie vlastného pohybu a QR kód na športovisku či trase s hodnotením stavu miesta. Návšteva sa započíta do 200 m od súradníc kódu, poloha sa neukladá. Koncepcia, nie fungujúca služba.
 - **Stránka Športoviská** (`website/sportoviska.html`) — návrh národného katalógu športovísk: jeden záznam a jeden identifikátor, kto ho zakladá, otvorené dáta pre šport aj cestovný ruch, prínos a odkaz na ukážku v portáli.
 - **Stránka Financie** (`website/financie.html`) — návrh verejného katalógu investícií a financovania športu v jednej štandardizovanej forme: kto, čo, ako, povinne pri verejných zdrojoch a dobrovoľne pri komerčných.
@@ -33,6 +34,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Changed
 
+- **Aktivita – QR kód** (`website/aktivita.html`) — spresnené: poloha neopustí telefón, vzdialenosť si vypočíta zariadenie.
 - **Aktivita – ochrana údajov** (`website/aktivita.html`, tabuľka subjektov na `index.html`) — štát dostáva záznamy bez mien s kódom osoby (pseudonymizácia, nie anonymizácia), samospráva súhrnné údaje.
 - **Hlavné menu** — zrušený zdedený limit šírky 70 znakov, pre ktorý by dlhšie menu na počítači pretieklo; `404.html` má rovnaké menu ako ostatné stránky.
 - **Open Graph obrázky** — všetkých 8 (`website/og-*.png`, nový `og-aktivita.png`) má správne logo s horami (`SportUp-dark-mountain.svg`, ako v hlavičke webu) namiesto samotného nápisu; hory v pozadí odstránené (podľa DS v2 len v logu). Úvodná strana má v OG nový popis o meraní aktivity. Generuje ich skript `marketing/social/tools/og_images.py` zo šablóny `website/brand/og-source.html`; URL obrázkov majú `?v=20261117`, aby siete načítali nové verzie.

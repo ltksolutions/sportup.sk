@@ -1,0 +1,43 @@
+{
+  "$comment": "Vstupný stav pre scenár 12 — QR návšteva. Vymyslená obec Vzorová prevádzkuje voľne prístupný tenisový kurt s jedným QR bodom. Žiadne osoby sa neevidujú.",
+  "organizations": [
+    {
+      "organization_id": "org-vzor-0000-4000-8000-0000000000a1",
+      "name": "Obec Vzorová",
+      "organization_type": "obec"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_id": "fac-vzor-0000-4000-8000-0000000000c1",
+      "name": "Tenisový kurt Vzorová",
+      "operator_org_id": "org-vzor-0000-4000-8000-0000000000a1",
+      "coordinates": {
+        "lat": 48.425,
+        "lng": 18.64
+      },
+      "status": "active"
+    }
+  ],
+  "checkpoints": [
+    {
+      "checkpoint_id": "chk-vzor-0000-4000-8000-0000000000d1",
+      "code": "VZR7K2",
+      "facility_id": "fac-vzor-0000-4000-8000-0000000000c1",
+      "label": "Vstup na kurt",
+      "coordinates": {
+        "lat": 48.425,
+        "lng": 18.64
+      },
+      "radius_m": 200,
+      "operator_org_id": "org-vzor-0000-4000-8000-0000000000a1",
+      "contribution": {
+        "url": "https://platby.vzorova.example/kurt",
+        "suggested_amount_eur": 5
+      },
+      "status": "active"
+    }
+  ],
+  "persons": [],
+  "$comment_persons": "Zámerne prázdne — QR návšteva je záznam o mieste, nie o človeku."
+}

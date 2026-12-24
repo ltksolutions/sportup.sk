@@ -1,0 +1,42 @@
+{
+  "$comment": "Očakávaný stav projekcií po scenári 12 — QR návšteva. Len súčty za miesto, žiadne person-related projekcie.",
+  "site_visit_daily": [
+    {
+      "checkpoint_id": "chk-vzor-0000-4000-8000-0000000000d1",
+      "occurred_on": "2026-06-14",
+      "hour_band": 17,
+      "count": 1
+    }
+  ],
+  "facility_feedback_summary": {
+    "facility_id": "fac-vzor-0000-4000-8000-0000000000c1",
+    "count": 1,
+    "average_rating": 3.0,
+    "public": false,
+    "$comment": "Priemer sa zverejní až od 10 hodnotení"
+  },
+  "facility_open_issues": [
+    {
+      "checkpoint_id": "chk-vzor-0000-4000-8000-0000000000d1",
+      "issue_codes": [
+        "damaged_equipment"
+      ],
+      "status": "new"
+    }
+  ],
+  "second_scan_same_day": {
+    "recorded": false,
+    "reason": "already_recorded_today"
+  },
+  "person_projections_touched": {
+    "current_affiliations": false,
+    "person_timeline": false,
+    "$comment": "Žiadna osoba nie je evidovaná"
+  },
+  "stored_about_visitor": {
+    "person_id": false,
+    "device_coordinates": false,
+    "ip_address": false,
+    "device_identifier": false
+  }
+}

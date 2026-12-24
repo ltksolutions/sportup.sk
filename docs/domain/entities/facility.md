@@ -44,7 +44,7 @@ Dvojitá použiteľnosť (šport + cestovný ruch) je zámerná — v súlade s 
 | `photos` | Array<UUID> | Document UUID s fotkami |
 | `tourism_features` | Object | Pre cestovný ruch (terasa, výhľad, blízkosť atrakcií) |
 | `nearby_services` | Array | Blízke ubytovanie, doprava, stravovanie |
-| `rating` | Number | Hodnotenie (od používateľov, po fáze 4) |
+| `rating` | Number | Priemer hodnotení stavu miesta z QR návštev za 12 mesiacov; verejný až od 10 hodnotení ([`site-visit.md`](site-visit.md)) |
 | `valid_from` | Date | Otvorené od |
 | `valid_to` | Date \| null | Zatvorené od |
 | `status` | Enum | `active` / `under_renovation` / `closed_seasonal` / `closed_permanent` |
@@ -115,6 +115,7 @@ Pole `tourism_features` a related metódy umožňujú integráciu s:
 ## Referencie
 
 - [`activity.md`](activity.md) — aktivity konané v Facility
+- [`site-visit.md`](site-visit.md) — QR body, návštevy a hodnotenia
 - [`organization.md`](organization.md) — prevádzkovateľ
 - [`../../catalogs/facility-types.md`](../../catalogs/facility-types.md) — typy športovísk
 - [`../../api/endpoints/facilities.md`](../../api/endpoints/facilities.md) — API
