@@ -4,7 +4,7 @@
 > - `tokens.json` – farby, typografia, rozostupy, zaoblenia, tiene (formát Design System artefaktu).
 > - `components.css` – triedy komponentov `su-*`; predpokladá CSS premenné pomenované podľa tokenov (`--navy`, `--space-4` …).
 > - Logo a ikona ostávajú v `../logo/` a `../icon/` bez zmeny.
-> - `../BRAND.md` a `../../styles.css` zatiaľ opisujú Design Manual v2.0 (Poppins, Paper). Ich zosúladenie s týmto dokumentom je samostatný krok.
+> - `../../styles.css` používa tieto tokeny od 24. 12. 2026. `../BRAND.md` zatiaľ opisuje Design Manual v2.0 (Poppins, Paper), jeho zosúladenie je samostatný krok.
 
 # SportUp.sk
 

@@ -34,6 +34,8 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Changed
 
+- **Web podľa Design Systemu v2, časť 1: základ** (`website/styles.css`, `website/assets/widgets.css`, 16 stránok) — tokeny z `tokens.json`, písmo Inter namiesto Poppins, tmavší odtieň modrej pre text a odkazy (`blue-ink`), `#388FC3` len na výplne a grafiku, nadpisy bez kurzívy, karty bez tieňov a prechodov, nižšia hlavička (64 px, na mobile 56 px). Farby diagramov a ukážok sú zosúladené. Tlačidlá v ukážkach majú na mobile a tablete výšku aspoň 44 px.
+- **Písma z vlastného webu** (`website/fonts/`, licencia OFL-1.1) — Inter a JetBrains Mono sa už nenačítavajú z Google Fonts. Nepoužívané Instrument Serif je odstránené.
 - **Šport pre všetkých** (`website/ciselniky.html`, `ekosystem.html`, `priklady.html`, `docs/`) — pojem „voľnočasový“ nahradený: rola sa volá „Športovec v športe pre všetkých“ (kód `volnocasovy_sportovec` ostáva), scenár 07 je „Hobby aktivita“.
 - **Aktivita – QR kód** (`website/aktivita.html`) — spresnené: poloha neopustí telefón, vzdialenosť si vypočíta zariadenie.
 - **Aktivita – ochrana údajov** (`website/aktivita.html`, tabuľka subjektov na `index.html`) — štát dostáva záznamy bez mien s kódom osoby (pseudonymizácia, nie anonymizácia), samospráva súhrnné údaje.

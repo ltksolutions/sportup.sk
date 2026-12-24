@@ -1,58 +1,103 @@
 /* =========================================================
-   SportUp.sk — design system
-   Based on SportUp Design Manual v2.0 (2026)
-   "Good Idea Sport Slovakia" · Navy · Blue · White
-   Font: Poppins (body) · Helvetica Neue Black Italic (logotyp)
+   SportUp.sk — štýly webu podľa Design Systemu v2 (16. 11. 2026)
+   Zdroj tokenov: brand/design-system/tokens.json
+   Písma: Inter (text aj nadpisy) · JetBrains Mono (kód) · Helvetica Neue (logotyp)
    ========================================================= */
 
+/* Písma sú na vlastnom webe, prehliadač sa nepripája na Google Fonts. */
+@font-face {
+  font-family: 'Inter'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url('fonts/inter-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Inter'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url('fonts/inter-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url('fonts/jetbrains-mono-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url('fonts/jetbrains-mono-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
-  /* Primary brand colors */
+  /* Farby podľa tokens.json */
+  --surface: #FFFFFF;
+  --surface-2: #F3F6F9;
   --navy: #1A2D47;
   --navy-dark: #12203A;
   --navy-light: #22385A;
-  --blue: #388FC3;
-  --blue-dark: #2A7AAA;
-  --blue-light: #E8F4FD;
-  --white: #FFFFFF;
+  --muted: #4A5A70;
+  --line: #D5DBE3;
+  --line-strong: #7C899C;
+  --blue: #388FC3;          /* len výplne a grafika, nie text */
+  --blue-ink: #2A6F9B;      /* akcentový text a odkazy na svetlej ploche */
+  --blue-tint: #E3EFF8;
+  --on-navy: #FFFFFF;
+  --blue-on-navy: #7FB8DE;  /* akcentový text na tmavej ploche */
+  --mosaic-grey: var(--line);
 
-  /* Neutrals */
-  --bg: #FFFFFF;
-  --bg-alt: #F4F6F8;
-  --bg-soft: #FAFBFC;
-  --border: #E3E7EC;
-  --border-strong: #C9D1DA;
-  --text: #1A2D47;
-  --text-muted: #5E6B7D;
-  --text-soft: #8E8E92;
-
-  /* Semantic */
-  --success: #2E7D5B;
+  --success: #276C4E;
   --success-soft: #E6F2EC;
-  --warning: #B8860B;
+  --warning: #8A6508;
   --warning-soft: #FAF3E0;
-  --danger: #C8453C;
+  --danger: #B3362E;
   --danger-soft: #FBEAE8;
 
-  /* Code */
   --code-bg: #12203A;
   --code-text: #E8F4FD;
   --code-string: #9BD3F0;
   --code-key: #B8D8E8;
   --code-number: #F0B97E;
-  --code-comment: #6B7D99;
+  --code-comment: #8A9BB5;
 
-  /* Type — per Design Manual v2.0 (2026) */
-  --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-  --font-mono: 'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace;
-  --font-logo: 'Helvetica Neue', 'Helvetica', 'Arial Black', Arial, sans-serif;
+  /* Staršie názvy, ktoré používajú stránky a widgety */
+  --blue-dark: var(--blue-ink);
+  --blue-light: var(--blue-tint);
+  --white: var(--surface);
+  --bg: var(--surface);
+  --bg-alt: var(--surface-2);
+  --bg-soft: var(--surface-2);
+  --border: var(--line);
+  --border-strong: var(--line-strong);
+  --text: var(--navy);
+  --text-muted: var(--muted);
+  --text-soft: var(--muted);
 
-  /* Layout */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', Consolas, monospace;
+  --font-logo: 'Helvetica Neue', Helvetica, 'Arial Black', Arial, sans-serif;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  --shadow-float: 0 8px 24px rgba(26, 45, 71, 0.16);
+
   --container: 1200px;
   --container-narrow: 840px;
-  --nav-height: 76px;
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 16px;
+  --nav-height: 56px;
+  --touch-target: 44px;
+}
+
+@media (min-width: 768px) {
+  :root { --nav-height: 64px; }
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -62,7 +107,7 @@ html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   font-family: var(--font-sans);
   font-size: 16px;
-  line-height: 1.65;
+  line-height: 1.5;
   color: var(--text);
   background: var(--bg);
   -webkit-font-smoothing: antialiased;
@@ -72,33 +117,45 @@ body {
 /* Typography */
 h1, h2, h3, h4 {
   font-family: var(--font-sans);
-  font-weight: 700;
-  line-height: 1.2;
+  font-weight: 600;
   color: var(--navy);
-  letter-spacing: -0.015em;
 }
 
-h1 { font-size: clamp(2.2rem, 4.5vw, 3.5rem); font-weight: 800; letter-spacing: -0.025em; }
-h2 { font-size: clamp(1.6rem, 2.8vw, 2.1rem); margin-top: 3.5rem; margin-bottom: 1rem; }
-h3 { font-size: clamp(1.15rem, 1.8vw, 1.35rem); margin-top: 2rem; margin-bottom: 0.75rem; font-weight: 700; }
-h4 { font-size: 1rem; margin-top: 1.5rem; margin-bottom: 0.5rem; font-weight: 700; }
+h1 { font-size: 32px; line-height: 38px; font-weight: 700; letter-spacing: -0.5px; }
+h2 { font-size: 24px; line-height: 30px; margin-top: var(--space-12); margin-bottom: var(--space-4); }
+h3 { font-size: 20px; line-height: 28px; margin-top: var(--space-8); margin-bottom: var(--space-3); }
+h4 { font-size: 16px; line-height: 24px; margin-top: var(--space-6); margin-bottom: var(--space-2); }
+
+@media (min-width: 768px) {
+  h1 { font-size: 40px; line-height: 46px; }
+  h2 { font-size: 28px; line-height: 34px; }
+}
 
 p { margin-bottom: 1rem; max-width: 70ch; }
-p.lead { font-size: 1.2rem; line-height: 1.55; font-weight: 400; max-width: 62ch; margin-bottom: 1.5rem; }
+p.lead { font-size: 20px; line-height: 30px; color: var(--muted); font-weight: 400; max-width: 62ch; margin-bottom: 1.5rem; }
 
-a { color: var(--blue); text-decoration: none; font-weight: 500; transition: color 0.15s ease; }
-a:hover { color: var(--blue-dark); text-decoration: underline; text-underline-offset: 3px; }
+a { color: var(--blue-ink); text-decoration: none; font-weight: 500; transition: color 0.15s ease; }
+a:hover { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
 
-em { font-style: italic; color: var(--blue); }
-strong { font-weight: 700; color: var(--navy); }
+em { font-style: normal; color: var(--blue-ink); }
+strong { font-weight: 600; color: var(--navy); }
 
-::selection { background: var(--blue); color: var(--white); }
+::selection { background: var(--blue-ink); color: var(--white); }
 
 /* Layout */
 .container { max-width: var(--container); margin: 0 auto; padding: 0 1.5rem; }
 .container.narrow { max-width: var(--container-narrow); }
-main { padding: 3rem 0 6rem; }
-section { margin-bottom: 2.5rem; }
+main { padding: var(--space-12) 0 var(--space-16); }
+
+/* Sekcie delí linka a rozostup, spolu 48 px na mobile a 64 px na počítači. */
+main section + section { margin-top: var(--space-6); padding-top: var(--space-6); border-top: 1px solid var(--line); }
+main section > h2:first-child,
+main section > .section-number + h2 { margin-top: 0; }
+
+@media (min-width: 768px) {
+  main { padding-top: var(--space-16); }
+  main section + section { margin-top: var(--space-8); padding-top: var(--space-8); }
+}
 
 /* Navigation */
 .nav {
@@ -106,7 +163,6 @@ section { margin-bottom: 2.5rem; }
   background: var(--navy);
   height: var(--nav-height);
   display: flex; align-items: center;
-  border-bottom: 3px solid var(--blue);
 }
 
 .nav-inner {
@@ -127,6 +183,7 @@ section { margin-bottom: 2.5rem; }
   text-decoration: none;
   border: none;
   flex-shrink: 0;
+  min-height: var(--touch-target);
   z-index: 102; /* sit above the nav backdrop and panel */
 }
 
@@ -134,12 +191,8 @@ section { margin-bottom: 2.5rem; }
 
 .logo img {
   display: block;
-  height: 34px;
+  height: 30px;
   width: auto;
-}
-
-@media (max-width: 600px) {
-  .logo img { height: 30px; }
 }
 
 /* ── Desktop nav links (>1100 px) ── */
@@ -158,7 +211,7 @@ section { margin-bottom: 2.5rem; }
 .nav-links li { white-space: nowrap; margin-bottom: 0; }
 
 .nav-links a {
-  color: rgba(255, 255, 255, 0.75);
+  color: rgba(255, 255, 255, 0.85);
   font-size: 0.88rem;
   font-weight: 500;
   padding: 0.4rem 0;
@@ -209,7 +262,7 @@ section { margin-bottom: 2.5rem; }
   outline: none;
 }
 .nav-toggle:focus-visible {
-  box-shadow: 0 0 0 2px var(--blue);
+  box-shadow: 0 0 0 2px var(--blue-on-navy);
 }
 
 /* Animated hamburger → X (3 bars morph into cross) */
@@ -246,7 +299,7 @@ section { margin-bottom: 2.5rem; }
   background: none;
   border: none;
   cursor: pointer;
-  color: rgba(255, 255, 255, 0.75);
+  color: rgba(255, 255, 255, 0.85);
   font-size: 0.88rem;
   font-weight: 500;
   font-family: inherit;
@@ -278,7 +331,7 @@ section { margin-bottom: 2.5rem; }
   background: var(--navy-dark);
   border: 1px solid rgba(255,255,255,0.1);
   border-radius: var(--radius-md);
-  box-shadow: 0 12px 32px rgba(0,0,0,0.4);
+  box-shadow: var(--shadow-float);
   list-style: none;
   padding: 0.5rem;
   opacity: 0;
@@ -327,7 +380,7 @@ section { margin-bottom: 2.5rem; }
 }
 .dd-desc {
   display: block;
-  color: rgba(255,255,255,0.5);
+  color: rgba(255,255,255,0.72);
   font-size: 0.76rem;
   font-weight: 400;
   line-height: 1.3;
@@ -360,8 +413,6 @@ section { margin-bottom: 2.5rem; }
 }
 .eco-card:hover {
   border-color: var(--blue);
-  box-shadow: 0 8px 32px rgba(26,45,71,0.1);
-  transform: translateY(-3px);
   text-decoration: none;
 }
 .eco-card.eco-current {
@@ -376,15 +427,15 @@ section { margin-bottom: 2.5rem; }
   font-size: 0.72rem;
   font-weight: 500;
   letter-spacing: 0.08em;
-  color: var(--blue);
+  color: var(--blue-ink);
   text-transform: uppercase;
   padding: 0.25rem 0.6rem;
   background: rgba(56,143,195,0.1);
-  border-radius: 20px;
+  border-radius: var(--radius-pill);
   width: fit-content;
 }
 .eco-card.eco-current .eco-card-badge {
-  background: var(--blue);
+  background: var(--blue-ink);
   color: var(--white);
 }
 .eco-card-title {
@@ -410,7 +461,7 @@ section { margin-bottom: 2.5rem; }
   font-size: 0.75rem;
   padding: 0.2rem 0.6rem;
   background: var(--bg-alt);
-  border-radius: 20px;
+  border-radius: var(--radius-pill);
   color: var(--text-muted);
   font-weight: 500;
 }
@@ -418,7 +469,7 @@ section { margin-bottom: 2.5rem; }
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  color: var(--blue);
+  color: var(--blue-ink);
   font-size: 0.85rem;
   font-weight: 600;
   margin-top: auto;
@@ -465,11 +516,11 @@ section { margin-bottom: 2.5rem; }
 }
 .eco-flow-node-sub {
   font-size: 0.75rem;
-  color: rgba(255,255,255,0.5);
+  color: rgba(255,255,255,0.72);
   font-family: var(--font-mono);
 }
 .eco-flow-arrow {
-  color: rgba(255,255,255,0.3);
+  color: rgba(255,255,255,0.72);
   font-size: 1.4rem;
   text-align: center;
   line-height: 1;
@@ -510,7 +561,6 @@ section { margin-bottom: 2.5rem; }
     justify-content: flex-start;
     padding: calc(var(--nav-height) + 1.5rem) 1.5rem 2rem;
     gap: 0;
-    box-shadow: -8px 0 24px rgba(0, 0, 0, 0.35);
     transform: translateX(100%);
     transition: transform 0.28s cubic-bezier(0.65, 0, 0.35, 1);
     overflow-y: auto;
@@ -520,7 +570,7 @@ section { margin-bottom: 2.5rem; }
     scrollbar-color: rgba(255,255,255,0.18) transparent;
   }
 
-  .nav-links.open { transform: translateX(0); }
+  .nav-links.open { transform: translateX(0); box-shadow: var(--shadow-float); }
 
   .nav-links li {
     width: 100%;
@@ -536,7 +586,7 @@ section { margin-bottom: 2.5rem; }
     border-bottom: none;
   }
   .nav-links a.active {
-    color: var(--blue);
+    color: var(--blue-on-navy);
     border-bottom: none;
   }
   .nav-links a.active::before {
@@ -591,39 +641,30 @@ section { margin-bottom: 2.5rem; }
 .hero {
   background: var(--navy);
   color: var(--white);
-  padding: 4rem 0 3.5rem;
+  padding: var(--space-12) 0;
   position: relative;
-  overflow: hidden;
-}
-
-.hero::after {
-  content: '';
-  position: absolute;
-  top: 0; right: 0;
-  width: 45%;
-  height: 100%;
-  background: linear-gradient(135deg, transparent 0%, rgba(56, 143, 195, 0.1) 100%);
-  pointer-events: none;
 }
 
 .hero .container { position: relative; z-index: 1; }
 
-.hero h1 { color: var(--white); max-width: 20ch; margin-bottom: 1.5rem; }
-.hero h1 em { color: var(--blue); font-style: italic; }
+.hero h1 { color: var(--on-navy); max-width: 24ch; margin-bottom: var(--space-6); }
+.hero h1 em { color: var(--blue-on-navy); }
+
+/* Úvodná stránka má titulný nadpis (display). */
+.hero--home h1 { font-size: 40px; line-height: 44px; letter-spacing: -1px; max-width: 20ch; }
+@media (min-width: 768px) {
+  .hero--home h1 { font-size: 60px; line-height: 64px; letter-spacing: -1.5px; }
+}
 
 .hero-eyebrow {
   display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 500;
-  letter-spacing: 0.15em;
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
   text-transform: uppercase;
-  color: var(--blue);
-  margin-bottom: 1.25rem;
-  padding: 0.3rem 0.85rem;
-  border: 1px solid var(--blue);
-  border-radius: 99px;
-  background: rgba(56, 143, 195, 0.08);
+  color: var(--blue-on-navy);
+  margin-bottom: var(--space-4);
 }
 
 .hero .lead { color: rgba(255, 255, 255, 0.82); max-width: 62ch; }
@@ -637,7 +678,7 @@ section { margin-bottom: 2.5rem; }
   padding-top: 1.75rem;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   font-size: 0.82rem;
-  color: rgba(255, 255, 255, 0.55);
+  color: rgba(255, 255, 255, 0.72);
 }
 
 .hero-meta span {
@@ -650,14 +691,14 @@ section { margin-bottom: 2.5rem; }
 
 /* Sections */
 .section-number {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--blue);
-  letter-spacing: 0.12em;
+  font-size: 13px;
+  line-height: 16px;
+  color: var(--blue-ink);
+  letter-spacing: 1.5px;
   display: block;
-  margin-bottom: 0.5rem;
+  margin-bottom: var(--space-3);
   text-transform: uppercase;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .section-header {
@@ -670,7 +711,7 @@ section { margin-bottom: 2.5rem; }
 .section-header h2 { margin-top: 0; }
 
 /* Grid */
-.grid { display: grid; gap: 1.25rem; margin: 2rem 0; }
+.grid { display: grid; gap: var(--space-6); margin: var(--space-8) 0; }
 .grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
 .grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
 .grid.cols-4 { grid-template-columns: repeat(4, 1fr); }
@@ -685,7 +726,7 @@ section { margin-bottom: 2.5rem; }
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 1.5rem;
-  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+  transition: border-color 0.2s;
 }
 
 .card h3 { margin-top: 0; margin-bottom: 0.5rem; font-size: 1.1rem; }
@@ -696,7 +737,7 @@ section { margin-bottom: 2.5rem; }
 .card .card-number {
   font-family: var(--font-mono);
   font-size: 0.78rem;
-  color: var(--blue);
+  color: var(--blue-ink);
   letter-spacing: 0.1em;
   margin-bottom: 0.75rem;
   display: block;
@@ -718,14 +759,12 @@ section { margin-bottom: 2.5rem; }
   border-color: var(--blue);
   color: var(--navy);
   text-decoration: none;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(26, 45, 71, 0.08);
 }
 
 .card-link h3 { color: var(--navy); margin-bottom: 0.4rem; }
 .card-link p { color: var(--text-muted); font-size: 0.92rem; }
 .card-link .arrow {
-  color: var(--blue);
+  color: var(--blue-ink);
   font-weight: 700;
   margin-top: 0.75rem;
   display: inline-block;
@@ -735,10 +774,9 @@ section { margin-bottom: 2.5rem; }
 /* Callout */
 .callout {
   background: var(--blue-light);
-  border-left: 3px solid var(--blue);
-  padding: 1.25rem 1.5rem;
-  margin: 2rem 0;
-  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: var(--space-6);
+  margin: var(--space-8) 0;
+  border-radius: var(--radius-sm);
 }
 
 .callout h4 {
@@ -754,10 +792,10 @@ section { margin-bottom: 2.5rem; }
 .callout p { margin-bottom: 0.5rem; color: var(--navy); font-size: 0.94rem; }
 .callout p:last-child { margin-bottom: 0; }
 
-.callout.success { border-left-color: var(--success); background: var(--success-soft); }
+.callout.success { background: var(--success-soft); }
 .callout.success h4 { color: var(--success); }
 
-.callout.warning { border-left-color: var(--warning); background: var(--warning-soft); }
+.callout.warning { background: var(--warning-soft); }
 .callout.warning h4 { color: var(--warning); }
 
 /* Trojuholník: športoviská · aktivity · financie */
@@ -811,7 +849,7 @@ section { margin-bottom: 2.5rem; }
   background: var(--white);
 }
 
-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 22px; }
 
 th, td {
   padding: 0.85rem 1rem;
@@ -821,12 +859,9 @@ th, td {
 }
 
 th {
-  font-weight: 700;
+  font-weight: 600;
   color: var(--navy);
-  background: var(--bg-alt);
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  background: var(--surface-2);
 }
 
 td { color: var(--text); }
@@ -872,7 +907,7 @@ pre code { background: transparent; padding: 0; color: var(--code-text); font-si
 .code-string { color: var(--code-string); }
 .code-key { color: var(--code-key); }
 .code-number { color: var(--code-number); }
-.code-comment { color: var(--code-comment); font-style: italic; }
+.code-comment { color: var(--code-comment); }
 .code-punct { color: #9BA8B8; }
 .code-bool { color: var(--code-number); }
 
@@ -894,7 +929,7 @@ pre code { background: transparent; padding: 0; color: var(--code-text); font-si
 /* Lists */
 ul, ol { max-width: 70ch; margin-bottom: 1rem; padding-left: 1.5rem; }
 ul li, ol li { margin-bottom: 0.5rem; line-height: 1.65; }
-ul li::marker { color: var(--blue); }
+ul li::marker { color: var(--blue-ink); }
 
 /* Pills */
 .pill {
@@ -902,7 +937,7 @@ ul li::marker { color: var(--blue); }
   padding: 0.18rem 0.65rem;
   font-size: 0.7rem;
   font-weight: 600;
-  border-radius: 99px;
+  border-radius: var(--radius-pill);
   background: var(--bg-alt);
   color: var(--text-muted);
   margin-right: 0.3rem;
@@ -966,12 +1001,12 @@ figcaption {
   left: 0;
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  color: var(--blue);
+  color: var(--blue-ink);
   font-weight: 500;
 }
 
 .toc a { color: var(--navy); font-weight: 500; text-decoration: none; }
-.toc a:hover { color: var(--blue); text-decoration: none; }
+.toc a:hover { color: var(--blue-ink); text-decoration: none; }
 
 /* Scenario */
 .scenario {
@@ -986,13 +1021,12 @@ figcaption {
   padding: 1.25rem 1.75rem;
   background: var(--navy);
   color: var(--white);
-  border-bottom: 3px solid var(--blue);
 }
 
 .scenario-header .label {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  color: var(--blue);
+  font-size: 0.75rem;
+  color: var(--blue-on-navy);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   margin-bottom: 0.25rem;
@@ -1021,7 +1055,7 @@ figcaption {
   top: 1rem;
   width: 1.85rem;
   height: 1.85rem;
-  background: var(--blue);
+  background: var(--blue-ink);
   color: var(--white);
   border-radius: 50%;
   display: flex;
@@ -1040,11 +1074,10 @@ figcaption {
 
 /* Footer */
 footer {
-  background: var(--navy);
-  color: rgba(255, 255, 255, 0.7);
+  background: var(--navy-dark);
+  color: rgba(255, 255, 255, 0.78);
   padding: 3rem 0 2rem;
-  margin-top: 6rem;
-  border-top: 3px solid var(--blue);
+  margin-top: var(--space-16);
 }
 
 .footer-inner {
@@ -1058,8 +1091,8 @@ footer {
   font-size: 0.85rem;
 }
 
-.footer-inner a { color: var(--blue); }
-.footer-inner a:hover { color: var(--blue-light); text-decoration: none; }
+.footer-inner a { color: var(--blue-on-navy); }
+.footer-inner a:hover { color: var(--on-navy); text-decoration: none; }
 
 .footer-brand {
   color: var(--white);
@@ -1071,10 +1104,10 @@ footer {
   font-family: var(--font-logo);
 }
 
-.footer-brand em { color: var(--blue); font-style: italic; }
+.footer-brand em { color: var(--blue-on-navy); font-style: italic; }
 
 .footer-tld {
-  color: rgba(255, 255, 255, 0.5);
+  color: rgba(255, 255, 255, 0.72);
   font-weight: 500;
   font-style: normal;
   font-family: var(--font-mono);
@@ -1084,7 +1117,7 @@ footer {
 
 .footer-slogan {
   font-style: italic;
-  color: var(--blue);
+  color: var(--blue-on-navy);
   font-size: 0.9rem;
   font-weight: 600;
   margin-bottom: 0.5rem;
@@ -1106,7 +1139,7 @@ hr { border: none; border-top: 1px solid var(--border); margin: 3rem 0; }
 .divider-ornament {
   text-align: center;
   margin: 4rem 0;
-  color: var(--blue);
+  color: var(--blue-ink);
   font-size: 0.85rem;
   letter-spacing: 0.4rem;
   font-weight: 600;
