@@ -5,9 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Doménový model — SportUp.sk</title>
 <meta name="description" content="Entity systému: Person, Affiliation, Organization, Facility, Activity, Qualification, Consent.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <!-- Favicon & PWA — SportUp Brand v2.0 -->
 <link rel="icon" href="favicon/favicon.ico" sizes="any">
@@ -127,78 +126,78 @@
 
 <!-- Center: AFFILIATION -->
 <rect x="280" y="240" width="160" height="100" rx="10" fill="#1A2D47" stroke="#388FC3" stroke-width="2"/>
-<text x="360" y="272" text-anchor="middle" font-family="Manrope" font-size="15" font-weight="700" fill="#FFFFFF">AFFILIATION</text>
-<text x="360" y="292" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#E8F4FD">person × org × activity</text>
-<text x="360" y="308" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#E8F4FD">sport × discipline</text>
-<text x="360" y="324" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#E8F4FD">valid_from → valid_to</text>
+<text x="360" y="272" text-anchor="middle" font-family="Inter" font-size="15" font-weight="700" fill="#FFFFFF">AFFILIATION</text>
+<text x="360" y="292" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#E3EFF8">person × org × activity</text>
+<text x="360" y="308" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#E3EFF8">sport × discipline</text>
+<text x="360" y="324" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#E3EFF8">valid_from → valid_to</text>
 
 <!-- Top left: PERSON -->
-<rect x="60" y="80" width="150" height="80" rx="10" fill="#E8F4FD" stroke="#388FC3" stroke-width="1.5"/>
-<text x="135" y="110" text-anchor="middle" font-family="Manrope" font-size="15" font-weight="700" fill="#1A2D47">PERSON</text>
-<text x="135" y="130" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2A7AAA">interná identita</text>
-<text x="135" y="146" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2A7AAA">↔ RFO</text>
+<rect x="60" y="80" width="150" height="80" rx="10" fill="#E3EFF8" stroke="#388FC3" stroke-width="1.5"/>
+<text x="135" y="110" text-anchor="middle" font-family="Inter" font-size="15" font-weight="700" fill="#1A2D47">PERSON</text>
+<text x="135" y="130" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2A6F9B">interná identita</text>
+<text x="135" y="146" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2A6F9B">↔ RFO</text>
 
 <!-- Top right: ORGANIZATION -->
-<rect x="510" y="80" width="150" height="80" rx="10" fill="#E8F4FD" stroke="#388FC3" stroke-width="1.5"/>
-<text x="585" y="110" text-anchor="middle" font-family="Manrope" font-size="15" font-weight="700" fill="#1A2D47">ORGANIZATION</text>
-<text x="585" y="130" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2A7AAA">zväzy · kluby · obce</text>
-<text x="585" y="146" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2A7AAA">komerčné ↔ RPO</text>
+<rect x="510" y="80" width="150" height="80" rx="10" fill="#E3EFF8" stroke="#388FC3" stroke-width="1.5"/>
+<text x="585" y="110" text-anchor="middle" font-family="Inter" font-size="15" font-weight="700" fill="#1A2D47">ORGANIZATION</text>
+<text x="585" y="130" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2A6F9B">zväzy · kluby · obce</text>
+<text x="585" y="146" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#2A6F9B">komerčné ↔ RPO</text>
 
 <!-- Top center: ACTIVITY -->
-<rect x="285" y="80" width="150" height="80" rx="10" fill="#F4F6F8" stroke="#C9D1DA" stroke-width="1.5"/>
-<text x="360" y="110" text-anchor="middle" font-family="Manrope" font-size="14" font-weight="700" fill="#1A2D47">ACTIVITY_TYPE</text>
-<text x="360" y="130" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#5E6B7D">športovec · tréner</text>
-<text x="360" y="146" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#5E6B7D">rozhodca · dobrovoľník</text>
+<rect x="285" y="80" width="150" height="80" rx="10" fill="#F3F6F9" stroke="#7C899C" stroke-width="1.5"/>
+<text x="360" y="110" text-anchor="middle" font-family="Inter" font-size="14" font-weight="700" fill="#1A2D47">ACTIVITY_TYPE</text>
+<text x="360" y="130" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#4A5A70">športovec · tréner</text>
+<text x="360" y="146" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#4A5A70">rozhodca · dobrovoľník</text>
 
 <!-- Bottom center: SPORT -->
-<rect x="285" y="400" width="150" height="75" rx="10" fill="#F4F6F8" stroke="#C9D1DA" stroke-width="1.5"/>
-<text x="360" y="427" text-anchor="middle" font-family="Manrope" font-size="14" font-weight="700" fill="#1A2D47">SPORT / DISCIPLINE</text>
-<text x="360" y="447" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#5E6B7D">90 športov</text>
-<text x="360" y="463" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#5E6B7D">odvetvia · kategórie</text>
+<rect x="285" y="400" width="150" height="75" rx="10" fill="#F3F6F9" stroke="#7C899C" stroke-width="1.5"/>
+<text x="360" y="427" text-anchor="middle" font-family="Inter" font-size="14" font-weight="700" fill="#1A2D47">SPORT / DISCIPLINE</text>
+<text x="360" y="447" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#4A5A70">90 športov</text>
+<text x="360" y="463" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#4A5A70">odvetvia · kategórie</text>
 
 <!-- Bottom left: QUALIFICATION -->
-<rect x="60" y="400" width="150" height="75" rx="10" fill="#F4F6F8" stroke="#C9D1DA" stroke-width="1.5"/>
-<text x="135" y="427" text-anchor="middle" font-family="Manrope" font-size="14" font-weight="700" fill="#1A2D47">QUALIFICATION</text>
-<text x="135" y="447" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#5E6B7D">licencie</text>
-<text x="135" y="463" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#5E6B7D">s expiráciou</text>
+<rect x="60" y="400" width="150" height="75" rx="10" fill="#F3F6F9" stroke="#7C899C" stroke-width="1.5"/>
+<text x="135" y="427" text-anchor="middle" font-family="Inter" font-size="14" font-weight="700" fill="#1A2D47">QUALIFICATION</text>
+<text x="135" y="447" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#4A5A70">licencie</text>
+<text x="135" y="463" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#4A5A70">s expiráciou</text>
 
 <!-- Bottom right: CONSENT -->
-<rect x="510" y="400" width="150" height="75" rx="10" fill="#F4F6F8" stroke="#C9D1DA" stroke-width="1.5"/>
-<text x="585" y="427" text-anchor="middle" font-family="Manrope" font-size="14" font-weight="700" fill="#1A2D47">CONSENT</text>
-<text x="585" y="447" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#5E6B7D">osoba × účel</text>
-<text x="585" y="463" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#5E6B7D">× prijímateľ</text>
+<rect x="510" y="400" width="150" height="75" rx="10" fill="#F3F6F9" stroke="#7C899C" stroke-width="1.5"/>
+<text x="585" y="427" text-anchor="middle" font-family="Inter" font-size="14" font-weight="700" fill="#1A2D47">CONSENT</text>
+<text x="585" y="447" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#4A5A70">osoba × účel</text>
+<text x="585" y="463" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#4A5A70">× prijímateľ</text>
 
 <!-- Far right: FACILITY -->
-<rect x="510" y="240" width="150" height="100" rx="10" fill="#388FC3" stroke="#1A2D47" stroke-width="2"/>
-<text x="585" y="272" text-anchor="middle" font-family="Manrope" font-size="15" font-weight="700" fill="#FFFFFF">FACILITY</text>
+<rect x="510" y="240" width="150" height="100" rx="10" fill="#2A6F9B" stroke="#1A2D47" stroke-width="2"/>
+<text x="585" y="272" text-anchor="middle" font-family="Inter" font-size="15" font-weight="700" fill="#FFFFFF">FACILITY</text>
 <text x="585" y="292" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#FFFFFF">športovisko</text>
-<text x="585" y="308" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#FFFFFF">vlastník · prevádzkovateľ</text>
+<text x="585" y="308" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#FFFFFF">vlastník · prevádzkovateľ</text>
 <text x="585" y="324" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#FFFFFF">cestovný ruch</text>
 
 <!-- Far left: EVENT -->
-<rect x="60" y="240" width="150" height="100" rx="10" fill="#F4F6F8" stroke="#C9D1DA" stroke-width="1.5"/>
-<text x="135" y="272" text-anchor="middle" font-family="Manrope" font-size="14" font-weight="700" fill="#1A2D47">EVENT</text>
-<text x="135" y="292" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#5E6B7D">podujatie</text>
-<text x="135" y="308" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#5E6B7D">+ participation</text>
-<text x="135" y="324" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#5E6B7D">+ venue (facility)</text>
+<rect x="60" y="240" width="150" height="100" rx="10" fill="#F3F6F9" stroke="#7C899C" stroke-width="1.5"/>
+<text x="135" y="272" text-anchor="middle" font-family="Inter" font-size="14" font-weight="700" fill="#1A2D47">EVENT</text>
+<text x="135" y="292" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#4A5A70">podujatie</text>
+<text x="135" y="308" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#4A5A70">+ participation</text>
+<text x="135" y="324" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#4A5A70">+ venue (facility)</text>
 
 <!-- DOCUMENT, bottom -->
-<rect x="285" y="510" width="150" height="50" rx="10" fill="#F4F6F8" stroke="#C9D1DA" stroke-width="1.5"/>
-<text x="360" y="532" text-anchor="middle" font-family="Manrope" font-size="13" font-weight="700" fill="#1A2D47">DOCUMENT</text>
-<text x="360" y="548" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#5E6B7D">prehliadky · prílohy</text>
+<rect x="285" y="510" width="150" height="50" rx="10" fill="#F3F6F9" stroke="#7C899C" stroke-width="1.5"/>
+<text x="360" y="532" text-anchor="middle" font-family="Inter" font-size="13" font-weight="700" fill="#1A2D47">DOCUMENT</text>
+<text x="360" y="548" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#4A5A70">prehliadky · prílohy</text>
 
 <!-- Connections -->
-<line x1="210" y1="130" x2="280" y2="250" stroke="#5E6B7D" stroke-width="1"/>
-<line x1="510" y1="130" x2="440" y2="250" stroke="#5E6B7D" stroke-width="1"/>
-<line x1="360" y1="160" x2="360" y2="240" stroke="#5E6B7D" stroke-width="1"/>
-<line x1="360" y1="340" x2="360" y2="400" stroke="#5E6B7D" stroke-width="1"/>
+<line x1="210" y1="130" x2="280" y2="250" stroke="#4A5A70" stroke-width="1"/>
+<line x1="510" y1="130" x2="440" y2="250" stroke="#4A5A70" stroke-width="1"/>
+<line x1="360" y1="160" x2="360" y2="240" stroke="#4A5A70" stroke-width="1"/>
+<line x1="360" y1="340" x2="360" y2="400" stroke="#4A5A70" stroke-width="1"/>
 <line x1="440" y1="290" x2="510" y2="290" stroke="#388FC3" stroke-width="2"/>
-<line x1="210" y1="290" x2="280" y2="290" stroke="#5E6B7D" stroke-width="1"/>
-<line x1="135" y1="160" x2="135" y2="240" stroke="#5E6B7D" stroke-width="1" stroke-dasharray="3 3"/>
-<line x1="135" y1="340" x2="135" y2="400" stroke="#5E6B7D" stroke-width="1" stroke-dasharray="3 3"/>
-<line x1="585" y1="340" x2="585" y2="400" stroke="#5E6B7D" stroke-width="1" stroke-dasharray="3 3"/>
-<line x1="585" y1="160" x2="585" y2="240" stroke="#5E6B7D" stroke-width="1" stroke-dasharray="3 3"/>
-<line x1="360" y1="475" x2="360" y2="510" stroke="#5E6B7D" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="210" y1="290" x2="280" y2="290" stroke="#4A5A70" stroke-width="1"/>
+<line x1="135" y1="160" x2="135" y2="240" stroke="#4A5A70" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="135" y1="340" x2="135" y2="400" stroke="#4A5A70" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="585" y1="340" x2="585" y2="400" stroke="#4A5A70" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="585" y1="160" x2="585" y2="240" stroke="#4A5A70" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="360" y1="475" x2="360" y2="510" stroke="#4A5A70" stroke-width="1" stroke-dasharray="3 3"/>
 </svg>
 <figcaption>Obrázok 2 · Entity a ich vzťahy. Affiliation a Facility sú kľúčové prvotriedne entity. Plné čiary = povinné referencie, prerušované = voliteľné/nepriame vzťahy.</figcaption>
 </figure>

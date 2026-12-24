@@ -5,9 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Príklady — SportUp.sk</title>
 <meta name="description" content="Konkrétne príklady dát a scenárov: registrácia, prestup, multi-role zapojenie, komerčné overenie, športoviská.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="assets/widgets.css">
 <!-- Favicon & PWA — SportUp Brand v2.0 -->
@@ -136,7 +135,7 @@
 <div class="su-panel" style="display:flex;flex-direction:column;gap:0.5rem">
 <div class="su-panel-label">Zdroj zápisu</div>
 <div style="display:flex;align-items:center;gap:9px">
-<div style="width:38px;height:38px;border-radius:9px;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.95rem;flex-shrink:0">K</div>
+<div style="width:38px;height:38px;border-radius:9px;background:var(--blue-ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.95rem;flex-shrink:0">K</div>
 <div><div style="font-weight:700;font-size:0.85rem">Klubový portál</div><div style="font-size:0.72rem;color:var(--text-muted)">certifikovaná aplikácia</div></div>
 </div>
 <div style="font-size:0.78rem;color:var(--text-muted);line-height:1.5">Klub je jeden z oficiálnych zdrojov. Zapisovať smie, lebo je certifikovaný prevádzkovateľom.</div>
@@ -418,9 +417,9 @@
 <div class="su-panel" style="display:flex;flex-direction:column;gap:0.5rem">
 <div class="su-panel-label">Agendy nad dátami</div>
 <div style="font-size:0.82rem;color:var(--navy);line-height:1.6">
-<div style="display:flex;gap:7px;align-items:flex-start;margin-bottom:0.4rem"><span style="color:var(--blue);font-weight:700">·</span> Konflikt záujmov — rozhodca vs. tréner na tom istom zápase</div>
-<div style="display:flex;gap:7px;align-items:flex-start;margin-bottom:0.4rem"><span style="color:var(--blue);font-weight:700">·</span> Demografia — „koľko osôb má viac než 1 rolu?“</div>
-<div style="display:flex;gap:7px;align-items:flex-start"><span style="color:var(--blue);font-weight:700">·</span> Výskum nad projekciou <code>current_affiliations</code></div>
+<div style="display:flex;gap:7px;align-items:flex-start;margin-bottom:0.4rem"><span style="color:var(--blue-ink);font-weight:700">·</span> Konflikt záujmov — rozhodca vs. tréner na tom istom zápase</div>
+<div style="display:flex;gap:7px;align-items:flex-start;margin-bottom:0.4rem"><span style="color:var(--blue-ink);font-weight:700">·</span> Demografia — „koľko osôb má viac než 1 rolu?“</div>
+<div style="display:flex;gap:7px;align-items:flex-start"><span style="color:var(--blue-ink);font-weight:700">·</span> Výskum nad projekciou <code>current_affiliations</code></div>
 </div>
 </div>
 </div>
@@ -614,7 +613,7 @@
 <div class="su-2col" style="display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start">
 <div style="display:flex;flex-direction:column;align-items:center;gap:8px">
 <div class="su-gate" style="width:130px"><div class="su-gate-label">CSRÚ / RFO</div><div class="su-gate-hint">štátny register<br>notifikácia</div></div>
-<div style="color:var(--border-strong);font-size:1.1rem" data-arrow>↓</div>
+<div style="color:var(--muted);font-size:1.1rem" data-arrow>↓</div>
 <div style="background:var(--code-bg);border-radius:10px;padding:0.7rem 0.6rem;text-align:center;width:130px"><div style="color:var(--code-string);font-family:var(--font-mono);font-size:0.64rem;line-height:1.4">PersonDeath<br>Recorded</div></div>
 </div>
 <div>

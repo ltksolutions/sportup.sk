@@ -53,7 +53,7 @@
       const s = steps[i];
       panel.innerHTML =
         '<div style="display:flex;align-items:center;gap:9px;margin-bottom:0.6rem">' +
-          '<span style="width:24px;height:24px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:0.78rem;font-weight:600;flex-shrink:0">' + (i + 1) + '</span>' +
+          '<span style="width:24px;height:24px;border-radius:50%;background:var(--blue-ink);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:0.78rem;font-weight:600;flex-shrink:0">' + (i + 1) + '</span>' +
           '<span style="font-weight:700;font-size:0.95rem;color:#fff">' + esc(s.t) + '</span>' +
         '</div>' +
         '<div style="font-size:0.84rem;line-height:1.55;color:#C8DCEC;margin-bottom:0.7rem">' + s.d + '</div>' +
@@ -77,7 +77,7 @@
   // Scenár 02 — Prestup (reťaz udalostí)
   // ─────────────────────────────────────────────────────────────
   function initTransfer(root) {
-    const C = { blue: '#388FC3', amber: '#B8860B', green: '#2E7D5B', red: '#C8453C' };
+    const C = { blue: '#2A6F9B', amber: '#8A6508', green: '#276C4E', red: '#B3362E' };
     const base = [
       { type: 'TransferRequested', agg: 'aff_nit_kovac_2026', when: '2026-06-15 14:22', desc: 'HK Nitra iniciuje prestup. Vznikne nová afiliácia v stave pending_transfer.', c: C.blue },
       { type: 'AffiliationTerminated', agg: 'aff_bb_kovac_2023', when: '2026-07-01 00:00', desc: 'K účinnému dátumu sa pôvodná afiliácia v Banskej Bystrici ukončí (reason: transfer).', c: C.amber },
@@ -97,7 +97,7 @@
         row.className = 'su-tl-row';
         row.innerHTML =
           '<div style="display:flex;flex-direction:column;align-items:center">' +
-            '<div class="su-tl-dot" style="background:' + (on ? e.c : 'var(--bg-alt)') + ';color:' + (on ? '#fff' : 'var(--border-strong)') + ';border:2px solid ' + (on ? e.c : 'var(--border)') + '">' + (k + 1) + '</div>' +
+            '<div class="su-tl-dot" style="background:' + (on ? e.c : 'var(--bg-alt)') + ';color:' + (on ? '#fff' : 'var(--muted)') + ';border:2px solid ' + (on ? e.c : 'var(--border)') + '">' + (k + 1) + '</div>' +
             (isLast ? '' : '<div class="su-tl-line" style="background:' + (on ? e.c : 'var(--border)') + '"></div>') +
           '</div>' +
           '<div style="padding-bottom:' + (isLast ? '0' : '1rem') + ';opacity:' + (on ? '1' : '0.45') + ';transition:opacity 0.3s">' +
@@ -130,9 +130,9 @@
   // ─────────────────────────────────────────────────────────────
   function initMultirole(root) {
     const roles = [
-      { id: 'aff_1', role: 'Profesionálny športovec', org: 'AC Košice', orgtype: 'atletický klub', sport: 'Atletika', disc: 'Trailový beh', code: 'SK-ATH · SK-ATH-TRAIL', from: '2018-01-01', to: null, color: '#388FC3', icon: '▲' },
-      { id: 'aff_2', role: 'Tréner', org: 'ŠK Detva', orgtype: 'bežecký klub', sport: 'Atletika', disc: 'Mládež', code: 'SK-ATH · SK-ATH-YOUTH', from: '2022-09-01', to: null, color: '#2E7D5B', icon: '◆' },
-      { id: 'aff_3', role: 'Dobrovoľník', org: 'OV Tatry Ultra 2026', orgtype: 'organizátor podujatia', sport: 'Atletika', disc: '—', code: 'SK-ATH', from: '2026-08-15', to: '2026-09-05', color: '#B8860B', icon: '●' },
+      { id: 'aff_1', role: 'Profesionálny športovec', org: 'AC Košice', orgtype: 'atletický klub', sport: 'Atletika', disc: 'Trailový beh', code: 'SK-ATH · SK-ATH-TRAIL', from: '2018-01-01', to: null, color: '#2A6F9B', icon: '▲' },
+      { id: 'aff_2', role: 'Tréner', org: 'ŠK Detva', orgtype: 'bežecký klub', sport: 'Atletika', disc: 'Mládež', code: 'SK-ATH · SK-ATH-YOUTH', from: '2022-09-01', to: null, color: '#276C4E', icon: '◆' },
+      { id: 'aff_3', role: 'Dobrovoľník', org: 'OV Tatry Ultra 2026', orgtype: 'organizátor podujatia', sport: 'Atletika', disc: '—', code: 'SK-ATH', from: '2026-08-15', to: '2026-09-05', color: '#8A6508', icon: '●' },
       { id: 'aff_4', role: 'Športový rozhodca', org: 'ŠK Rapid', orgtype: 'šachový klub', sport: 'Šach', disc: 'Rapid', code: 'SK-SCH · SK-SCH-RAPID', from: '2020-03-10', to: null, color: '#8250C4', icon: '■' }
     ];
     const wrap = root.querySelector('[data-roles]');
@@ -157,7 +157,7 @@
         const validity = r.to ? (r.from + ' → ' + r.to) : ('od ' + r.from + ' · trvá');
         detail.innerHTML =
           '<div style="display:flex;align-items:center;gap:9px;margin-bottom:0.7rem">' +
-            '<span style="color:' + r.color + ';font-size:0.85rem">' + r.icon + '</span>' +
+            '<span style="color:var(--code-text);font-size:0.85rem">' + r.icon + '</span>' +
             '<span style="color:#fff;font-weight:700;font-size:0.98rem">' + esc(r.role) + '</span>' +
             '<span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--code-comment);margin-left:auto">' + esc(r.id) + '</span>' +
           '</div>' +
@@ -196,7 +196,7 @@
       fields.forEach((f) => {
         const row = document.createElement('div');
         row.style.cssText = 'display:flex;justify-content:space-between;gap:10px;font-size:0.8rem;padding:0.3rem 0;border-bottom:1px dashed var(--border);transition:all 0.3s';
-        const strikeCss = strike ? 'text-decoration:line-through;color:var(--border-strong)' : 'color:var(--navy)';
+        const strikeCss = strike ? 'text-decoration:line-through;color:var(--muted)' : 'color:var(--navy)';
         row.innerHTML = '<span style="color:var(--text-soft)">' + esc(f.k) + '</span><span style="font-weight:500;' + strikeCss + '">' + esc(f.v) + '</span>';
         box.appendChild(row);
       });
@@ -248,9 +248,9 @@
       affs.forEach((a, k) => {
         const done = k <= activeUpTo;
         const row = document.createElement('div');
-        row.style.cssText = 'display:flex;align-items:center;gap:10px;padding:0.6rem 0.8rem;border-radius:9px;border:1px solid ' + (done ? '#E0A9A4' : 'var(--border)') + ';background:' + (done ? 'var(--danger-soft)' : 'var(--white)') + ';transition:all 0.35s';
+        row.style.cssText = 'display:flex;align-items:center;gap:10px;padding:0.6rem 0.8rem;border-radius:9px;border:1px solid ' + (done ? '#B3362E' : 'var(--border)') + ';background:' + (done ? 'var(--danger-soft)' : 'var(--white)') + ';transition:all 0.35s';
         row.innerHTML =
-          '<span style="width:22px;height:22px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;background:' + (done ? 'var(--danger)' : 'var(--bg-alt)') + ';color:' + (done ? '#fff' : 'var(--border-strong)') + '">' + (done ? '\u2715' : (k + 1)) + '</span>' +
+          '<span style="width:22px;height:22px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;background:' + (done ? 'var(--danger)' : 'var(--bg-alt)') + ';color:' + (done ? '#fff' : 'var(--muted)') + '">' + (done ? '\u2715' : (k + 1)) + '</span>' +
           '<div style="flex:1"><div style="font-weight:600;font-size:0.83rem;color:var(--navy)">' + esc(a.org) + '</div><div style="font-family:var(--font-mono);font-size:0.66rem;color:var(--text-soft)">' + esc(a.agg) + '</div></div>' +
           '<span style="font-size:0.68rem;color:var(--text-soft);background:var(--bg-alt);padding:0.15rem 0.5rem;border-radius:99px;text-transform:uppercase;letter-spacing:0.04em">' + esc(a.src) + '</span>' +
           (done ? '<span style="font-family:var(--font-mono);font-size:0.66rem;color:var(--danger);font-weight:600">terminated</span>' : '');
@@ -267,7 +267,7 @@
       }, 600);
     });
     root.querySelector('[data-reset]').addEventListener('click', () => {
-      stop(); build(-1); status.textContent = ''; note.style.opacity = '0'; arrow.style.color = 'var(--border-strong)';
+      stop(); build(-1); status.textContent = ''; note.style.opacity = '0'; arrow.style.color = 'var(--muted)';
     });
     build(-1);
   }
@@ -278,16 +278,16 @@
   function initFacility(root) {
     const data = {
       sport: [
-        { t: 'Športové zväzy (SBA, SHF, SZH)', d: 'priraďujú halu k ligovým zápasom', c: '#388FC3' },
-        { t: 'Rezervačné systémy', d: 'ponúkajú voľné termíny na hale', c: '#388FC3' },
-        { t: 'Obec / magistrát', d: 'podklad pre výročné hlásenie o infraštruktúre', c: '#388FC3' },
-        { t: 'Verejné obstarávanie', d: 'presný popis objektu pre údržbu', c: '#388FC3' }
+        { t: 'Športové zväzy (SBA, SHF, SZH)', d: 'priraďujú halu k ligovým zápasom', c: '#2A6F9B' },
+        { t: 'Rezervačné systémy', d: 'ponúkajú voľné termíny na hale', c: '#2A6F9B' },
+        { t: 'Obec / magistrát', d: 'podklad pre výročné hlásenie o infraštruktúre', c: '#2A6F9B' },
+        { t: 'Verejné obstarávanie', d: 'presný popis objektu pre údržbu', c: '#2A6F9B' }
       ],
       tour: [
-        { t: 'Verejná mapa SportUp', d: 'hala viditeľná cez otvorené API', c: '#B8860B' },
-        { t: 'Turistické platformy', d: 'visitslovakia.com, GoŽilina ju zobrazia', c: '#B8860B' },
-        { t: 'Ubytovanie v okolí', d: 'penzióny a hotely napojené na lokalitu', c: '#B8860B' },
-        { t: 'Dostupnosť a mobilita', d: 'MHD 120 m, 95 parkovacích miest, EV nabíjanie', c: '#B8860B' }
+        { t: 'Verejná mapa SportUp', d: 'hala viditeľná cez otvorené API', c: '#8A6508' },
+        { t: 'Turistické platformy', d: 'visitslovakia.com, GoŽilina ju zobrazia', c: '#8A6508' },
+        { t: 'Ubytovanie v okolí', d: 'penzióny a hotely napojené na lokalitu', c: '#8A6508' },
+        { t: 'Dostupnosť a mobilita', d: 'MHD 120 m, 95 parkovacích miest, EV nabíjanie', c: '#8A6508' }
       ]
     };
     const box = root.querySelector('[data-consumers]');
@@ -309,9 +309,9 @@
       tabSport.classList.toggle('is-active', s);
       tabTour.classList.toggle('is-active', !s);
       // Cestovný ruch používa jantárovú (amber) namiesto navy pre aktívny stav
-      tabTour.style.background = s ? '' : '#B8860B';
+      tabTour.style.background = s ? '' : '#8A6508';
       tabTour.style.color = s ? '' : '#fff';
-      tabSport.style.background = s ? '#388FC3' : '';
+      tabSport.style.background = s ? '#2A6F9B' : '';
       tabSport.style.color = s ? '#fff' : '';
       render(m);
     }
@@ -344,7 +344,7 @@
       valid_from: { t: 'Platný od', d: 'Dátum vstupu verzie účelu do platnosti. Existujúce súhlasy odkazujú na konkrétnu verziu.' }
     };
     var examples = [
-      { id: 'reg', label: 'Registrácia športovca', person: 'športovec', color: '#388FC3', data: {
+      { id: 'reg', label: 'Registrácia športovca', person: 'športovec', color: '#2A6F9B', data: {
         purpose_code: '"REG-SPORTOVEC-001"', version: '"1.0"', inheritance_level: '0',
         applicable_scope: '{ sports: "all", roles: ["amatersky_sportovec", "profesionalny_sportovec"] }',
         label_sk: '"Registrácia športovca v zväze a klube"',
@@ -355,7 +355,7 @@
         applies_to_minors: '"with_guardian_consent"', transfer_to_third_country: 'false',
         automated_decision_making: 'false', status: '"active"', valid_from: '"2026-09-01"'
       } },
-      { id: 'trener', label: 'Registrácia trénera', person: 'tréner', color: '#2E7D5B', data: {
+      { id: 'trener', label: 'Registrácia trénera', person: 'tréner', color: '#276C4E', data: {
         purpose_code: '"REG-TRENER-001"', version: '"1.0"', inheritance_level: '0',
         applicable_scope: '{ sports: "all", roles: ["trener"] }',
         label_sk: '"Registrácia trénera"',
@@ -366,7 +366,7 @@
         applies_to_minors: '"not_applicable"', transfer_to_third_country: 'false',
         automated_decision_making: 'false', status: '"active"', valid_from: '"2026-09-01"'
       } },
-      { id: 'foto', label: 'Foto maloletého (marketing)', person: 'maloletý', color: '#B8860B', data: {
+      { id: 'foto', label: 'Foto maloletého (marketing)', person: 'maloletý', color: '#8A6508', data: {
         purpose_code: '"MKT-FOTO-001-MALOLETY"', version: '"1.0"', inheritance_level: '1',
         applicable_scope: '{ sports: "all", roles: ["amatersky_sportovec"] }',
         label_sk: '"Foto/video maloletého na propagáciu"',
@@ -377,7 +377,7 @@
         applies_to_minors: '"with_guardian_consent + assent"', transfer_to_third_country: 'false',
         automated_decision_making: 'false', status: '"active"', valid_from: '"2026-09-01"'
       } },
-      { id: 'doping', label: 'Anti-doping test', person: 'športovec', color: '#C8453C', data: {
+      { id: 'doping', label: 'Anti-doping test', person: 'športovec', color: '#B3362E', data: {
         purpose_code: '"ZDR-ANTIDOPING-001"', version: '"1.0"', inheritance_level: '2',
         applicable_scope: '{ sports: "all", roles: ["profesionalny_sportovec"] }',
         label_sk: '"Anti-doping testovanie (ADAMS)"',
@@ -443,13 +443,13 @@
 
   function initLayers(root) {
     var layers = [
-      { n: 0, w: 100, color: '#388FC3', title: 'Univerzálne', scope: 'Pre všetky športy a organizácie', count: '~50',
+      { n: 0, w: 100, color: '#2A6F9B', title: 'Univerzálne', scope: 'Pre všetky športy a organizácie', count: '~50',
         ex: ['Registrácia osoby, športovca, trénera, rozhodcu', 'Prestupy a účasť na súťažiach', 'Štatistika a demografia', 'Dotácie a členské'],
         note: 'Pokrýva ~90 % prevádzky. Platí rovnako pre športovca, trénera, rozhodcu, delegáta, dobrovoľníka aj lekára.' },
-      { n: 1, w: 80, color: '#2E7D5B', title: 'Kategóriové', scope: 'Podľa typu športu alebo subjektu', count: '~15–20',
+      { n: 1, w: 80, color: '#276C4E', title: 'Kategóriové', scope: 'Podľa typu športu alebo subjektu', count: '~15–20',
         ex: ['Pre-match medical clearance pre úpolové športy', 'Rezervácie športovísk pre hotely a kluby', 'Akreditácie pre organizátorov'],
         note: 'Pridáva sa podľa charakteru športu alebo typu oficiálneho zdroja (zväz, klub, mesto, komerčný subjekt).' },
-      { n: 2, w: 60, color: '#B8860B', title: 'Špecifické', scope: 'Pridávajú národné zväzy alebo rezort', count: '~40–60',
+      { n: 2, w: 60, color: '#8A6508', title: 'Špecifické', scope: 'Pridávajú národné zväzy alebo rezort', count: '~40–60',
         ex: ['Evidencia zbraní (streľba)', 'Biologický pas (cyklistika, atletika)', 'Turistické štatistiky športovísk'],
         note: 'Tu sa prejaví rozmanitosť 90 športov a ich odvetví — napr. Futbal má odvetvia Futbal, Futsal, Plážový futbal.' },
       { n: 3, w: 40, color: '#8250C4', title: 'Disciplinárne', scope: 'Veľmi výnimočné', count: 'jednotky',
@@ -524,9 +524,9 @@
     var runBtn = root.querySelector('[data-bulk-run]');
     var resetBtn = root.querySelector('[data-bulk-reset]');
     var statusStyle = {
-      created: { bg: '#EAF5EE', bd: '#2E7D5B', fg: '#2E7D5B', tag: '✓ created' },
+      created: { bg: '#E6F2EC', bd: '#276C4E', fg: '#276C4E', tag: '✓ created' },
       matched: { bg: 'var(--blue-light)', bd: 'var(--blue)', fg: 'var(--blue-dark)', tag: '⇄ matched' },
-      rejected: { bg: 'var(--danger-soft)', bd: '#E0A9A4', fg: 'var(--danger)', tag: '✕ rejected' }
+      rejected: { bg: 'var(--danger-soft)', bd: '#B3362E', fg: 'var(--danger)', tag: '✕ rejected' }
     };
     function paintRow(el, r, revealed) {
       var s = statusStyle[r.status];
@@ -575,7 +575,7 @@
     var views = {
       sport: {
         label: 'Konzument: šport (zväz, rezervačný systém)',
-        accent: 'var(--blue)',
+        accent: 'var(--blue-ink)',
         rows: [
           ['Účel', 'POD-SPORTOVISKO-001'],
           ['Prístup', 'priradenie k ligovému zápasu, rezervácie'],
@@ -585,7 +585,7 @@
       },
       tourism: {
         label: 'Konzument: cestovný ruch (TIC, OOCR)',
-        accent: '#2E7D5B',
+        accent: '#276C4E',
         rows: [
           ['Účel', 'TUR-KATALOG-001 · TUR-PODUJATIE-001'],
           ['Prístup', 'read-only, verejná mapa a kalendár'],
@@ -619,9 +619,9 @@
       { purpose: 'FIN-DOTACIA-001', label: 'Vyplatené dotácie', action: 'retain', why: 'Zákonná archivačná lehota 10 rokov (čl. 17 ods. 3 písm. b) — nemožno zmazať.' }
     ];
     var actStyle = {
-      delete: { bg: 'var(--danger-soft)', bd: '#E0A9A4', fg: 'var(--danger)', tag: 'Zmazať', ico: '✕' },
+      delete: { bg: 'var(--danger-soft)', bd: '#B3362E', fg: 'var(--danger)', tag: 'Zmazať', ico: '✕' },
       anonymize: { bg: 'var(--blue-light)', bd: 'var(--blue)', fg: 'var(--blue-dark)', tag: 'Anonymizovať', ico: '≈' },
-      retain: { bg: '#FBF3E0', bd: '#D9B54A', fg: '#8A6D1A', tag: 'Zachovať', ico: '⚿' }
+      retain: { bg: '#FAF3E0', bd: '#8A6508', fg: '#8A6508', tag: 'Zachovať', ico: '⚿' }
     };
     var list = root.querySelector('[data-erasure-list]');
     var detail = root.querySelector('[data-erasure-detail]');
@@ -638,7 +638,7 @@
       el.addEventListener('click', function () {
         if (activeEl) activeEl.classList.remove('is-active');
         activeEl = el; el.classList.add('is-active');
-        detail.innerHTML = '<div style="display:flex;align-items:center;gap:8px;margin-bottom:0.5rem"><span style="font-family:var(--font-mono);font-size:0.72rem;color:' + s.fg + ';font-weight:600">' + s.ico + ' ' + esc(s.tag) + '</span><span style="font-family:var(--font-mono);font-size:0.7rem;color:var(--code-comment)">' + esc(it.purpose) + '</span></div><div style="color:var(--code-text);font-size:0.84rem;line-height:1.55">' + esc(it.why) + '</div>';
+        detail.innerHTML = '<div style="display:flex;align-items:center;gap:8px;margin-bottom:0.5rem"><span style="font-family:var(--font-mono);font-size:0.72rem;color:var(--code-text);font-weight:600">' + s.ico + ' ' + esc(s.tag) + '</span><span style="font-family:var(--font-mono);font-size:0.7rem;color:var(--code-comment)">' + esc(it.purpose) + '</span></div><div style="color:var(--code-text);font-size:0.84rem;line-height:1.55">' + esc(it.why) + '</div>';
       });
       list.appendChild(el);
     });
@@ -652,7 +652,7 @@
     var views = {
       valid: {
         label: 'Prípad A — platný certifikát',
-        color: '#2E7D5B', bg: '#EAF5EE',
+        color: '#276C4E', bg: '#E6F2EC',
         badge: '✓ afiliácia aktivovaná',
         body: '<div style="font-size:0.83rem;color:var(--navy);line-height:1.6;margin-bottom:0.7rem">Zuzana má platný <code>KVL-SAFEGUARDING-001</code>. Policy engine overí certifikát a <strong>aktivuje</strong> dobrovoľnícku afiliáciu s prístupom k maloletým.</div>' +
           '<div style="font-family:var(--font-mono);font-size:0.72rem;background:var(--code-bg);color:var(--code-string);padding:0.6rem 0.7rem;border-radius:6px;line-height:1.7">status: <strong>active</strong><br>works_with_minors: true<br>safeguarding_verified: <strong>true</strong></div>'
@@ -686,48 +686,48 @@
     const CENTER = { name: 'Nová Baňa', x: 50, y: 52, lat: 48.4245, lng: 18.6390 };
     const POINTS = [
       { id: 'hall', kind: 'venue', name: 'Mestská športová hala', cat: 'sport',
-        x: 46, y: 45, lat: 48.4260, lng: 18.6350, dist: 0.4, icon: '◆', color: '#388FC3',
+        x: 46, y: 45, lat: 48.4260, lng: 18.6350, dist: 0.4, icon: '◆', color: '#2A6F9B',
         amen: ['parking', 'wifi'], sports: 'volejbal · basketbal · florbal',
         note: 'Indoor hala, 3 športy, bezbariérová.' },
       { id: 'ferrata', kind: 'venue', name: 'Via ferrata Zvonička', cat: 'activity',
-        x: 44, y: 40, lat: 48.4270, lng: 18.6410, dist: 1.5, icon: '▲', color: '#B8860B',
+        x: 44, y: 40, lat: 48.4270, lng: 18.6410, dist: 1.5, icon: '▲', color: '#8A6508',
         amen: ['parking'], sports: 'lezenie · via ferrata · rodiny',
         url: 'https://zvonickanb.sk/ferrata/',
         note: 'Detský via ferratový areál — 285 m ferratových ciest v 3 sektoroch, vhodné pre začiatočníkov a rodiny.' },
       { id: 'eden-hotel', kind: 'venue', name: 'Tekovský EDEN — hotel & aquapark', cat: 'stay',
-        x: 56, y: 30, lat: 48.4662, lng: 18.6372, dist: 4.6, icon: '⬢', color: '#2E7D5B',
+        x: 56, y: 30, lat: 48.4662, lng: 18.6372, dist: 4.6, icon: '⬢', color: '#276C4E',
         amen: ['pool', 'spa', 'parking', 'wifi'], sports: 'ubytovanie · aquapark · bazén',
         url: 'https://www.tekovskyeden.sk',
         note: 'Rodinný rezort na Rekreačnej ceste — hotel, kúpalisko a aquapark.' },
       { id: 'eden-park', kind: 'venue', name: 'Tekovský EDEN — rodinný park', cat: 'sport',
-        x: 60, y: 33, lat: 48.4658, lng: 18.6378, dist: 4.7, icon: '◆', color: '#388FC3',
+        x: 60, y: 33, lat: 48.4658, lng: 18.6378, dist: 4.7, icon: '◆', color: '#2A6F9B',
         amen: ['parking'], sports: 'rodinný park · 25+ atrakcií',
         url: 'https://www.tekovskyeden-rodinnypark.sk',
         note: 'Moderný detský park s 25+ certifikovanými atrakciami (lezecké siete, trampolína, lanovka).' },
       { id: 'tajch', kind: 'venue', name: 'Jazero Tajch', cat: 'sport',
-        x: 40, y: 58, lat: 48.4558, lng: 18.6364, dist: 2.4, icon: '◆', color: '#388FC3',
+        x: 40, y: 58, lat: 48.4558, lng: 18.6364, dist: 2.4, icon: '◆', color: '#2A6F9B',
         amen: ['parking'], sports: 'kúpanie · plávanie · pláž. volejbal',
         url: 'https://www.kamnavylet.sk/sk/atrakcia/tajch-nova-bana',
         note: 'Historická vodná nádrž (1792–94) s rekreačným areálom — kúpanie, volejbal, badminton, plážový volejbal.' },
       { id: 'tktajch', kind: 'venue', name: 'TK Tajch — tenisové kurty', cat: 'sport',
-        x: 43, y: 61, lat: 48.4560, lng: 18.6372, dist: 2.5, icon: '◆', color: '#388FC3',
+        x: 43, y: 61, lat: 48.4560, lng: 18.6372, dist: 2.5, icon: '◆', color: '#2A6F9B',
         amen: ['parking'], sports: 'tenis · klub · rezervácie',
         url: 'https://www.tktajchnovabana.sk/',
         note: 'Tenisový klub na Tajchu — kurty pre verejnosť s online rezerváciou, mládežnícka príprava.' },
       { id: 'pension', kind: 'venue', name: 'Penzión Zlatý potok', cat: 'stay',
-        x: 58, y: 60, lat: 48.4200, lng: 18.6480, dist: 1.2, icon: '⬢', color: '#2E7D5B',
+        x: 58, y: 60, lat: 48.4200, lng: 18.6480, dist: 1.2, icon: '⬢', color: '#276C4E',
         amen: ['pool', 'tennis', 'spa', 'ebike', 'parking'], sports: 'bazén · tenis · SPA',
         note: 'Ubytovanie s bazénom, SPA a požičovňou e-bikov. (ukážkový bod)' },
       { id: 'trail', kind: 'venue', name: 'Tajch — okruh pre bicykle', cat: 'activity',
-        x: 66, y: 50, lat: 48.4500, lng: 18.6420, dist: 2.1, icon: '▲', color: '#B8860B',
+        x: 66, y: 50, lat: 48.4500, lng: 18.6420, dist: 2.1, icon: '▲', color: '#8A6508',
         amen: ['ebike', 'bike_trail'], sports: 'cyklo · e-bike · 12 km',
         note: 'Okruh 12 km, náročnosť stredná — vhodné na e-bike. (ukážkový bod)' },
       { id: 'event', kind: 'event', name: 'Pohronský e-bike maratón', cat: 'event',
-        x: 46, y: 45, lat: 48.4265, lng: 18.6390, dist: 0.4, icon: '★', color: '#C8453C',
+        x: 46, y: 45, lat: 48.4265, lng: 18.6390, dist: 0.4, icon: '★', color: '#B3362E',
         amen: ['ebike'], sports: 'sobota 11. 7. · 09:00',
         note: 'Verejné podujatie — dá sa prísť aj len fandiť. (ukážkový bod)' },
       { id: 'golf', kind: 'venue', name: 'Tri Duby Golf Resort', cat: 'sport',
-        x: 70, y: 30, lat: 48.6350, lng: 19.1400, dist: 38.0, icon: '◆', color: '#2E7D5B',
+        x: 70, y: 30, lat: 48.6350, lng: 19.1400, dist: 38.0, icon: '◆', color: '#276C4E',
         amen: ['parking'], sports: 'golf · 18 jamiek · PAR 71',
         url: 'https://tridubygolf.sk',
         note: '18-jamkové golfové ihrisko (PAR 71, 5571 m) na úpätí Kremnických vrchov pri Sliači — golfová škola, tábory, turnaje.' }
@@ -759,7 +759,7 @@
         when: 'ne 12. 7. · 13:00', official: false, community: 'local_community', tags: ['seniori', 'rodinne'] }
     ];
     const SRC_COLORS = {
-      zvaz: '#388FC3', mesto: '#2E7D5B', obec: '#B8860B', klub: '#8250C4', komercny: '#5E6B7D'
+      zvaz: '#2A6F9B', mesto: '#276C4E', obec: '#8A6508', klub: '#8250C4', komercny: '#4A5A70'
     };
     let calMode = 'all'; // 'all' | 'community'
 
@@ -767,21 +767,21 @@
     // 1 reálny (MFK Nová Baňa, V. liga SsFZ) + ukážkové iné športy,
     // nech to nie je len o futbale. Každý zápas má GPS štadióna → mapa + Naviguj ma.
     const MATCHES = [
-      { id: 'mch_hlinik_mfknb', sport: 'Futbal', sportColor: '#2E7D5B',
+      { id: 'mch_hlinik_mfknb', sport: 'Futbal', sportColor: '#276C4E',
         competition: 'V. liga SsFZ — Juh', home: 'OFK Hliník n/Hronom', away: 'MFK Nová Baňa',
         when: 'so 16. 5. · 17:00', status: 'finished', score: '2 : 1',
         venue: 'Ihrisko Hliník nad Hronom', lat: 48.4390, lng: 18.5970, dist: 8.2,
         club_url: 'https://sportnet.sme.sk/futbalnet/k/mfk-nova-bana/', real: true },
-      { id: 'mch_mfknb_krtis', sport: 'Futbal', sportColor: '#2E7D5B',
+      { id: 'mch_mfknb_krtis', sport: 'Futbal', sportColor: '#276C4E',
         competition: 'V. liga SsFZ — Juh', home: 'MFK Nová Baňa', away: 'MFK Baník Veľký Krtíš',
         when: 'so 1. 11. · 14:00', status: 'finished', score: '5 : 0',
         venue: 'Mestský futbalový štadión, Nová Baňa', lat: 48.4210, lng: 18.6470, dist: 0.6,
         club_url: 'https://sportnet.sme.sk/futbalnet/k/mfk-nova-bana/', real: true },
-      { id: 'mch_hokej', sport: 'Hokej', sportColor: '#388FC3',
+      { id: 'mch_hokej', sport: 'Hokej', sportColor: '#2A6F9B',
         competition: '2. hokejová liga — Stred', home: 'HK Nová Baňa', away: 'HK Baník B. Štiavnica',
         when: 'ne 12. 7. · 18:00', status: 'scheduled', score: null,
         venue: 'Zimný štadión žiar nad Hronom', lat: 48.5900, lng: 18.8490, dist: 22.0, real: false },
-      { id: 'mch_basket', sport: 'Basketbal', sportColor: '#B8860B',
+      { id: 'mch_basket', sport: 'Basketbal', sportColor: '#8A6508',
         competition: 'Oblastná basketbalová súťaž', home: 'BK Nová Baňa', away: 'MBK Žiar nad Hronom',
         when: 'so 11. 7. · 16:00', status: 'scheduled', score: null,
         venue: 'Mestská športová hala, Nová Baňa', lat: 48.4260, lng: 18.6350, dist: 0.4, real: false },
@@ -790,11 +790,11 @@
         when: 'ne 12. 7. · 10:00', status: 'scheduled', score: null,
         venue: 'TK Tajch — tenisové kurty', lat: 48.4560, lng: 18.6372, dist: 2.5,
         club_url: 'https://www.tktajchnovabana.sk/', real: false },
-      { id: 'mch_atletika', sport: 'Atletika', sportColor: '#C8453C',
+      { id: 'mch_atletika', sport: 'Atletika', sportColor: '#B3362E',
         competition: 'Stredoslovenský atletický míting', home: 'AŠK Nová Baňa', away: '— (otvorené preteky)',
         when: 'so 11. 7. · 10:00', status: 'scheduled', score: null,
         venue: 'Atletický štadión Ban. Bystrica', lat: 48.7350, lng: 19.1460, dist: 42.0, real: false },
-      { id: 'mch_golf', sport: 'Golf', sportColor: '#2E7D5B',
+      { id: 'mch_golf', sport: 'Golf', sportColor: '#276C4E',
         competition: 'SKGA — klubový turnaj', home: 'Tri Duby Golf', away: '— (otvorený turnaj, 54 hráčov)',
         when: 'so 11. 7. · 08:30', status: 'scheduled', score: null,
         venue: 'Tri Duby Golf Resort', lat: 48.6350, lng: 19.1400, dist: 38.0,
@@ -806,12 +806,12 @@
     // Organizovaná vzdelávacia/rekreačná aktivita — NIE súťaž. Cieľová skupina
     // (deti/dospelí), safeguarding pri maloletých, prihlasovanie cez web.
     const CAMPS = [
-      { id: 'camp_mfknb', sport: 'Futbal', sportColor: '#2E7D5B',
+      { id: 'camp_mfknb', sport: 'Futbal', sportColor: '#276C4E',
         name: 'Letný futbalový kemp', org: 'MFK Nová Baňa',
         audience: 'deti 7–14', minors: true, when: '14.–18. 7. 2026', priceFrom: 89,
         venue: 'Mestský futbalový štadión, Nová Baňa', lat: 48.4210, lng: 18.6470, dist: 0.6,
         url: 'https://mfknovabana.sk/', real: true },
-      { id: 'camp_golf', sport: 'Golf', sportColor: '#B8860B',
+      { id: 'camp_golf', sport: 'Golf', sportColor: '#8A6508',
         name: 'Junior Golf Camp', org: 'Tri Duby Golf Resort',
         audience: 'deti 8–16', minors: true, when: 'jl–aug 2026 (viac turnusov)', priceFrom: 149,
         venue: 'Tri Duby Golf Resort', lat: 48.6350, lng: 19.1400, dist: 38.0,
@@ -821,7 +821,7 @@
         audience: 'deti 6–12', minors: true, when: '21.–25. 7. 2026', priceFrom: 79,
         venue: 'TK Tajch — tenisové kurty', lat: 48.4560, lng: 18.6372, dist: 2.5,
         url: 'https://www.tktajchnovabana.sk/', real: false },
-      { id: 'camp_kondicny', sport: 'Kondičný', sportColor: '#388FC3',
+      { id: 'camp_kondicny', sport: 'Kondičný', sportColor: '#2A6F9B',
         name: 'Kondičný kemp pre dospelých', org: 'Športové centrum Nová Baňa',
         audience: 'dospelí', minors: false, when: 'víkend 19.–20. 7. 2026', priceFrom: 59,
         venue: 'Mestská športová hala, Nová Baňa', lat: 48.4260, lng: 18.6350, dist: 0.4,
@@ -1300,11 +1300,11 @@
       pkgBox.innerHTML =
         '<div class="su-pkg-title"><span class="su-pkg-badge">Víkendový balíček</span> E-bike víkend v Novej Bani</div>' +
         '<div class="su-pkg-flow">' +
-          pkgCard('Ubytovanie', stay.name, 'bazén · SPA · požičiavajú e-biky', '#2E7D5B') +
+          pkgCard('Ubytovanie', stay.name, 'bazén · SPA · požičiavajú e-biky', '#276C4E') +
           pkgArrow() +
-          pkgCard('Aktivita', act.name, 'okruh 12 km, vhodné na e-bike', '#B8860B') +
+          pkgCard('Aktivita', act.name, 'okruh 12 km, vhodné na e-bike', '#8A6508') +
           pkgArrow() +
-          pkgCard('Podujatie', ev.name, 'sobota ráno, verejné', '#C8453C') +
+          pkgCard('Podujatie', ev.name, 'sobota ráno, verejné', '#B3362E') +
         '</div>' +
         '<div class="su-pkg-src">Zložené za behu z <b>verejných</b> dát: miesta z registra (vrstva A) · trasa z OpenStreetMap (B) · dostupnosť z externého API (C). Žiadne osobné údaje.</div>';
     }
@@ -1344,7 +1344,7 @@
         : EVENTS;
       calBox.innerHTML = '';
       rows.forEach((e) => {
-        const col = SRC_COLORS[e.srcType] || '#5E6B7D';
+        const col = SRC_COLORS[e.srcType] || '#4A5A70';
         const isCommunity = e.community !== 'none';
         const row = document.createElement('div');
         row.className = 'su-cal-item';
