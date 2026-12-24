@@ -20,7 +20,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | 02 | Toto pozná každý klubový manažér | Dnes vs. so SportUp |
 | 03 | Meno sedí. Vždy. | Overenie voči RFO |
 | 04 | Rodič je súčasťou záznamu | Zákonný zástupca |
-| 05 | Tri súhlasy. Každý zvlášť. | Granularita súhlasov |
+| 05 | Tri účely. Každý zvlášť. | Účely spracovania, súhlas iba pri fotografiách |
 | 06 | Odvolanie súhlasu neruší registráciu | **Rieši obavu rodiča** |
 | 07 | Tomáš je registrovaný | Vzniká afiliácia |
 | 08 | Menej papierov. Viac tréningu. | Pointa |
