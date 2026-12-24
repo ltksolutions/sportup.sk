@@ -307,12 +307,12 @@ def R1(o):
             example="Klub vie, kto smie podpisovať a koho kontaktovať pri úraze.|"
                     "Vzťah je v systéme, nie na papieri v šuplíku trénera.")
 
-    B.slide(f"{o}/05.png", "Tri súhlasy. Každý zvlášť.", badge="03",
-            body="Rodič presne vie, na čo súhlas dal.",
-            ex_label="Otec Peter udelí",
+    B.slide(f"{o}/05.png", "Tri účely. Každý zvlášť.", badge="03",
+            body="Rodič presne vie, na čo sa údaje použijú.",
+            ex_label="Čo sa zapíše",
             example="Registrácia do klubu — zmluvná, trvá počas členstva.|"
-                    "Fotografie na web a sociálne siete — kedykoľvek odvolateľná.|"
-                    "Výskum — pseudonymizované údaje, bez mena.")
+                    "Fotografie na web a sociálne siete — súhlas, dá sa kedykoľvek odvolať.|"
+                    "Výskum — verejná úloha, údaje bez mena.")
 
     B.slide(f"{o}/06.png", "Odvolanie súhlasu neruší registráciu.",
             ex_label="Konkrétne",

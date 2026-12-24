@@ -51,6 +51,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Fixed
 
+- **Karusel R1, slide 5** (`marketing/social/`) — „Tri účely“ namiesto „Tri súhlasy“. Súhlas je iba pri fotografiách, registrácia je zmluvná a výskum je verejná úloha.
 - **Pseudonymizácia, nie anonymizácia** (web, `docs/`, `data/scenarios/10-data-erasure-request/`) — „anonymizované“ nahradili súhrnné, pseudonymizované alebo údaje bez osobných údajov podľa toho, o čo ide. Pri výmaze sa meno vo výsledkoch nahrádza kódom, event je `PersonalDataPseudonymized`. Scenár 01: výskum je verejná úloha, nie súhlas, kód účelu je `VYS-DEMOGRAFIA-001`.
 - **Mapa portálu na mobile a tablete** (`website/assets/widgets.css`) — značky na mape boli zvisle roztiahnuté, lebo dostali najmenšiu výšku tlačidiel 44 px. Držia si tvar 30 × 30 px a dotyková plocha okolo nich má 44 px. Tlačidlá priblíženia a zatvorenie bubliny majú 44 × 44 px a bublina už nie je pod ovládaním mapy.
 - **Stránka Značka bez štýlov** — mriežky lôg, vzorky farieb, ukážky písma a tlačidlá nemali v `styles.css` žiadne pravidlá, biele logá nebolo vidno.
