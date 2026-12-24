@@ -19,10 +19,10 @@ SPDX-License-Identifier: CC-BY-4.0
 | 01 | Mesto dostavalo novú športovú halu | Hook |
 | 02 | Jeden zápis. Kompletný profil. | Čo mesto zadá |
 | 03 | Päť použití z jedného zápisu | Efekt |
-| 04 | Ale hala je len začiatok | Prechod na voľnočasový šport |
+| 04 | Ale hala je len začiatok | Prechod na šport pre všetkých |
 | 05 | A práve o tých mesto nemá dáta | Problém |
 | 06 | Ako sa dnes plánujú investície do športu? | Dnes vs. so SportUp |
-| 07 | Anonymne. Vždy. | GDPR |
+| 07 | Súhrnné čísla. Nikdy nie mená. | GDPR |
 | 08 | Šport je dôvod, prečo ľudia prídu do regiónu | Cestovný ruch |
 | 09 | Pozrite si verejný portál | CTA |
 
@@ -40,7 +40,7 @@ SPDX-License-Identifier: CC-BY-4.0
 >
 > Dôsledok: investície do športovej infraštruktúry sa dnes plánujú z odhadu a skúsenosti. Čísla existujú len o registrovaných členoch klubov.
 >
-> Register, ktorý pokrýva aj voľnočasový šport, umožní samospráve pracovať s agregovanými, anonymnými dátami o využití územia — nikdy nie s menami či konkrétnymi osobami. Rozdiel je v tom, že predĺženie cyklotrasy sa dá obhájiť číslom, nie len presvedčením.
+> Register, ktorý pokrýva aj šport pre všetkých, umožní samospráve pracovať so súhrnnými údajmi o využití územia — nikdy nie s menami či konkrétnymi osobami. Rozdiel je v tom, že predĺženie cyklotrasy sa dá obhájiť číslom, nie len presvedčením.
 >
 > sportup.sk/portal.html
 >
@@ -83,5 +83,5 @@ SPDX-License-Identifier: CC-BY-4.0
 ## Poznámky
 
 - **Slide 05–06** je jadro argumentu pre rokovania so samosprávou — investície sa dnes plánujú bez dát o najpočetnejšej skupine.
-- **Slide 07** (anonymne, vždy) je nutný — bez neho vzniká obava, že mesto bude sledovať občanov.
+- **Slide 07** (súhrnné čísla, nikdy nie mená) je nutný — bez neho vzniká obava, že mesto bude sledovať občanov.
 - Tento carousel dobre nadväzuje na **P2 (pyramída)** — odporúčam nasadiť ich blízko seba.

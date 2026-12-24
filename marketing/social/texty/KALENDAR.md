@@ -8,28 +8,29 @@ SPDX-License-Identifier: CC-BY-4.0
 Návrh nasadenia carouselov. Rytmus **jeden carousel týždenne**,
 publikovaný súbežne na LinkedIn, Facebooku a Instagrame vo formátoch podľa siete.
 
-Kampaň má dve fázy oddelené konferenciou **Titáni biznisu (3. 9. 2026)**.
+Kampaň má otvárací príspevok a sedem detailnejších častí. Kalendár určuje iba poradie,
+termíny zverejnenia sa dohodnú samostatne.
 
 ---
 
-## Fáza 0 — pred konferenciou
+## Fáza 0 — otvárací príspevok
 
 | ID | Názov | Ťažisko | Primárne publikum |
 |---|---|---|---|
 | `G1` | Šport nerobia len športové organizácie | Rozsah systému je daný definíciou | odborná verejnosť, samospráva, ministerstvo |
 
-Samostatný otvárací príspevok. Pripravuje pôdu pre konferenciu — pomenúva
+Samostatný otvárací príspevok. Pripravuje pôdu pre ďalšie časti — pomenúva
 problém a pozicionuje SportUp voči existujúcemu informačnému systému športu
-(„dve rôzne otázky"), bez konfrontácie voči ministerstvu. Slide 10 ukazuje
-funkčný portál ako dôkaz, že nejde len o koncept.
+(„dve rôzne otázky"), bez konfrontácie voči ministerstvu. Slide 12 ukazuje
+portál ako ukážku návrhu.
 
 ---
 
-## Fáza 1 — po konferencii
+## Fáza 1 — detailnejšie časti
 
-Detailnejšie časti, ktoré rozvíjajú tézu z `G1`.
+Rozvíjajú tézu z `G1`.
 
-| Týž. | ID | Názov | Ťažisko | Primárne publikum |
+| Por. | ID | Názov | Ťažisko | Primárne publikum |
 |---|---|---|---|---|
 | 1 | `P1` | Čo prinesie dobrý informačný systém | Hodnota pre spoločnosť | široká verejnosť, zväzy |
 | 2 | `P2` | Pohľad zhora a zboku | Realita pyramídy športu | samospráva, ministerstvo |
@@ -73,7 +74,7 @@ Ak treba vyplniť medzeru medzi carouselmi, tieto slidy fungujú aj samostatne:
 | Slide | Téma | Vhodné pre |
 |---|---|---|
 | `G1/05` | Nie sú opomenutí. Sú mimo definície. | odborná verejnosť |
-| `G1/08` | NKÚ: chýba centrálny register infraštruktúry | samospráva, ministerstvo |
+| `G1/10` | NKÚ 2021: chýba register športovej infraštruktúry | samospráva, ministerstvo |
 | `P1/02` | Víkend v Novej Bani — dnes vs. so SportUp | široká verejnosť |
 | `P2/11` | Mesto platí infraštruktúru a nevie, kto ju používa | samospráva |
 | `R1/06` | Odvolanie súhlasu neruší registráciu | rodičia |

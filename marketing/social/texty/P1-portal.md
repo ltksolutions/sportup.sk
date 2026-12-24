@@ -36,7 +36,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 > Keď sa hovorí o informačnom systéme v športe, väčšina si predstaví evidenciu registrovaných hráčov. To je ale len malá časť toho, čo dobre navrhnutý systém dokáže priniesť.
 >
-> Predstavte si bežnú situáciu: prídete na víkend do Novej Bane. Dnes hľadáte športoviská na jednom webe, ubytovanie na druhom, trasy na treťom a podujatia na štvrtom — pričom polovica informácií je zastaraná, lebo ich nikto neaktualizuje.
+> Predstavte si bežnú situáciu: prídete na víkend do Novej Bane. Dnes hľadáte športoviská na jednom webe, ubytovanie na druhom, trasy na treťom a podujatia na štvrtom — pričom časť informácií je zastaraná, lebo ich nikto neaktualizuje.
 >
 > Hodnota centrálneho registra nie je v tom, že dáta zbiera. Je v tom, že ich zapisujú priamo tí, ktorí ich vlastnia: národné zväzy ligy a majstrovstvá, kluby turnaje a nábory, mestá a obce behy a športoviská, VÚC krajské hry, komerčné subjekty svoje haly, hotely a kempy. Každý cez svoju certifikovanú aplikáciu.
 >
@@ -57,7 +57,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 > Prídete na víkend do Novej Bane. Čo tu môžete robiť? 🗺️
 >
-> Dnes: jeden web na športoviská, druhý na ubytovanie, tretí na trasy, štvrtý na podujatia. A polovica informácií je stará.
+> Dnes: jeden web na športoviská, druhý na ubytovanie, tretí na trasy, štvrtý na podujatia. A časť informácií je stará.
 >
 > So SportUp: jedna mapa, ktorá ich spojí — a dáta do nej zapisujú priamo tí, ktorí ich majú. Zväzy svoje súťaže, kluby turnaje, mestá a obce behy a športoviská, hotely a haly svoju ponuku.
 >

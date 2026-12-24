@@ -6,7 +6,7 @@ Posledná revízia: 24. 12. 2026
 
 ## Rozhodnúť
 
-- [ ] **Marketingové carousely podľa DS v2** – generátor a `P2` sú hotové. Ostáva pregenerovať `G1`, `P1`, `R1`–`R5` a opraviť texty: `G1` názvy druhov športu, slidy 10 (overiť NKÚ), 11 (vypustiť „nejde o náhradu, ale o doplnenie“) a 12 (ukážka, nie hotový systém, nová snímka portálu) · `P1` „polovica informácií je zastaraná“ je neoverené · `R1`, `R5` súhrnné údaje bez mien namiesto „anonymné“ · `KALENDAR.md` bez dátumov okolo konferencie 3. 9. 2026.
+- [ ] **Termíny kampane na sociálnych sieťach** – všetkých osem carouselov je hotových podľa DS v2. `KALENDAR.md` určuje iba poradie, termíny zverejnenia určí Ján Letko.
 
 ## Rozpracované
 

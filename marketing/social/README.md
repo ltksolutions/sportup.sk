@@ -21,7 +21,7 @@ Kampaň otvára samostatný príspevok `G1`, po ňom nasledujú **dve časti**,
 ktoré na seba nadväzujú v poradí „prečo → ako".
 
 ### Otvárací príspevok
-Podklad: zákon č. 440/2015 Z. z. o športe, stanoviská NKÚ SR
+Podklad: zákon č. 440/2015 Z. z. o športe, tlačová správa NKÚ SR z 10. 9. 2021
 
 Pomenúva problém: rozsah dnešného informačného systému športu je daný
 definíciou pojmu „športová organizácia". Mestá, obce, VÚC, školy, komerčné
@@ -96,8 +96,7 @@ súťažný šport `#D5DBE3`, šport pre všetkých `#388FC3`. Rozdelenie plôch
 s prezentáciou SportUp.sk (zboku: výška = vek, šírka = počet ľudí). Pri diagrame je vždy text
 a poznámka, že pomer kruhov je ilustračný.
 
-> **Stav:** podľa Design Systemu v2 je pregenerovaný `P2`. Ostatné carousely majú
-> ešte pôvodný tmavý vzhľad s písmom Poppins, pozri `NEXT.md`.
+> **Stav:** všetkých osem carouselov je pregenerovaných podľa Design Systemu v2 (24. 12. 2026).
 
 ---
 
@@ -208,8 +207,8 @@ marketing/social/
     ├── render.py                   definície carouselov + spustenie
     ├── export_txt.py               export textov z .md do čistého .txt
     └── assets/                     snímky obrazovky použité v slidoch
-        ├── portal-mapa-zoznam.png  výrez portálu: mapa + výsledky (`G1/12`)
-        └── portal-mapa.png         výrez portálu: len mapa (alternatíva)
+        ├── portal-mapa-zoznam.png  výrez portálu: mapa + výsledky (`G1/12` portrait)
+        └── portal-mapa.png         výrez portálu: mapa s filtrami (`G1/12` square)
 ```
 
 **Snímky obrazovky** v `tools/assets/` sú výrezy zo živého webu. Pri zmene

@@ -24,7 +24,7 @@ OUT = Path(__file__).resolve().parents[1] / "carousels"
 
 # ══════════════════════════════════════════════════════════════════════════
 # G1 — Šport nerobia len športové organizácie
-# Otvárací príspevok kampane. Podklad: zákon 440/2015, stanoviská NKÚ.
+# Otvárací príspevok kampane. Podklad: zákon 440/2015, tlačová správa NKÚ 10. 9. 2021.
 # ══════════════════════════════════════════════════════════════════════════
 def G1(o):
     """G1 — Rozsah systému je daný definíciou, nie kvalitou."""
@@ -44,7 +44,7 @@ def G1(o):
             ex_label="Rozsah funkcionality",
             example="Národné zväzy — plnohodnotný aktér, vlastné systémy.|"
                     "Kluby — len sprostredkovane. Ich údaje zapisuje materská organizácia.|"
-                    "Ostatní — mimo pôsobnosti zákona.",
+                    "Ostatní — mimo definície športovej organizácie.",
             hsize=58)
 
     B.slide(f"{o}/04.png",
@@ -64,7 +64,7 @@ def G1(o):
             hsize=58)
 
     B.slide(f"{o}/06.png",
-            "Voľnočasový šport je najväčšia skupina.",
+            "Najviac ľudí je v športe pre všetkých.",
             body="Beh, ebike, rýchla chôdza, plávanie, príležitostný zápas s kamarátmi.",
             ex_label="A kde sa odohráva",
             example="Na mestských cyklotrasách, obecných ihriskách, v telocvičniach a na plavárňach.|"
@@ -73,7 +73,7 @@ def G1(o):
 
     B.slide(f"{o}/07.png",
             "A šport je zároveň produktom cestovného ruchu.",
-            body="Voľnočasový aj organizovaný — každý iným spôsobom.",
+            body="Šport pre všetkých aj súťažný — každý iným spôsobom.",
             ex_label="Dva zdroje toho istého dopytu",
             example="Cyklotrasa: cez týždeň miestnym, cez víkend návštevníkom.|"
                     "Mládežnícky turnaj: dvadsať tímov, rodičia, dva nocľahy.|"
@@ -96,25 +96,27 @@ def G1(o):
             hsize=48)
 
     B.slide(f"{o}/10.png",
-            "Na to isté upozorňuje aj NKÚ.", badge="Nezávislý pohľad",
-            ex_label="Najvyšší kontrolný úrad SR",
-            example="Podľa NKÚ dodnes nevznikol národný informačný systém s dátami o tom, "
-                    "koľko prostriedkov získali športovci, športové organizácie a prevádzkovatelia "
-                    "športovej infraštruktúry. K transparentnosti by prispel centrálny register "
-                    "športovej infraštruktúry.",
+            "Na chýbajúce dáta upozornil NKÚ už v roku 2021.", badge="Nezávislý pohľad",
+            ex_label="Najvyšší kontrolný úrad SR · 10. 9. 2021",
+            example="Kontrolóri upozornili poslancov, že nevznikol národný informačný systém "
+                    "s dátami o tom, koľko peňazí získali športovci, športové organizácie "
+                    "a prevádzkovatelia športovej infraštruktúry.|"
+                    "K transparentnosti by podľa nich prispel centrálny register športovej "
+                    "infraštruktúry.",
             hsize=54)
 
     B.slide(f"{o}/11.png",
             "Ide o dve rôzne otázky.", accent=True,
-            ex_label="Preto nejde o náhradu, ale o doplnenie",
+            ex_label="Dnešný systém odpovedá iba na prvú",
             example="Informačný systém športu odpovedá: kto je registrovaný a kto má nárok na dotáciu.|"
-                    "SportUp odpovedá: kto v tejto krajine športuje, kde a na akej infraštruktúre.",
+                    "SportUp má odpovedať: kto v tejto krajine športuje, kde a na akej infraštruktúre.",
             hsize=58)
 
     B.slide_image(f"{o}/12.png",
-            "Nie je to len návrh na papieri.",
-            image="portal-mapa-zoznam.png",
-            caption="Víkend v Novej Bani — športoviská, ubytovanie, trasy aj podujatia na jednej mape.",
+            "Pozrite si ukážku.",
+            # štvorec má menej miesta, preto snímka bez zoznamu výsledkov
+            image="portal-mapa.png" if B.W == B.H else "portal-mapa-zoznam.png",
+            caption="Víkend v Novej Bani: šport, ubytovanie, trasy aj podujatia.",
             hsize=50)
 
     B.slide(f"{o}/13.png",
@@ -138,7 +140,7 @@ def P1(o):
                "Prídeš na víkend do Novej Bane. Čo tu môžeš robiť?",
                before="Googliš športoviská. Iný web na ubytovanie.|"
                       "Tretí na trasy. Štvrtý na podujatia.|"
-                      "Polovica informácií je zastaraná.",
+                      "Časť informácií je zastaraná.",
                after="Jedna mapa: športoviská, ubytovanie, trasy aj podujatia.|"
                      "Dáta priamo od tých, ktorí ich vlastnia.|"
                      "Aktuálne, lebo ich aktualizuje zdroj.")
@@ -310,7 +312,7 @@ def R1(o):
             ex_label="Otec Peter udelí",
             example="Registrácia do klubu — zmluvná, trvá počas členstva.|"
                     "Fotografie na web a sociálne siete — kedykoľvek odvolateľná.|"
-                    "Anonymný výskum — bez mena, len štatistika.")
+                    "Výskum — pseudonymizované údaje, bez mena.")
 
     B.slide(f"{o}/06.png", "Odvolanie súhlasu neruší registráciu.",
             ex_label="Konkrétne",
@@ -534,13 +536,13 @@ def R5(o):
                "Ako sa dnes plánujú investície do športu?",
                before="Odhad. Skúsenosť. Politická dohoda.|"
                       "Čísla len od registrovaných klubov.|"
-                      "O voľnočasovom športe nevie nikto nič.",
-               after="Agregované, anonymné dáta o využití.|"
+                      "O športe pre všetkých údaje chýbajú.",
+               after="Súhrnné údaje o využití, bez mien.|"
                      "Prehľad za obec, okres aj kraj.|"
                      "Investícia sa dá obhájiť číslami.")
 
-    B.slide(f"{o}/07.png", "Anonymne. Vždy.", badge="GDPR",
-            ex_label="Samospráva dostane agregáty, nie osoby",
+    B.slide(f"{o}/07.png", "Súhrnné čísla. Nikdy nie mená.", badge="GDPR",
+            ex_label="Samospráva dostane súčty, nie osoby",
             example="Koľko ľudí v území športuje a v akých kategóriách.|"
                     "Nikdy nie mená, kontakty ani konkrétne osoby.",
             hsize=60)
