@@ -51,6 +51,9 @@
   margin-left: auto;
   margin-right: auto;
 }
+/* Prvky s vlastným okrajom držia rovnaký stĺpec. */
+.su-widget > .su-tech { margin-left: auto; margin-right: auto; }
+.su-widget > .su-toggle { margin-left: max(0px, calc((100% - 640px) / 2)); }
 
 .su-w-intro {
   font-size: 0.85rem;

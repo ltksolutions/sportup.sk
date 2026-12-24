@@ -10,9 +10,7 @@ Použitie (z koreňa repozitára):
 
 Závislosti: Playwright pre Python a Chrome/Chromium
 (pip install playwright; playwright install chromium).
-Písma Poppins a JetBrains Mono sa načítajú z Google Fonts. Bez prístupu
-na internet nastav OG_FONT_DIR na priečinok s Poppins-*.ttf
-a JetBrainsMono.ttf.
+Písmo Inter sa načíta z website/fonts/, pripojenie na internet netreba.
 """
 from __future__ import annotations
 
@@ -27,7 +25,7 @@ ROOT = Path(__file__).resolve().parents[3]
 WEB = ROOT / "website"
 TEMPLATE = WEB / "brand" / "og-source.html"
 
-# Texty obrázkov. Kurzíva (<em>) je zvýraznená modrou.
+# Texty obrázkov. Časť v <em> je zvýraznená modrou.
 PAGES = {
     "index": dict(
         eyebrow="SportUp.sk · Národný register",
@@ -92,28 +90,8 @@ PAGES = {
 }
 
 
-def local_fonts_css(font_dir: Path) -> str:
-    faces = [
-        ("Poppins", "Poppins-Regular.ttf", 400, "normal"),
-        ("Poppins", "Poppins-SemiBold.ttf", 600, "normal"),
-        ("Poppins", "Poppins-Bold.ttf", 700, "normal"),
-        ("Poppins", "Poppins-SemiBoldItalic.ttf", 600, "italic"),
-        ("Poppins", "Poppins-BoldItalic.ttf", 700, "italic"),
-        ("JetBrains Mono", "JetBrainsMono.ttf", 500, "normal"),
-    ]
-    return "\n".join(
-        f"@font-face {{ font-family: '{fam}'; src: url('{(font_dir / f).as_uri()}'); "
-        f"font-weight: {w}; font-style: {s}; }}"
-        for fam, f, w, s in faces
-        if (font_dir / f).exists()
-    )
-
-
 def main(names: list[str]) -> None:
     template = TEMPLATE.read_text(encoding="utf-8")
-    font_dir = os.environ.get("OG_FONT_DIR")
-    if font_dir:
-        template = template.replace("/*LOCAL_FONTS*/", local_fonts_css(Path(font_dir)))
     base = f'<base href="{(WEB / "brand").as_uri()}/">'
     template = template.replace("<head>", "<head>\n" + base, 1)
 
@@ -131,6 +109,8 @@ def main(names: list[str]) -> None:
             try:
                 page.goto(Path(tmp.name).as_uri(), wait_until="networkidle")
                 page.evaluate("document.fonts.ready")
+                if not page.evaluate("[...document.fonts].some(f => f.status === 'loaded')"):
+                    raise RuntimeError("Písmo Inter sa nenačítalo z website/fonts/.")
                 page.wait_for_timeout(300)
                 out = WEB / f"og-{name}.png"
                 page.screenshot(path=str(out))

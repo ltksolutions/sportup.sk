@@ -16,13 +16,13 @@
 <html lang="sk">
 <head>
 <meta charset="UTF-8">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,700;1,600;1,700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-  /*LOCAL_FONTS*/
+  @font-face { font-family: 'Inter'; font-weight: 400 700; src: url('../fonts/inter-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA; }
+  @font-face { font-family: 'Inter'; font-weight: 400 700; src: url('../fonts/inter-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+2000-206F; }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: 1200px; height: 630px; overflow: hidden; }
   body {
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Inter', sans-serif;
     background: #1A2D47;
     color: #fff;
     position: relative;
@@ -40,26 +40,25 @@
     background: #388FC3;
   }
   .eyebrow {
-    font-family: 'JetBrains Mono', monospace;
-    font-weight: 500;
-    font-size: 16px;
-    letter-spacing: 0.18em;
+    font-weight: 600;
+    font-size: 18px;
+    letter-spacing: 2px;
     text-transform: uppercase;
-    color: #388FC3;
+    color: #7FB8DE;
     margin-bottom: 24px;
   }
   .title {
     font-weight: 700;
     font-size: 60px;
     line-height: 1.08;
-    letter-spacing: -0.025em;
+    letter-spacing: -1.5px;
     margin-bottom: 24px;
-    max-width: 980px;
+    max-width: 1040px;
+    text-wrap: balance;
   }
   .title em {
-    font-style: italic;
-    font-weight: 700;
-    color: #6BB3DD;
+    font-style: normal;
+    color: #7FB8DE;
   }
   .lead {
     font-weight: 400;
@@ -67,6 +66,7 @@
     line-height: 1.4;
     color: rgba(255,255,255,0.8);
     max-width: 900px;
+    text-wrap: balance;
     margin-bottom: 32px;
   }
   .footer {

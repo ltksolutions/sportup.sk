@@ -6,7 +6,6 @@ Posledná revízia: 24. 12. 2026
 
 ## Rozhodnúť
 
-- [ ] **Web podľa design systému v2, časť 2: značka** – mozaika (kruh) s textovou legendou na úvodnej strane (biely hlavný blok) a na `aktivita.html`, `brand.html` a `BRAND.md` podľa DS v2, OG obrázky s písmom Inter. Schválené 24. 12. 2026. Základ (tokeny, písmo, farby) je v časti 1.
 - [ ] **Marketingové carousely podľa DS v2** – `marketing/social/` používa Poppins a staré názvy vrstiev (voľnočasový / organizovaný / elitný). Rozhodnúť, či nové a pregenerované carousely prejdú na Inter a kategórie vrcholový a reprezentačný · súťažný · šport pre všetkých.
 
 ### Plán (pripravený 16. 11., odložený)
