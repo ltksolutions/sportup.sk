@@ -6,7 +6,7 @@ SPDX-License-Identifier: CC-BY-4.0
 # P2 — Pohľad na šport zhora (fikcia) a zboku (realita)
 
 **Časť 1 kampane, diel 2 · 13 slidov**
-**Cieľ:** vysvetliť, že šport nie je len organizovaný šport — a že voľnočasoví športovci využívajú infraštruktúru miest a obcí.
+**Cieľ:** vysvetliť, že šport nie je len súťažný šport — a že ľudia v športe pre všetkých využívajú infraštruktúru miest a obcí.
 **Publikum:** samospráva (mestá, obce, VÚC), zväzy, ministerstvo, široká verejnosť.
 **Vizuály:** `carousels/P2-pyramida/`
 
@@ -21,10 +21,10 @@ SPDX-License-Identifier: CC-BY-4.0
 | 03 | V strede pozornosti | Legenda vrstiev |
 | 04 | Lenže tento pohľad je fikcia | Zvrat |
 | 05 | Pohľad zboku — pyramída | Diagram (realita) |
-| 06 | Elitný a reprezentačný šport | Špička |
-| 07 | Organizovaný šport | Stred |
-| 08 | Voľnočasový šport | Základňa |
-| 09 | Veková os (U23 / U15 / U4–5) | Deti na základni |
+| 06 | Vrcholový a reprezentačný šport | Špička |
+| 07 | Súťažný šport | Stred |
+| 08 | Šport pre všetkých | Základňa |
+| 09 | Veková os (U50 / U23 / U15 / U4–5) | Deti na základni |
 | 10 | Kde všetci títo ľudia športujú? | **Kľúčový slide** |
 | 11 | Mesto platí infraštruktúru — a nevie, kto ju používa | Pointa pre samosprávu |
 | 12 | Preto register nemôže byť len o registrovaných | Riešenie |
@@ -36,9 +36,9 @@ SPDX-License-Identifier: CC-BY-4.0
 
 **Formát:** `P2-pyramida-linkedin.pdf` · **Hashtagy:** 3–5
 
-> Keď sa hovorí o športe, väčšinou ho vidíme zhora — ako sústredné kruhy s elitným športom v strede. Tento pohľad je prehľadný, ale zavádzajúci: ukazuje plochy, nie počty ľudí.
+> Keď sa hovorí o športe, väčšinou ho vidíme zhora — ako sústredné kruhy s vrcholovým športom v strede. Tento pohľad je prehľadný, ale zavádzajúci: ukazuje plochy, nie počty ľudí.
 >
-> Otočte pohľad o 90 stupňov a dostanete pyramídu. Elitný šport je špička s najmenším počtom ľudí. Organizovaný šport v kluboch a zväzoch je stred — a netvorí ani polovicu reálne športujúcich. Základňu tvoria ľudia, o ktorých dnešné evidencie nevedia nič: bežci, cyklisti na e-bike, ľudia na rýchlej chôdzi, príležitostní hráči.
+> Otočte pohľad o 90 stupňov a dostanete pyramídu. Vrcholový a reprezentačný šport je špička s najmenším počtom ľudí. Súťažný šport, amatéri aj profesionáli v súťažiach zväzov, je stred. Základňu tvorí šport pre všetkých, teda ľudia, o ktorých dnešné evidencie nevedia nič: bežci, cyklisti na e-bike, ľudia na rýchlej chôdzi, cvičiaci na joge, príležitostní hráči.
 >
 > Podstatné je, kde títo ľudia športujú. Nie na štátnych zariadeniach, ale na infraštruktúre miest a obcí — mestských cyklotrasách, obecných ihriskách, v telocvičniach a na plavárňach.
 >
@@ -76,7 +76,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 > Zhora fikcia. Zboku realita. 🔺
 >
-> Elitný šport je špička. Základňa sú všetci ostatní — bežci, cyklisti, deti v škôlkach. A práve o nich systém nevie nič.
+> Vrcholový šport je špička. Základňa je šport pre všetkých — bežci, cyklisti, deti v škôlkach. A práve o nich systém nevie nič.
 >
 > Swipe ➡️
 >
@@ -90,4 +90,5 @@ SPDX-License-Identifier: CC-BY-4.0
 
 - **Slide 10–11** je vyvrcholenie — veta *„Mesto platí infraštruktúru a nevie, kto ju používa"* je najsilnejší argument pre rokovania so samosprávou.
 - Diagram vychádza z pôvodného konceptu „pohľad zhora (fikcia) vs. pohľad zboku (realita)".
-- Formulácia *„netvorí ani polovicu reálnych športovcov"* je zatiaľ kvalifikovaný odhad. Po doplnení konkrétneho čísla registrovaných zo `stats.sportup.sk` odporúčam číslo doplniť priamo do slidu 07 — bude fungovať silnejšie.
+- Diagramy sú mozaika z kruhov. Pomer kruhov je ilustračný, preto je pri nich poznámka. Podiel evidovaných športovcov sa neuvádza, kým nebude overené číslo.
+- Rozdelenie plôch je zhodné s prezentáciou SportUp.sk: výška = vek, šírka = počet ľudí, vrchol elity medzi U15 a U23. Nemeniť bez súhlasu Jána Letka.
