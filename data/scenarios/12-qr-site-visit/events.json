@@ -1,0 +1,45 @@
+{
+  "$comment": "Očakávaná sekvencia eventov pre scenár 12 — QR návšteva. Žiadny event nenesie denný kľúč, súradnice telefónu ani text poznámky.",
+  "events": [
+    {
+      "event_type": "CheckpointCreated",
+      "aggregate": "Checkpoint",
+      "aggregate_id": "chk-vzor-0000-4000-8000-0000000000d1",
+      "occurred_at": "2026-06-01T08:00:00Z",
+      "data": {
+        "facility_id": "fac-vzor-0000-4000-8000-0000000000c1",
+        "label": "Vstup na kurt",
+        "coordinates": {
+          "lat": 48.425,
+          "lng": 18.64
+        },
+        "radius_m": 200
+      }
+    },
+    {
+      "event_type": "SiteVisitRecorded",
+      "aggregate": "Checkpoint",
+      "aggregate_id": "chk-vzor-0000-4000-8000-0000000000d1",
+      "occurred_at": "2026-06-14T15:00:00Z",
+      "data": {
+        "occurred_on": "2026-06-14",
+        "hour_band": 17,
+        "location_verified": true,
+        "source": "qr"
+      }
+    },
+    {
+      "event_type": "SiteFeedbackSubmitted",
+      "aggregate": "Checkpoint",
+      "aggregate_id": "chk-vzor-0000-4000-8000-0000000000d1",
+      "occurred_at": "2026-06-14T15:00:00Z",
+      "data": {
+        "condition_rating": 3,
+        "issue_codes": [
+          "damaged_equipment"
+        ],
+        "location_verified": true
+      }
+    }
+  ]
+}
