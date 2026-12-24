@@ -12,7 +12,7 @@
 | 04 | [Komerčné overenie pre hotel](04-commercial-verification.md) | KOM-OVERENIE-001, áno/nie response, žiadne PII |
 | 05 | [Úmrtie a kaskáda](05-death-cascade.md) | CSRÚ notifikácia, automatické termináty afiliácií |
 | 06 | [Registrácia nového športoviska](06-facility-registration.md) | Facility entity, dvojitá použiteľnosť šport+turizmus |
-| 07 | [Voľnočasová aktivita (hobby)](07-hobby-activity.md) | Activity bez personálnej evidencie, agregátne dáta |
+| 07 | [Hobby aktivita](07-hobby-activity.md) | Activity bez personálnej evidencie, agregátne dáta |
 | 08 | [Akadémia nahrávajúca dáta](08-academy-bulk-import.md) | Bulk import, idempotency, validation |
 | 09 | [Dáta pre cestovný ruch (TIC)](09-tourism-integration.md) | TUR-* purposes, OOCR, verejný katalóg |
 | 10 | [Žiadosť o výmaz dát](10-data-erasure-request.md) | GDPR čl. 17, čo sa zmaže, čo zostáva |

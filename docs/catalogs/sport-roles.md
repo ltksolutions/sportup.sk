@@ -30,7 +30,7 @@ items:
 |---|---|---|
 | `profesionalny_sportovec` | Profesionálny športovec | Vykonáva šport ako hlavnú zárobkovú činnosť |
 | `amatersky_sportovec` | Amatérsky športovec | Súťaží v rámci registrovaných súťaží zväzu |
-| `volnocasovy_sportovec` | Voľnočasový športovec | Rekreačne, mimo formálnej štruktúry; účasť na neoficiálne organizovaných podujatiach |
+| `volnocasovy_sportovec` | Športovec v športe pre všetkých | Rekreačne, mimo formálnej štruktúry; účasť na neoficiálne organizovaných podujatiach |
 
 ## Kategória 2: Tréneri a športoví odborníci
 
