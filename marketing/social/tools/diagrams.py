@@ -8,7 +8,7 @@ Diagramy sú mozaika z kruhov podľa Design Systemu v2. Farby majú stály význ
   mosaic-grey  — súťažný šport
   blue         — šport pre všetkých
 
-Pri diagrame je vždy aj text. Silueta zboku má viac vrcholov: čo šport, to kopec.
+Pri diagrame je vždy aj text.
 Pomer kruhov je ilustračný, nie je to štatistika.
 """
 import math
@@ -22,8 +22,7 @@ NAMES = {
 }
 NOTE = "Každý kruh je človek. Pomer kruhov je ilustračný."
 
-COLS, ROWS, STEP = 27, 12, 34
-PEAKS = ((5, 10), (13, 12), (21, 11))          # (stĺpec, výška) jednotlivých kopcov
+SIDE_W, SIDE_H, STEP = 912, 252, 12            # jemný raster: jednotka 10 px, medzera 2 px
 
 
 def _dot(x, y, r, cls):
@@ -36,32 +35,45 @@ def above(size=440):
     c = rings * step + 10
     dots = [_dot(c, c, 8.4, "top")]
     for k in range(1, rings + 1):
-        cls = "top" if k <= 4 else "org" if k <= 9 else "all"
+        cls = "top" if k <= 2 else "org" if k <= 9 else "all"
         for i in range(6 * k):
             a = math.tau * i / (6 * k)
             dots.append(_dot(c + k * step * math.cos(a), c + k * step * math.sin(a), 8.4, cls))
     return f'<svg class="diagram" width="{size}" height="{size}" viewBox="0 0 {2 * c} {2 * c}">{"".join(dots)}</svg>'
 
 
+def _inside(x, y, a, b, c):
+    """Leží bod v trojuholníku a-b-c?"""
+    def cross(p, q):
+        return (q[0] - p[0]) * (y - p[1]) - (q[1] - p[1]) * (x - p[0])
+    s = [cross(a, b), cross(b, c), cross(c, a)]
+    return all(v >= 0 for v in s) or all(v <= 0 for v in s)
+
+
 def side(highlight=None, age_marks=False):
-    """Pohľad zboku — kopce. highlight: None | 'top' | 'org' | 'all'."""
+    """Pohľad zboku — pyramída v páse. highlight: None | 'top' | 'org' | 'all'.
+
+    Celý pás je šport pre všetkých, veľký trojuholník súťažný šport a malý
+    trojuholník pri základni vrcholový a reprezentačný šport.
+    """
+    org = ((20, SIDE_H), (SIDE_W / 2, 30), (SIDE_W - 60, SIDE_H))
+    top = ((SIDE_W / 2 - 58, SIDE_H), (SIDE_W / 2, SIDE_H - 78), (SIDE_W / 2 + 58, SIDE_H))
     dots = []
-    for col in range(COLS):
-        height = max(h - abs(col - p) for p, h in PEAKS)
-        for row in range(height):
-            cls = "all" if row < 6 else "org" if row < 9 else "top"
+    for row in range(SIDE_H // STEP):
+        for col in range(SIDE_W // STEP):
+            x, y = (col + .5) * STEP, (row + .5) * STEP
+            cls = "top" if _inside(x, y, *top) else "org" if _inside(x, y, *org) else "all"
             if highlight and cls != highlight:
                 cls = "off"
-            dots.append(_dot((col + .5) * STEP, (ROWS - row - .5) * STEP, 14 if cls != "off" else 13, cls))
-    w, h = COLS * STEP, ROWS * STEP
-    marks = ""
+            dots.append(_dot(x, y, 5 if cls != "off" else 1.8, cls))
+    w, marks = SIDE_W, ""
     if age_marks:
-        for row, label in ((9, "U23"), (6, "U15"), (2, "U4–5")):
-            y = (ROWS - row) * STEP
-            marks += (f'<line x1="0" x2="{w + 14}" y1="{y}" y2="{y}" stroke="#4A5A70" stroke-width="3"/>'
-                      f'<text x="{w + 26}" y="{y + 10}" font-size="30" font-weight="700" fill="#1A2D47">{label}</text>')
+        for part, label in ((.36, "U23"), (.62, "U15"), (.90, "U4–5")):
+            y = SIDE_H * part
+            marks += (f'<line x1="350" x2="{SIDE_W + 14}" y1="{y}" y2="{y}" stroke="#1A2D47" stroke-width="3"/>'
+                      f'<text x="{SIDE_W + 26}" y="{y + 10}" font-size="30" font-weight="700" fill="#1A2D47">{label}</text>')
         w += 120
-    return f'<svg class="diagram" width="912" viewBox="0 0 {w} {h}">{"".join(dots)}{marks}</svg>'
+    return f'<svg class="diagram" width="912" viewBox="0 0 {w} {SIDE_H}">{"".join(dots)}{marks}</svg>'
 
 
 def legend(rows=False):

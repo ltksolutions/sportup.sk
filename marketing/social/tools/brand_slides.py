@@ -40,7 +40,7 @@ CSS = """
 @font-face { font-family: Inter; font-weight: 400 700; src: url('%(fonts)s/inter-latin.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212; }
 :root {
-  --surface: #FFFFFF; --surface-2: #F3F6F9; --navy: #1A2D47; --muted: #4A5A70; --line: #D5DBE3;
+  --surface: #FFFFFF; --surface-2: #F3F6F9; --navy: #1A2D47; --muted: #4A5A70; --line: #D5DBE3; --line-strong: #7C899C;
   --blue: #388FC3; --blue-ink: #2A6F9B; --blue-tint: #E3EFF8; --on-navy: #FFFFFF; --blue-on-navy: #7FB8DE;
   --mosaic-grey: #D5DBE3; --k: 1;
 }
@@ -81,7 +81,7 @@ i { flex: none; width: 24px; height: 24px; border-radius: 50%%; }
 .top { background: var(--navy); fill: var(--navy); }
 .org { background: var(--mosaic-grey); fill: var(--mosaic-grey); }
 .all { background: var(--blue); fill: var(--blue); }
-.off { fill: none; stroke: var(--line); stroke-width: 2; }
+.off { fill: var(--line-strong); opacity: .55; }
 .dark { background: var(--navy); color: var(--on-navy); }
 .dark .kicker, .dark footer { color: var(--blue-on-navy); }
 .dark .body { color: var(--on-navy); }

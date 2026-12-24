@@ -228,12 +228,12 @@ def P2(o):
                  "nie počty ľudí.", hsize=62)
 
     D.diagram_slide(f"{o}/05.png", "Pohľad zboku",
-                    subtitle="Takto to vyzerá v realite. Čo šport, to kopec.",
+                    subtitle="Takto to vyzerá v realite.",
                     lines="Výška = úroveň  ·  Šírka = počet športovcov")
 
     D.diagram_slide(f"{o}/06.png", highlight="top",
-                    lines="Vrchol kopca. Najviac pozornosti, najviac titulkov — "
-                          "a najmenej ľudí. Stojí na všetkom, čo je pod ním.")
+                    lines="Špička pyramídy. Najviac pozornosti, najviac titulkov — "
+                          "a najmenej ľudí. Stojí na všetkom, čo je pod ňou.")
 
     D.diagram_slide(f"{o}/07.png", highlight="org",
                     lines="Amatéri aj profesionáli v pravidelných súťažiach zväzov. "
@@ -244,7 +244,7 @@ def P2(o):
                           "zápas s kamarátmi. Najviac ľudí. A v systéme nie sú vôbec.")
 
     D.diagram_slide(f"{o}/09.png", "A ešte jedna vec.", age_marks=True,
-                    lines="Čím nižšie na kopci, tým mladší športovci. Základňa sú deti "
+                    lines="Čím nižšie v pyramíde, tým mladší športovci. Základňa sú deti "
                           "v škôlkach a na prvom stupni. Tam sa rozhoduje, či pri pohybe zostanú.")
 
     B.slide(f"{o}/10.png",
@@ -266,7 +266,7 @@ def P2(o):
 
     B.slide(f"{o}/12.png",
             "Preto register nemôže byť len o registrovaných.", accent=True,
-            body="Návrh SportUp pokrýva celý kopec — od príležitostného behu cez "
+            body="Návrh SportUp pokrýva celú pyramídu — od príležitostného behu cez "
                  "súťaže zväzov až po reprezentáciu.", hsize=56)
 
     B.slide(f"{o}/13.png",

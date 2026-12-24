@@ -20,8 +20,8 @@ SPDX-License-Identifier: CC-BY-4.0
 | 02 | Pohľad zhora — sústredné kruhy | Diagram (fikcia) |
 | 03 | V strede pozornosti | Legenda vrstiev |
 | 04 | Lenže tento pohľad je fikcia | Zvrat |
-| 05 | Pohľad zboku — čo šport, to kopec | Diagram (realita) |
-| 06 | Vrcholový a reprezentačný šport | Vrchol |
+| 05 | Pohľad zboku — pyramída | Diagram (realita) |
+| 06 | Vrcholový a reprezentačný šport | Špička |
 | 07 | Súťažný šport | Stred |
 | 08 | Šport pre všetkých | Základňa |
 | 09 | Veková os (U23 / U15 / U4–5) | Deti na základni |
@@ -38,15 +38,15 @@ SPDX-License-Identifier: CC-BY-4.0
 
 > Keď sa hovorí o športe, väčšinou ho vidíme zhora — ako sústredné kruhy s vrcholovým športom v strede. Tento pohľad je prehľadný, ale zavádzajúci: ukazuje plochy, nie počty ľudí.
 >
-> Otočte pohľad o 90 stupňov a uvidíte pohorie: čo šport, to kopec. Vrcholový a reprezentačný šport je vrchol s najmenším počtom ľudí. Súťažný šport, amatéri aj profesionáli v súťažiach zväzov, je stred. Základňu tvorí šport pre všetkých, teda ľudia, o ktorých dnešné evidencie nevedia nič: bežci, cyklisti na e-bike, ľudia na rýchlej chôdzi, cvičiaci na joge, príležitostní hráči.
+> Otočte pohľad o 90 stupňov a dostanete pyramídu. Vrcholový a reprezentačný šport je špička s najmenším počtom ľudí. Súťažný šport, amatéri aj profesionáli v súťažiach zväzov, je stred. Základňu tvorí šport pre všetkých, teda ľudia, o ktorých dnešné evidencie nevedia nič: bežci, cyklisti na e-bike, ľudia na rýchlej chôdzi, cvičiaci na joge, príležitostní hráči.
 >
 > Podstatné je, kde títo ľudia športujú. Nie na štátnych zariadeniach, ale na infraštruktúre miest a obcí — mestských cyklotrasách, obecných ihriskách, v telocvičniach a na plavárňach.
 >
 > Vzniká tak paradox: samospráva infraštruktúru financuje a udržiava, no nemá dáta o tom, kto ju a ako využíva. Bez nich sa ťažko obhajuje ďalšia investícia.
 >
-> A ešte jedna vec — čím nižšie na kopci, tým mladší športovci. Základňu tvoria deti v škôlkach a na prvom stupni. Práve tam sa rozhoduje, či pri pohybe zostanú.
+> A ešte jedna vec — čím nižšie v pyramíde, tým mladší športovci. Základňu tvoria deti v škôlkach a na prvom stupni. Práve tam sa rozhoduje, či pri pohybe zostanú.
 >
-> Preto navrhujeme register, ktorý pokrýva celý kopec, nie len jeho evidovanú časť.
+> Preto navrhujeme register, ktorý pokrýva celú pyramídu, nie len jej evidovanú časť.
 >
 > sportup.sk
 >
@@ -74,9 +74,9 @@ SPDX-License-Identifier: CC-BY-4.0
 
 **Formát:** carousel z `portrait/` · **Hashtagy:** 8–12
 
-> Zhora fikcia. Zboku realita. ⛰️
+> Zhora fikcia. Zboku realita. 🔺
 >
-> Najvyššie je vrcholový šport. Základňa je šport pre všetkých — bežci, cyklisti, deti v škôlkach. A práve o nich systém nevie nič.
+> Vrcholový šport je špička. Základňa je šport pre všetkých — bežci, cyklisti, deti v škôlkach. A práve o nich systém nevie nič.
 >
 > Swipe ➡️
 >
@@ -91,4 +91,4 @@ SPDX-License-Identifier: CC-BY-4.0
 - **Slide 10–11** je vyvrcholenie — veta *„Mesto platí infraštruktúru a nevie, kto ju používa"* je najsilnejší argument pre rokovania so samosprávou.
 - Diagram vychádza z pôvodného konceptu „pohľad zhora (fikcia) vs. pohľad zboku (realita)".
 - Diagramy sú mozaika z kruhov. Pomer kruhov je ilustračný, preto je pri nich poznámka. Podiel evidovaných športovcov sa neuvádza, kým nebude overené číslo.
-- Zboku je vždy viac kopcov (čo šport, to kopec), nikdy jeden vrchol.
+- Rozdelenie plôch v diagramoch je pôvodné, mení sa iba design (rozhodnutie Jána Letka).
