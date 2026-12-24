@@ -50,6 +50,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Fixed
 
+- **Mapa portálu na mobile a tablete** (`website/assets/widgets.css`) — značky na mape boli zvisle roztiahnuté, lebo dostali najmenšiu výšku tlačidiel 44 px. Držia si tvar 30 × 30 px a dotyková plocha okolo nich má 44 px. Tlačidlá priblíženia a zatvorenie bubliny majú 44 × 44 px a bublina už nie je pod ovládaním mapy.
 - **Stránka Značka bez štýlov** — mriežky lôg, vzorky farieb, ukážky písma a tlačidlá nemali v `styles.css` žiadne pravidlá, biele logá nebolo vidno.
 - **Zarovnanie ukážok** — lišta „Technický detail“ v portáli a prepínače v Príkladoch držia rovnaký stĺpec ako zvyšok ukážky.
 - **Číselníky – osobné (hobby) aktivity** (`website/ciselniky.html`) — doplnené dobrovoľné zdieľanie pohybu (`self_tracked`, ADR-017) a QR kód na mieste, text je v súlade so stránkou Aktivita.
