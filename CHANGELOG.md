@@ -34,6 +34,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Changed
 
+- **Úvodná stránka** (`website/index.html`) — blok „Tri strany jedného celku“ je prvý pod úvodným panelom, pred blokom o aktivitách.
 - **Carousely podľa Design Systemu v2, časť 2** (`marketing/social/`) — `G1`, `P1` a `R1`–`R5` sú pregenerované v novom vzhľade. Opravené texty: šport pre všetkých namiesto „voľnočasový“, tvrdenie NKÚ s rokom 2021 a odkazom na zdroj, súhrnné údaje bez mien namiesto „anonymné“, vypustené neoverené „polovica informácií“ a veta „nejde o náhradu, ale o doplnenie“. `G1` má novú snímku portálu. Kalendár kampane určuje iba poradie, bez dátumov.
 - **Carousely podľa Design Systemu v2, časť 1** (`marketing/social/`) — generátor skladá slidy v Chromiu s písmom Inter z `website/fonts/`: biela plocha, prvý a záverečný slide navy. Karusel `P2` má diagramy ako mozaiku z kruhov s rozdelením plôch podľa prezentácie SportUp.sk (výška = vek, šírka = počet ľudí) a druhy športu vrcholový a reprezentačný, súťažný a šport pre všetkých. Neoverené tvrdenie „ani polovica športovcov“ je vypustené.
 - **Web podľa Design Systemu v2, časť 2: značka** — úvodná stránka má biely hlavný blok a mozaiku z kruhov s textovou legendou, mozaika je aj na `aktivita.html`. Stránka Značka (`brand.html`) a `BRAND.md` uvádzajú farby, písmo Inter a pravidlá mozaiky podľa DS v2. Design Manual v PDF sa nemení a platí pre logo. Všetkých 10 OG obrázkov je pregenerovaných s písmom Inter z `website/fonts/`.
