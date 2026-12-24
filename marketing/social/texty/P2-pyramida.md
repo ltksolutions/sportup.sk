@@ -24,7 +24,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | 06 | Vrcholový a reprezentačný šport | Špička |
 | 07 | Súťažný šport | Stred |
 | 08 | Šport pre všetkých | Základňa |
-| 09 | Veková os (U23 / U15 / U4–5) | Deti na základni |
+| 09 | Veková os (U50 / U23 / U15 / U4–5) | Deti na základni |
 | 10 | Kde všetci títo ľudia športujú? | **Kľúčový slide** |
 | 11 | Mesto platí infraštruktúru — a nevie, kto ju používa | Pointa pre samosprávu |
 | 12 | Preto register nemôže byť len o registrovaných | Riešenie |
@@ -91,4 +91,4 @@ SPDX-License-Identifier: CC-BY-4.0
 - **Slide 10–11** je vyvrcholenie — veta *„Mesto platí infraštruktúru a nevie, kto ju používa"* je najsilnejší argument pre rokovania so samosprávou.
 - Diagram vychádza z pôvodného konceptu „pohľad zhora (fikcia) vs. pohľad zboku (realita)".
 - Diagramy sú mozaika z kruhov. Pomer kruhov je ilustračný, preto je pri nich poznámka. Podiel evidovaných športovcov sa neuvádza, kým nebude overené číslo.
-- Rozdelenie plôch v diagramoch je pôvodné, mení sa iba design (rozhodnutie Jána Letka).
+- Rozdelenie plôch je zhodné s prezentáciou SportUp.sk: výška = vek, šírka = počet ľudí, vrchol elity medzi U15 a U23. Nemeniť bez súhlasu Jána Letka.

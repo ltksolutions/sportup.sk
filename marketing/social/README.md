@@ -92,7 +92,8 @@ Podľa [Design Systemu v2](../../website/brand/design-system/README.md) a
 V porovnávacích slidoch je stav *dnes* na sivej ploche a stav *so SportUp* na svetlomodrej.
 
 Diagramy v `P2` sú mozaika z kruhov: vrcholový a reprezentačný šport `#1A2D47`,
-súťažný šport `#D5DBE3`, šport pre všetkých `#388FC3`. Pri diagrame je vždy text
+súťažný šport `#D5DBE3`, šport pre všetkých `#388FC3`. Rozdelenie plôch je zhodné
+s prezentáciou SportUp.sk (zboku: výška = vek, šírka = počet ľudí). Pri diagrame je vždy text
 a poznámka, že pomer kruhov je ilustračný.
 
 > **Stav:** podľa Design Systemu v2 je pregenerovaný `P2`. Ostatné carousely majú
@@ -174,7 +175,7 @@ obsahovať viac než ~5 odsekov).
 |---|---|
 | `diagram_slide(..., kind="above")` | pohľad zhora — sústredné kruhy |
 | `diagram_slide(..., highlight=)` | pohľad zboku; `highlight`: `top` / `org` / `all` |
-| `diagram_slide(..., age_marks=True)` | pohľad zboku s vekovými čiarami U23 / U15 / U4–5 |
+| `diagram_slide(..., age_marks=True)` | pohľad zboku s vekovými čiarami U50 / U23 / U15 / U4–5 |
 | `legend_slide(path, title)` | diagram zhora s legendou druhov športu |
 
 ---

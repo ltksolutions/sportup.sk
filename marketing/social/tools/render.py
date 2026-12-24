@@ -228,12 +228,11 @@ def P2(o):
                  "nie počty ľudí.", hsize=62)
 
     D.diagram_slide(f"{o}/05.png", "Pohľad zboku",
-                    subtitle="Takto to vyzerá v realite.",
-                    lines="Výška = úroveň  ·  Šírka = počet športovcov")
+                    subtitle="Takto to vyzerá v realite.")
 
     D.diagram_slide(f"{o}/06.png", highlight="top",
-                    lines="Špička pyramídy. Najviac pozornosti, najviac titulkov — "
-                          "a najmenej ľudí. Stojí na všetkom, čo je pod ňou.")
+                    lines="Špička medzi U15 a U23. Najviac pozornosti, najviac titulkov — "
+                          "a najmenej ľudí.")
 
     D.diagram_slide(f"{o}/07.png", highlight="org",
                     lines="Amatéri aj profesionáli v pravidelných súťažiach zväzov. "
@@ -244,8 +243,8 @@ def P2(o):
                           "zápas s kamarátmi. Najviac ľudí. A v systéme nie sú vôbec.")
 
     D.diagram_slide(f"{o}/09.png", "A ešte jedna vec.", age_marks=True,
-                    lines="Čím nižšie v pyramíde, tým mladší športovci. Základňa sú deti "
-                          "v škôlkach a na prvom stupni. Tam sa rozhoduje, či pri pohybe zostanú.")
+                    lines="Čím nižšie, tým mladší športovci. V škôlkach a na prvom stupni "
+                          "sa rozhoduje, či pri pohybe zostanú.")
 
     B.slide(f"{o}/10.png",
             "Kde všetci títo ľudia športujú?",
