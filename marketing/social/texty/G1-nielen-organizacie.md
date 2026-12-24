@@ -5,15 +5,15 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # G1 — Šport nerobia len športové organizácie
 
-**Otvárací príspevok kampane.** Zverejnenie pred konferenciou *Titáni biznisu* (3. 9. 2026)
-— pripravuje pôdu pre detailnejšie časti, ktoré prídu po nej.
+**Otvárací príspevok kampane.** Pripravuje pôdu pre detailnejšie časti, ktoré prídu po ňom.
 
 **Správa:** rozsah dnešného informačného systému športu je daný definíciou pojmu
 „športová organizácia". Kto do nej nespadá — mestá, obce, VÚC, školy, komerčné
 prevádzky, dobrovoľníci — v systéme nie je. Nie omylom, ale z podstaty vymedzenia.
 
-**Snímka portálu:** slide 12 používa `tools/assets/portal-mapa-zoznam.png` — výrez
-z `sportup.sk/portal.html`. Pri zmene portálu treba snímku obnoviť a carousel
+**Snímka portálu:** slide 12 používa `tools/assets/portal-mapa.png` (square) a
+`portal-mapa-zoznam.png` (portrait) — výrezy z `sportup.sk/portal.html`, vždy s uvedením
+© OpenStreetMap. Pri zmene portálu treba snímku obnoviť a carousel
 pregenerovať.
 
 **Vizuály:** `carousels/G1-nielen-organizacie/` — `square/` (LinkedIn, Facebook),
@@ -30,13 +30,13 @@ pregenerovať.
 | 03 | Kto v ňom je a ako. | Zväzy / kluby / ostatní |
 | 04 | A kto v ňom nie je vôbec. | Vylúčené subjekty |
 | 05 | Nie sú opomenutí. Sú mimo definície. | Kľúčové rozlíšenie |
-| 06 | Voľnočasový šport je najväčšia skupina. | Kde sa šport deje |
+| 06 | Najviac ľudí je v športe pre všetkých. | Kde sa šport deje |
 | 07 | A šport je zároveň produktom cestovného ruchu. | Presah do turizmu |
 | 08 | A tento dopyt sa dá plánovať. | Súťažný kalendár = predpoveď |
 | 09 | Samospráva infraštruktúru platí, no nemá dáta. | Pointa pre mestá |
-| 10 | Na to isté upozorňuje aj NKÚ. | Nezávislé potvrdenie |
+| 10 | Na chýbajúce dáta upozornil NKÚ už v roku 2021. | Nezávislý pohľad |
 | 11 | Ide o dve rôzne otázky. | Pozicionovanie |
-| 12 | Nie je to len návrh na papieri. | Ukážka portálu (screenshot) |
+| 12 | Pozrite si ukážku. | Ukážka portálu (screenshot) |
 | 13 | Otvorený návrh. Verejný od prvého dňa. | CTA |
 
 ---
@@ -60,15 +60,15 @@ zámerne bez nich.
 >
 > 🚴 A tu vzniká reálny problém. Najväčšia skupina športujúcich ľudí — bežci, cyklisti na ebike, ľudia na rýchlej chôdzi, príležitostní hráči — sa pohybuje na infraštruktúre, ktorú platí samospráva. A tá istá infraštruktúra je zároveň produktom cestovného ruchu: cyklotrasa slúži cez týždeň miestnym, cez víkend návštevníkom, ktorí sa ubytujú, najedia a požičiajú si bicykel.
 >
-> 🏨 Neplatí to len o voľnočasovom športe. Organizovaný šport ťahá turizmus ešte priamočiarejšie: mládežnícky turnaj znamená dvadsať tímov, rodičov a dva nocľahy, sústredenia a letné kempy zaplnia región na celý týždeň — často mimo sezóny. A na rozdiel od počasia či trendov sa tento dopyt dá plánovať: súťažný kalendár je známy rok dopredu.
+> 🏨 Neplatí to len o športe pre všetkých. Súťažný šport ťahá turizmus ešte priamočiarejšie: mládežnícky turnaj znamená dvadsať tímov, rodičov a dva nocľahy, sústredenia a letné kempy zaplnia región na celý týždeň — často mimo sezóny. A na rozdiel od počasia či trendov sa tento dopyt dá plánovať: súťažný kalendár je známy rok dopredu.
 >
 > Obec si pritom takúto investíciu zaúčtuje ako výdavok na šport, hoci časť jej návratnosti sa prejaví v turizme. A dáta nemá ani o jednom — dátová diera ju tak stojí dvakrát.
 >
-> 📊 Nie je to len môj pohľad. NKÚ opakovane konštatuje, že chýba národný informačný systém s dátami o prostriedkoch, ktoré získali športovci, športové organizácie aj prevádzkovatelia športovej infraštruktúry — a že k transparentnosti by prispel centrálny register športovej infraštruktúry.
+> 📊 Nie je to len môj pohľad. NKÚ už v septembri 2021 upozornil poslancov, že nevznikol národný informačný systém s dátami o tom, koľko peňazí získali športovci, športové organizácie aj prevádzkovatelia športovej infraštruktúry — a že k transparentnosti by prispel centrálny register športovej infraštruktúry.
 >
-> Preto SportUp nechápem ako náhradu existujúceho systému. Ide o dve rôzne otázky. Informačný systém športu odpovedá na otázku, kto je registrovaný a kto má nárok na dotáciu. SportUp odpovedá na otázku, kto v tejto krajine športuje, kde a na akej infraštruktúre.
+> Ide o dve rôzne otázky. Dnešný informačný systém športu odpovedá na otázku, kto je registrovaný a kto má nárok na dotáciu. SportUp má odpovedať aj na otázku, kto v tejto krajine športuje, kde a na akej infraštruktúre.
 >
-> 👉 A nie je to len koncept na papieri — verejný portál už beží ako funkčná ukážka nad reálnymi miestami. Celý návrh vrátane architektúry, doménového modelu aj zdrojového kódu je verejný od prvého dňa: sportup.sk
+> 👉 Pozrite si ukážku verejného portálu nad reálnymi miestami. Celý návrh vrátane architektúry, doménového modelu aj zdrojového kódu je verejný od prvého dňa: sportup.sk
 >
 > Píšem to ako človek, ktorý bol pri príprave zákona a viac než pätnásť rokov pracoval so športom na všetkých úrovniach — od zväzu až po dedinské kluby.
 >
@@ -97,7 +97,7 @@ obrázkov, carousel ich má 13 — vynechaj `03`, `08` a `10` (najmenej stratí 
 >
 > 🏘️ A tak vzniká paradox: obec cyklotrasu či telocvičňu financuje a udržiava, no nemá jediné dáto o tom, kto ju používa. Pritom slúži dvakrát — cez týždeň miestnym, cez víkend návštevníkom, ktorí sa v regióne ubytujú a najedia. A keď príde mládežnícky turnaj alebo letný kemp, sú penzióny v okolí plné. 🏨
 >
-> ✅ SportUp navrhujeme ako otvorený register, ktorý pokrýva celý šport — nie len jeho evidovanú časť. A verejný portál si už môžete vyskúšať — na jednej mape nájdete športoviská, ubytovanie, trasy aj podujatia v okolí.
+> ✅ SportUp navrhujeme ako otvorený register, ktorý pokrýva celý šport — nie len jeho evidovanú časť. Ukážku verejného portálu si môžete vyskúšať — na jednej mape nájdete športoviská, ubytovanie, trasy aj podujatia v okolí.
 >
 > 👉 sportup.sk
 
@@ -128,7 +128,7 @@ Pre prípad diskusie pod príspevkom:
 |---|---|
 | Rozsah systému je daný pojmom „športová organizácia" | Zákon č. 440/2015 Z. z. o športe, § 3, § 8, § 79–82 |
 | Údaje organizácií s príslušnosťou k zväzu zapisuje materská organizácia | Zákon č. 440/2015 Z. z., § 79 ods. 5, § 104 |
-| Chýba národný IS o financovaní športu a prevádzkovateľoch infraštruktúry; potreba centrálneho registra športovej infraštruktúry | NKÚ SR — kontrola financovania športu z verejných zdrojov |
+| Nevznikol národný IS s dátami o prostriedkoch pre športovcov, organizácie a prevádzkovateľov infraštruktúry; potreba centrálneho registra športovej infraštruktúry | NKÚ SR — [tlačová správa z 10. 9. 2021](https://www.nku.gov.sk/-/peniaze-na-podporu-sportu-z-rezervy-vlady-ci-premiera-boli-pridelovane-netransparentne-duplikat-1), overené 24. 12. 2026 |
 | ISŠv2 sa pripravuje, správa prechádza na MCRŠ od 1. 7. 2026, prihlasovanie cez eID | Národné športové centrum — narodnesportovecentrum.sk/informacny-system |
 
 **Na čo si dať pozor v diskusii:**
@@ -136,6 +136,10 @@ Pre prípad diskusie pod príspevkom:
 - Systém nevznikol v roku 2015 — riešenie pod NŠC bežalo už od roku 2010, zákon
   440/2015 mu dal právnu formu s účinnosťou od 1. 1. 2016. Preto formulácia
   „podľa zákona o športe z roku 2015", nie „systém z roku 2015".
+- Mestá, obce a VÚC sú mimo **definície športovej organizácie**, nie mimo zákona: zákon
+  440/2015 im v § 63 a § 64 ukladá úlohy. Preto nepísať „mimo pôsobnosti zákona“.
+- Tvrdenie NKÚ je z roku 2021, preto ho vždy uvádzať s rokom. Tlačová správa ku kontrole
+  financovania športu z 29. 10. 2026 informačný systém športu ani register infraštruktúry nespomína.
 - ISŠv2 sa pripravuje. Tvrdenie „nič sa nedeje" by bolo napadnuteľné. Argument
   stojí inde: nová verzia nemení **rozsah**, pretože nemení definíciu. Práve preto
   je formulácia „sú mimo definície" silnejšia než „systém je zlý".
@@ -147,5 +151,5 @@ Pre prípad diskusie pod príspevkom:
 ## Ďalší postup
 
 Detailnejšie časti kampane (`P1`, `P2`, `R1`–`R5`) sú pripravené v repozitári
-a nasadia sa **po konferencii Titáni biznisu (3. 9. 2026)**. Poradie a dramaturgia
+a nasadia sa po tomto príspevku. Poradie a dramaturgia
 sú v [`KALENDAR.md`](KALENDAR.md).

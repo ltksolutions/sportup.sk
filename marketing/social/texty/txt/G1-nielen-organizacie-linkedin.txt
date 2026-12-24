@@ -8,15 +8,15 @@ Kto sú tí ostatní? Mestá a obce, ktoré vlastnia ihriská, telocvične a cyk
 
 🚴 A tu vzniká reálny problém. Najväčšia skupina športujúcich ľudí — bežci, cyklisti na ebike, ľudia na rýchlej chôdzi, príležitostní hráči — sa pohybuje na infraštruktúre, ktorú platí samospráva. A tá istá infraštruktúra je zároveň produktom cestovného ruchu: cyklotrasa slúži cez týždeň miestnym, cez víkend návštevníkom, ktorí sa ubytujú, najedia a požičiajú si bicykel.
 
-🏨 Neplatí to len o voľnočasovom športe. Organizovaný šport ťahá turizmus ešte priamočiarejšie: mládežnícky turnaj znamená dvadsať tímov, rodičov a dva nocľahy, sústredenia a letné kempy zaplnia región na celý týždeň — často mimo sezóny. A na rozdiel od počasia či trendov sa tento dopyt dá plánovať: súťažný kalendár je známy rok dopredu.
+🏨 Neplatí to len o športe pre všetkých. Súťažný šport ťahá turizmus ešte priamočiarejšie: mládežnícky turnaj znamená dvadsať tímov, rodičov a dva nocľahy, sústredenia a letné kempy zaplnia región na celý týždeň — často mimo sezóny. A na rozdiel od počasia či trendov sa tento dopyt dá plánovať: súťažný kalendár je známy rok dopredu.
 
 Obec si pritom takúto investíciu zaúčtuje ako výdavok na šport, hoci časť jej návratnosti sa prejaví v turizme. A dáta nemá ani o jednom — dátová diera ju tak stojí dvakrát.
 
-📊 Nie je to len môj pohľad. NKÚ opakovane konštatuje, že chýba národný informačný systém s dátami o prostriedkoch, ktoré získali športovci, športové organizácie aj prevádzkovatelia športovej infraštruktúry — a že k transparentnosti by prispel centrálny register športovej infraštruktúry.
+📊 Nie je to len môj pohľad. NKÚ už v septembri 2021 upozornil poslancov, že nevznikol národný informačný systém s dátami o tom, koľko peňazí získali športovci, športové organizácie aj prevádzkovatelia športovej infraštruktúry — a že k transparentnosti by prispel centrálny register športovej infraštruktúry.
 
-Preto SportUp nechápem ako náhradu existujúceho systému. Ide o dve rôzne otázky. Informačný systém športu odpovedá na otázku, kto je registrovaný a kto má nárok na dotáciu. SportUp odpovedá na otázku, kto v tejto krajine športuje, kde a na akej infraštruktúre.
+Ide o dve rôzne otázky. Dnešný informačný systém športu odpovedá na otázku, kto je registrovaný a kto má nárok na dotáciu. SportUp má odpovedať aj na otázku, kto v tejto krajine športuje, kde a na akej infraštruktúre.
 
-👉 A nie je to len koncept na papieri — verejný portál už beží ako funkčná ukážka nad reálnymi miestami. Celý návrh vrátane architektúry, doménového modelu aj zdrojového kódu je verejný od prvého dňa: sportup.sk
+👉 Pozrite si ukážku verejného portálu nad reálnymi miestami. Celý návrh vrátane architektúry, doménového modelu aj zdrojového kódu je verejný od prvého dňa: sportup.sk
 
 Píšem to ako človek, ktorý bol pri príprave zákona a viac než pätnásť rokov pracoval so športom na všetkých úrovniach — od zväzu až po dedinské kluby.
 
