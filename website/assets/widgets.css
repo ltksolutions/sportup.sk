@@ -697,6 +697,8 @@
 .su-disc-web:hover { background: var(--blue-ink); color: #fff; }
 
 /* ── Tooltip / popup na mape (MapLibre Popup) ── */
+/* Bublina je nad ovládaním mapy, inak na mobile prekrýva jej zatvorenie */
+.su-map .maplibregl-popup { z-index: 3; }
 .su-pop-wrap .maplibregl-popup-content {
   padding: 0;
   border-radius: 10px;
@@ -1119,4 +1121,11 @@
   .su-disc-web,
   .su-tech > summary { min-height: var(--touch-target); }
   .su-disc-web { display: inline-flex; align-items: center; padding: 0 1rem; }
+  /* Značka na mape si drží tvar 30 × 30 px, dotyková plocha okolo nej má 44 px */
+  .su-widget .su-map-pin { min-height: 0; }
+  .su-map-pin::after { content: ''; position: absolute; inset: -9px; border-radius: 50%; }
+  /* Ovládanie mapy a zatvorenie bubliny: celý štvorec 44 × 44 px */
+  .su-map .maplibregl-ctrl-group button,
+  .su-map .maplibregl-popup-close-button { width: var(--touch-target); height: var(--touch-target); }
+  .su-map .su-pop-wrap:not(.su-pop-hover) .maplibregl-popup-content { padding-right: var(--touch-target); }
 }
