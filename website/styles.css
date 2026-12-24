@@ -672,6 +672,12 @@ main section > .section-number + h2 { margin-top: 0; }
   .hero--home h1 { font-size: 60px; line-height: 64px; letter-spacing: -1.5px; }
 }
 
+/* Mobil: štyri údaje v dvoch stĺpcoch, aby sa prvý blok pod panelom ukázal skôr. */
+@media (max-width: 767px) {
+  .hero--home .hero-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin-top: var(--space-6); padding-top: var(--space-6); }
+  .hero--home .mosaic-figure { margin-top: var(--space-8); }
+}
+
 .hero-eyebrow {
   display: inline-block;
   font-size: 13px;
