@@ -26,7 +26,7 @@
       },
       {
         t: 'Udelenie súhlasov',
-        d: 'Otec udeľuje tri súhlasy: základná registrácia (<b>contract</b> — neodvolateľná), fotografie na marketing (<b>consent</b> — odvolateľné) a anonymizovaný výskum (<b>public_task</b>).',
+        d: 'Zapíšu sa tri účely: základná registrácia (<b>contract</b>, nedá sa odvolať), fotografie na marketing (<b>consent</b>, otec ho môže odvolať) a demografický výskum z pseudonymizovaných údajov (<b>public_task</b>).',
         tag: 'consents · batch', res: '3 účely · GDPR granular'
       },
       {
@@ -608,19 +608,19 @@
     render('sport');
   }
 
-  // ===== Widget 10: Vymaz dat (GDPR cl. 17) — zmazat / anonymizovat / zachovat =====
+  // ===== Widget 10: Vymaz dat (GDPR cl. 17) — zmazat / nahradit kodom / zachovat =====
   function initErasure(root) {
     var items = [
       { purpose: 'MKT-FOTO-001', label: 'Fotografie', action: 'delete', why: 'Súhlas odvolaný — dáta sa zmažú (crypto-shredding: zničí sa šifrovací kľúč).' },
       { purpose: 'MKT-NEWSLETTER-001', label: 'Marketingové súhlasy', action: 'delete', why: 'Súhlas odvolaný — kontaktné údaje pre marketing sa zmažú.' },
       { purpose: 'REG-DOBROVOLNIK-001', label: 'Dobrovoľnícka evidencia', action: 'delete', why: 'Aktívna činnosť ukončená, žiadny iný právny základ — zmaže sa.' },
-      { purpose: 'POD-VYSLEDKY-001', label: 'Historické výkony', action: 'anonymize', why: 'Verejný historický záznam — meno sa nahradí kódom, výkon v časovom rade ostáva (kontinuita rebríčkov).' },
+      { purpose: 'POD-VYSLEDKY-001', label: 'Historické výkony', action: 'pseudonymize', why: 'Verejný historický záznam — meno sa nahradí kódom, výkon v časovom rade ostáva (kontinuita rebríčkov).' },
       { purpose: 'DIS-KONANIE-001', label: 'Disciplinárne konanie', action: 'retain', why: 'Prebiehajúce konanie — zachová sa (čl. 17 ods. 3 písm. e, uplatnenie právnych nárokov).' },
       { purpose: 'FIN-DOTACIA-001', label: 'Vyplatené dotácie', action: 'retain', why: 'Zákonná archivačná lehota 10 rokov (čl. 17 ods. 3 písm. b) — nemožno zmazať.' }
     ];
     var actStyle = {
       delete: { bg: 'var(--danger-soft)', bd: '#B3362E', fg: 'var(--danger)', tag: 'Zmazať', ico: '✕' },
-      anonymize: { bg: 'var(--blue-light)', bd: 'var(--blue)', fg: 'var(--blue-dark)', tag: 'Anonymizovať', ico: '≈' },
+      pseudonymize: { bg: 'var(--blue-light)', bd: 'var(--blue)', fg: 'var(--blue-dark)', tag: 'Nahradiť kódom', ico: '≈' },
       retain: { bg: '#FAF3E0', bd: '#8A6508', fg: '#8A6508', tag: 'Zachovať', ico: '⚿' }
     };
     var list = root.querySelector('[data-erasure-list]');
@@ -642,7 +642,7 @@
       });
       list.appendChild(el);
     });
-    detail.innerHTML = '<div class="su-detail-empty">↑ Klikni na položku — uvidíš, či sa zmaže, anonymizuje alebo zachová, a prečo. Právo na výmaz nie je absolútne.</div>';
+    detail.innerHTML = '<div class="su-detail-empty">↑ Klikni na položku — uvidíš, či sa zmaže, nahradí kódom alebo zachová, a prečo. Právo na výmaz nie je absolútne.</div>';
   }
 
   // ===== Widget 11: Dobrovolnik safeguarding (Pripad A vs. B) =====

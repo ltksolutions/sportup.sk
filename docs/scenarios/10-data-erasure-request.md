@@ -19,7 +19,7 @@ Scenár ukazuje, že aj osoba, ktorá nebola športovec (dobrovoľník + rozhodc
 
 1. Prijať žiadosť o výmaz autentifikovanú cez eID.
 2. Posúdiť každý účel: možno vymazať vs. treba zachovať (a prečo).
-3. Vymazať/anonymizovať, čo sa smie; zachovať, čo zákon vyžaduje.
+3. Vymazať alebo pseudonymizovať, čo sa smie; zachovať, čo zákon vyžaduje.
 4. Poskytnúť osobe transparentný výsledok (čo, prečo).
 
 ## Kroky
@@ -75,7 +75,7 @@ Event: ErasureAssessed
   }
 ```
 
-### Krok 3: Vykonanie výmazu a anonymizácie
+### Krok 3: Vykonanie výmazu a pseudonymizácie
 
 ```
 Event: PersonalDataErased
@@ -87,12 +87,12 @@ Event: PersonalDataErased
     deleted_purposes: ["MKT-FOTO-001", "MKT-NEWSLETTER-001", "REG-DOBROVOLNIK-001"]
   }
 
-Event: PersonalDataAnonymized
+Event: PersonalDataPseudonymized
   aggregate: Person
   data: {
-    anonymized_scopes: ["historical_results"],
+    pseudonymized_scopes: ["historical_results"],
     method: "pseudonym_replaced_with_participant_code",
-    note: "Rozhodcovské výkony ostávajú ako anonymný záznam v časovom rade."
+    note: "Rozhodcovské výkony ostávajú v časovom rade s kódom namiesto mena."
   }
 ```
 
@@ -111,7 +111,7 @@ Authorization: Bearer <token osoby>
   "retained": [
     { "what": "Účasť v disciplinárnom konaní", "why": "Prebiehajúce konanie (čl. 17 ods. 3 písm. e)" },
     { "what": "Vyplatené dotácie", "why": "Zákonná archivačná lehota 10 rokov" },
-    { "what": "Historické rozhodcovské výkony", "why": "Anonymizované — verejný historický záznam" }
+    { "what": "Historické rozhodcovské výkony", "why": "Meno nahradené kódom — verejný historický záznam" }
   ]
 }
 ```
@@ -124,7 +124,7 @@ Authorization: Bearer <token osoby>
 |---|---|
 | `person_directory` | Kontakt, foto, marketing zmazané |
 | `current_affiliations` | Dobrovoľnícka afiliácia odstránená |
-| `historical_records` | Rozhodcovské výkony **anonymizované** (nahradené participant code), nie zmazané |
+| `historical_records` | Rozhodcovské výkony **pseudonymizované** (meno nahradené participant code), nie zmazané |
 | `erasure_log` | Auditný záznam žiadosti a rozhodnutí (sám podlieha retencii) |
 
 ### Event store a výmaz
@@ -147,7 +147,7 @@ Ak by šlo o športovca s anti-dopingovým záznamom (`ZDR-ANTIDOPING-001` / `DI
 
 ### Historické časové rady
 
-Verejné výsledky a rekordy (`POD-VYSLEDKY-001`) sa **anonymizujú**, nie mažú — inak by sa rozbila kontinuita rebríčkov a štatistík. Meno sa nahradí neutrálnym kódom; výkon v časovom rade ostáva.
+Verejné výsledky a rekordy (`POD-VYSLEDKY-001`) sa **pseudonymizujú**, nie mažú — inak by sa rozbila kontinuita rebríčkov a štatistík. Meno sa nahradí neutrálnym kódom; výkon v časovom rade ostáva. Nie je to anonymizácia: osobu možno spoznať podľa súťaže, dátumu a výkonu, záznam teda ostáva osobným údajom a potrebuje právny základ.
 
 ### Opakovaná žiadosť
 
@@ -159,8 +159,8 @@ Ak osoba podá žiadosť znova, systém vráti stav predchádzajúcej (`erasure_
 
 ```
 fixtures.json    ← Person (dobrovoľník/rozhodca) s mixom účelov: mazateľné + zákonne viazané
-expected.json    ← výsledok: čo zmazané, čo anonymizované, čo zachované (+ dôvody)
-events.json      ← ErasureRequested + ErasureAssessed + PersonalDataErased + PersonalDataAnonymized
+expected.json    ← výsledok: čo zmazané, čo pseudonymizované, čo zachované (+ dôvody)
+events.json      ← ErasureRequested + ErasureAssessed + PersonalDataErased + PersonalDataPseudonymized
 ```
 
 ## Status

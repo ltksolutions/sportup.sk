@@ -1,5 +1,5 @@
 {
-  "$comment": "Očakávaná sekvencia eventov pre scenár 10 — Výmaz dát. ErasureRequested + ErasureAssessed + PersonalDataErased (crypto-shredding) + PersonalDataAnonymized. Selektívny výmaz podľa účelov.",
+  "$comment": "Očakávaná sekvencia eventov pre scenár 10 — Výmaz dát. ErasureRequested + ErasureAssessed + PersonalDataErased (crypto-shredding) + PersonalDataPseudonymized. Selektívny výmaz podľa účelov.",
   "correlation_id": "erasure-2026-07-04-xyz",
   "events": [
     {
@@ -33,13 +33,13 @@
       }
     },
     {
-      "event_type": "PersonalDataAnonymized",
+      "event_type": "PersonalDataPseudonymized",
       "aggregate": "Person",
       "aggregate_id": "8d2f4a91-aaaa-4000-8000-000000000001",
       "correlation_id": "erasure-2026-07-04-xyz",
       "occurred_at": "2026-07-04T10:01:05Z",
       "data": {
-        "anonymized_scopes": ["historical_results"],
+        "pseudonymized_scopes": ["historical_results"],
         "method": "pseudonym_replaced_with_participant_code"
       }
     }

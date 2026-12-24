@@ -212,7 +212,7 @@
 <div class="scenario-step">
 <span class="step-num">3</span>
 <h4>Udelenie súhlasov</h4>
-<p>Otec udeľuje tri súhlasy: základnú registráciu (contract, nedá sa odvolať), marketingové použitie fotografií (consent, odvolateľné), a anonymizovaný výskum (consent).</p>
+<p>Zapíšu sa tri účely: základná registrácia (contract, nedá sa odvolať), fotografie na marketing (consent, otec ho môže odvolať) a demografický výskum z pseudonymizovaných údajov (public task).</p>
 <div class="code-header">POST /v1/consents · batch</div>
 <pre><code>[
   {
@@ -231,7 +231,7 @@
   },
   {
     <span class="code-key">"person_id"</span>: <span class="code-string">"prs_8f2a4c1e-..."</span>,
-    <span class="code-key">"purpose_code"</span>: <span class="code-string">"VYS-DEMOGRAPHIC-001"</span>,
+    <span class="code-key">"purpose_code"</span>: <span class="code-string">"VYS-DEMOGRAFIA-001"</span>,
     <span class="code-key">"legal_basis"</span>: <span class="code-string">"public_task"</span>,
     <span class="code-key">"granted_to_id"</span>: <span class="code-string">"org_nsc"</span>
   }
@@ -1093,14 +1093,14 @@
 </div>
 <div class="scenario-body">
 
-<p>Bývalá <strong>dobrovoľníčka a rozhodkyňa Zuzana Malíková</strong> ukončila činnosť v športe a žiada o výmaz osobných údajov. Systém musí posudiť, čo sa <strong>zmaže</strong>, čo <strong>anonymizuje</strong> a čo <strong>zachová</strong> — právo na výmaz nie je absolútne.</p>
+<p>Bývalá <strong>dobrovoľníčka a rozhodkyňa Zuzana Malíková</strong> ukončila činnosť v športe a žiada o výmaz osobných údajov. Systém musí posudiť, čo sa <strong>zmaže</strong>, v čom <strong>nahradí meno kódom</strong> a čo <strong>zachová</strong> — právo na výmaz nie je absolútne.</p>
 
 <div class="su-widget" data-su-widget="erasure">
 <div class="su-w-head">
 <span class="su-w-tag">Scenár 10 · GDPR čl. 17</span>
 <span class="su-w-sub">Zuzana Malíková — selektívny výmaz podľa účelu</span>
 </div>
-<div class="su-w-intro">Klikni na položku a uvidíš rozhodnutie systému: <strong>zmazať</strong>, <strong>anonymizovať</strong> alebo <strong>zachovať</strong> — a prečo. Každý účel má vlastný právny základ a retenčnú lehotu.</div>
+<div class="su-w-intro">Klikni na položku a uvidíš rozhodnutie systému: <strong>zmazať</strong>, <strong>nahradiť kódom</strong> alebo <strong>zachovať</strong> — a prečo. Každý účel má vlastný právny základ a retenčnú lehotu.</div>
 <div class="su-2col" style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
 <div data-erasure-list style="display:flex;flex-direction:column;gap:0.45rem"></div>
 <div class="su-detail" data-erasure-detail></div>
@@ -1119,7 +1119,7 @@
 <div class="su-ae-list">
 <div class="su-ae-item">Zákonná lehota (dotácie) → výmaz odmietnutý</div>
 <div class="su-ae-item">Prebiehajúce konanie → zachované (čl. 17 ods. 3)</div>
-<div class="su-ae-item">Historické výsledky → anonymizované, nie zmazané</div>
+<div class="su-ae-item">Historické výsledky → meno nahradené kódom, nie zmazané</div>
 </div>
 </div>
 </div>
@@ -1146,19 +1146,19 @@
 
 <div class="scenario-step">
 <span class="step-num">2</span>
-<h4>Crypto-shredding a anonymizácia</h4>
-<p>Osobné údaje v eventoch sú šifrované per-person kľúčom — výmaz zničí kľúč. Eventy zostanú (nemenná história), osobné dáta v nich sú nečitateľné. Historické výkony sa anonymizujú.</p>
-<div class="code-header">Event · PersonalDataErased / Anonymized</div>
+<h4>Crypto-shredding a pseudonymizácia</h4>
+<p>Osobné údaje v eventoch sú šifrované per-person kľúčom — výmaz zničí kľúč. Eventy zostanú (nemenná história), osobné dáta v nich sú nečitateľné. Historické výkony sa pseudonymizujú, meno nahradí kód.</p>
+<div class="code-header">Event · PersonalDataErased / Pseudonymized</div>
 <pre><code>{
   <span class="code-key">"deleted_scopes"</span>: [<span class="code-string">"contact"</span>, <span class="code-string">"photo"</span>, <span class="code-string">"marketing_preferences"</span>],
   <span class="code-key">"method"</span>: <span class="code-string">"crypto_shredding"</span>,
-  <span class="code-key">"anonymized_scopes"</span>: [<span class="code-string">"historical_results"</span>]
+  <span class="code-key">"pseudonymized_scopes"</span>: [<span class="code-string">"historical_results"</span>]
 }</code></pre>
 </div>
 
 <div class="callout">
 <h4>Právo na výmaz má hranice</h4>
-<p>Dotácie majú zákonnú archivačnú lehotu (čl. 17 ods. 3 písm. b), prebiehajúce konanie sa zachová (písm. e). Verejné výsledky sa <strong>anonymizujú</strong>, nie mažú — inak by sa rozbila kontinuita rebríčkov a štatistík.</p>
+<p>Dotácie majú zákonnú archivačnú lehotu (čl. 17 ods. 3 písm. b), prebiehajúce konanie sa zachová (písm. e). Verejné výsledky sa <strong>pseudonymizujú</strong>, nie mažú — inak by sa rozbila kontinuita rebríčkov a štatistík.</p>
 </div>
 </div>
 </details>

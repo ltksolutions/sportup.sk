@@ -130,7 +130,7 @@ Tento dokument popisuje fázy implementácie. Každá fáza je samostatne uvoľn
 | Mestská aplikácia | 1 mesto pilot (napr. Bratislava) |
 | MCP servery v produkcii | persons, affiliations, statistics |
 | Komerčný overovací endpoint | Pre hotely, dopravu |
-| Štatistický endpoint pre výskum | Anonymizované agregáty |
+| Štatistický endpoint pre výskum | Súhrnné údaje |
 
 **DoD Fáza 5:**
 
