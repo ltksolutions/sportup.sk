@@ -16,6 +16,6 @@
     { "purpose": "REG-DOBROVOLNIK-001", "legal_basis": "consent", "erasable": true },
     { "purpose": "DIS-KONANIE-001", "legal_basis": "legitimate_interest", "erasable": false, "reason": "active_legal_proceeding" },
     { "purpose": "FIN-DOTACIA-001", "legal_basis": "legal_obligation", "erasable": false, "reason": "legal_retention_10y" },
-    { "purpose": "POD-VYSLEDKY-001", "legal_basis": "legitimate_interest", "erasable": false, "reason": "historical_public_record", "action": "anonymize" }
+    { "purpose": "POD-VYSLEDKY-001", "legal_basis": "legitimate_interest", "erasable": false, "reason": "historical_public_record", "action": "pseudonymize" }
   ]
 }

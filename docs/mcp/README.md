@@ -43,7 +43,7 @@ mcp/
 | `mcp-sport-qualifications` | list_qualifications, issue_qualification, renew, check_validity | qualifications://{id} | Licencie |
 | `mcp-sport-activities` | search_activities, register_activity | activities://{id} | Súťaže a podujatia |
 | `mcp-sport-facilities` | search_facilities, get_availability, reserve | facilities://{id} | Športoviská |
-| `mcp-sport-statistics` | aggregate, demographic_query | — | Anonymizované štatistiky |
+| `mcp-sport-statistics` | aggregate, demographic_query | — | Súhrnné štatistiky |
 | `mcp-sport-catalogs` | list_sports, list_disciplines, list_roles | catalogs://{name} | Číselníky |
 | `mcp-sport-tourism` | search_tourism_facilities, find_events_in_region | — | Cestovný ruch |
 
@@ -211,7 +211,7 @@ Agent:
        group_by: "age_bucket",
        only_active: true
      })
-  2. Vráti agregát (anonymizovaný, k-anonymity guarantee)
+  2. Vráti agregát (súhrnné údaje, k-anonymity guarantee)
 ```
 
 Detail v [`examples/`](examples/).

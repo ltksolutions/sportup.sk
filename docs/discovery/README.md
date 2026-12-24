@@ -5,8 +5,8 @@
 
 ## Čo Discovery je (a čo nie je)
 
-Discovery je **prezentačná a objavovacia vrstva**, ktorá číta verejnú,
-anonymizovanú podmnožinu centrálnych dát a zobrazuje ju občanom, turistom a
+Discovery je **prezentačná a objavovacia vrstva**, ktorá číta verejnú
+podmnožinu centrálnych dát bez osobných údajov a zobrazuje ju občanom, turistom a
 organizátorom na mape a vo vyhľadávaní. Odpovedá na otázky typu:
 
 - *„Prídem do Novej Bane na víkend — čo je v okolí, aké mám možnosti?"*
