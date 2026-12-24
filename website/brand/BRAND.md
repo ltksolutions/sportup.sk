@@ -1,7 +1,8 @@
 # SportUp — Brand Assets
 
-Vizuálna identita projektu **SportUp — Good Idea Sport Slovakia** podľa
-SportUp Design Manual v2.0 (2026).
+Vizuálna identita projektu **SportUp — Good Idea Sport Slovakia**.
+Logo a jeho pravidlá platia podľa SportUp Design Manual, farby, písmo a mozaika
+podľa Design Systemu v2 (`design-system/`).
 
 > Otvorené riešenie pre slovenský šport a podporu cestovného ruchu.
 
@@ -56,13 +57,22 @@ Favicon set pre web → `/favicon/` v koreni repozitára.
 
 ## Farebná paleta
 
-| Názov | HEX | RGB | Použitie |
+Zdroj hodnôt je `design-system/tokens.json`. Tu sú najpoužívanejšie.
+
+| Názov | Token | HEX | Použitie |
 |---|---|---|---|
-| Navy | `#1A2D47` | 26 45 71 | Primárna — pozadie, text, header |
-| Blue | `#388FC3` | 56 143 195 | Akcentová — UP, CTA, linky |
-| White | `#FFFFFF` | 255 255 255 | Texty na tmavom pozadí |
-| Paper | `#F8F6F1` | 248 246 241 | Teplé pozadie stránky |
-| Muted | `#6B7A8D` | 107 122 141 | Sekundárny text |
+| Navy | `navy` | `#1A2D47` | Text, nadpisy, hlavička |
+| Blue | `blue` | `#388FC3` | Výplne a grafika, nie malý text |
+| Modrá pre text | `blue-ink` | `#2A6F9B` | Odkazy a akcentový text na svetlom |
+| Modrá na tmavom | `blue-on-navy` | `#7FB8DE` | Akcent na tmavej ploche |
+| Biela | `surface` | `#FFFFFF` | Základná plocha |
+| Jemná plocha | `surface-2` | `#F3F6F9` | Odlíšenie časti obsahu |
+| Zvýraznená plocha | `blue-tint` | `#E3EFF8` | Upozornenie na dôležité |
+| Tlmený text | `muted` | `#4A5A70` | Popisky a zdroje |
+| Linka | `line` | `#D5DBE3` | Členenie obsahu |
+| Úspech | `success` | `#276C4E` | Stav, vždy s textom |
+| Upozornenie | `warning` | `#8A6508` | Stav, vždy s textom |
+| Chyba | `danger` | `#B3362E` | Stav, vždy s textom |
 
 ---
 
@@ -70,10 +80,26 @@ Favicon set pre web → `/favicon/` v koreni repozitára.
 
 | Rola | Font | Váha |
 |---|---|---|
-| Nadpisy | Poppins | 700, 800 Italic |
-| Telo textu | Poppins | 400, 500 |
-| Kód / API | JetBrains Mono | 400, 500 |
-| Slogan | Poppins | 700 Italic |
+| Nadpisy | Inter | 600, 700 |
+| Telo textu | Inter | 400, 600 |
+| Kód / API | JetBrains Mono | 400 |
+| Logotyp | Helvetica Neue Black Italic | len v logu, prevedený na krivky |
+
+Nadpisy nemajú kurzívu, dôraz nesie farba. Písma webu sú v `website/fonts/` (licencia OFL-1.1).
+
+---
+
+## Mozaika
+
+Plocha z rovnakých jednotiek, každá predstavuje človeka. Farby majú vždy rovnaký význam a stojí pri nich text:
+
+| Farba | Význam |
+|---|---|
+| `navy` | vrcholový a reprezentačný šport |
+| `mosaic-grey` | súťažný šport |
+| `blue` | šport pre všetkých |
+
+Na webe a sociálnych sieťach je jednotkou kruh, v prezentáciách štvorec s jemným zaoblením, v aplikáciách výrazne zaoblený štvorec. Tvary sa v jednom výstupe nemiešajú a mozaika nikdy neleží pod textom. Podrobnosti sú v `design-system/README.md`.
 
 ---
 
@@ -127,6 +153,7 @@ Sub-slogan národnej značky SR pre oblasť športu. Používa sa pod logom aleb
 |---|---|
 | `SportUp_Design_Manual.pdf` | Kompletný design manual v2.0 |
 | `SportUP_logo.af` | Affinity Designer zdrojový súbor |
+| `design-system/` | Design System v2: tokeny, komponenty a pravidlá |
 | `preview.html` | Vizuálny prehľad všetkých assetov |
 
 ---

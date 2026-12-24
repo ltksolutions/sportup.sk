@@ -650,7 +650,23 @@ main section > .section-number + h2 { margin-top: 0; }
 .hero h1 { color: var(--on-navy); max-width: 24ch; margin-bottom: var(--space-6); }
 .hero h1 em { color: var(--blue-on-navy); }
 
-/* Úvodná stránka má titulný nadpis (display). */
+/* Úvodná stránka: biela plocha, titulný nadpis (display) a mozaika vpravo od textu. */
+.hero--home { background: var(--surface); color: var(--navy); border-bottom: 1px solid var(--line); }
+.hero--home h1,
+.hero.hero--home .lead strong,
+.hero--home .hero-meta span { color: var(--navy); }
+.hero--home h1 em,
+.hero--home .hero-eyebrow { color: var(--blue-ink); }
+.hero.hero--home .lead,
+.hero--home .hero-meta { color: var(--muted); }
+.hero--home .hero-meta { border-top-color: var(--line); }
+.hero--home .mosaic-figure { margin: var(--space-12) 0 0; }
+@media (min-width: 1025px) {
+  .hero--home .container { display: grid; grid-template-columns: minmax(0, 1fr) 288px; gap: var(--space-16); align-items: center; }
+  .hero--home .mosaic-figure { flex-direction: column; align-items: stretch; gap: var(--space-6); margin: 0; }
+  .hero--home .mosaic-figure .su-mosaic { width: 100%; }
+}
+
 .hero--home h1 { font-size: 40px; line-height: 44px; letter-spacing: -1px; max-width: 20ch; }
 @media (min-width: 768px) {
   .hero--home h1 { font-size: 60px; line-height: 64px; letter-spacing: -1.5px; }
@@ -964,6 +980,80 @@ figcaption {
   color: var(--text-muted);
   margin-top: 1rem;
   text-align: center;
+}
+
+/* Mozaika: každý kruh je človek. Farby majú vždy rovnaký význam a stojí pri nich text. */
+.mosaic-figure {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  margin: var(--space-8) 0;
+  padding: 0;
+  background: none;
+  border: none;
+  border-radius: 0;
+  overflow: visible;
+}
+.su-mosaic { display: block; flex: none; width: 112px; height: auto; }
+.m-top { fill: var(--navy); background: var(--navy); }
+.m-org { fill: var(--mosaic-grey); background: var(--mosaic-grey); }
+.m-rec { fill: var(--blue); background: var(--blue); }
+.mosaic-figure figcaption { flex: 1 1 0; min-width: 0; margin: 0; text-align: left; font-size: 14px; line-height: 20px; }
+.mosaic-legend { list-style: none; margin: 0; padding: 0; }
+.mosaic-legend li { display: flex; gap: var(--space-2); margin-bottom: var(--space-3); line-height: 20px; }
+.mosaic-legend i { flex: none; width: 12px; height: 12px; margin-top: 4px; border-radius: 50%; }
+.mosaic-note { margin: 0; }
+
+/* Stránka Značka */
+.logo-grid,
+.color-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin: var(--space-4) 0 var(--space-8); }
+.logo-card,
+.color-swatch,
+.type-sample,
+.rule-block { border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; }
+.logo-card { display: flex; flex-direction: column; }
+.logo-card img { display: block; box-sizing: border-box; width: 100%; height: 150px; max-width: none; padding: var(--space-6); object-fit: contain; }
+.logo-card.bg-light img { background: var(--surface); }
+.logo-card.bg-soft img { background: var(--surface-2); }
+.logo-card.bg-dark img { background: var(--navy); }
+.logo-card.bg-blue img { background: var(--blue); }
+.logo-card-meta,
+.color-meta { flex: 1; padding: var(--space-3) var(--space-4); border-top: 1px solid var(--line); background: var(--surface); }
+.logo-card-label,
+.color-name { font-size: 14px; line-height: 20px; font-weight: 600; }
+.logo-card-file,
+.color-hex { font-family: var(--font-mono); font-size: 12px; line-height: 18px; color: var(--muted); overflow-wrap: anywhere; }
+.color-use { font-size: 14px; line-height: 20px; color: var(--muted); margin-top: var(--space-1); }
+.color-block { height: 72px; }
+.type-sample { padding: var(--space-6); margin: var(--space-4) 0; }
+.type-sample-label { font-size: 13px; line-height: 16px; font-weight: 600; color: var(--blue-ink); margin-bottom: var(--space-3); }
+.type-sample-display { font-size: 28px; line-height: 34px; font-weight: 600; overflow-wrap: anywhere; }
+.type-sample-display.logotype { font-family: var(--font-logo); font-style: italic; font-weight: 900; }
+.type-sample-display.logotype span { color: var(--blue); }
+.type-sample-display.mono { font-family: var(--font-mono); font-size: 16px; line-height: 24px; font-weight: 400; }
+.type-sample-text { font-size: 18px; line-height: 26px; margin-top: var(--space-2); overflow-wrap: anywhere; }
+.type-sample-info { font-size: 14px; line-height: 20px; color: var(--muted); margin-top: var(--space-3); }
+.rules-grid { display: grid; gap: var(--space-4); margin: var(--space-6) 0; }
+.rule-block { padding: var(--space-6); }
+.rule-block-title { font-weight: 600; margin-bottom: var(--space-3); }
+.rule-block.do .rule-block-title { color: var(--success); }
+.rule-block.dont .rule-block-title { color: var(--danger); }
+.rule-block ul { margin: 0; padding-left: 1.25rem; }
+.cta-download { padding: var(--space-6); margin: var(--space-6) 0; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface-2); }
+.cta-download h3 { margin-top: 0; }
+.cta-buttons { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.btn-cta { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); min-height: var(--touch-target); padding: 0 var(--space-6); border: 1px solid var(--navy); border-radius: var(--radius-sm); font-weight: 600; }
+.btn-cta:hover { text-decoration: none; }
+.btn-cta-primary { background: var(--navy); color: var(--on-navy); }
+.btn-cta-primary:hover { background: var(--navy-light); color: var(--on-navy); }
+.btn-cta-secondary { background: var(--surface); color: var(--navy); }
+.btn-cta-secondary:hover { background: var(--blue-tint); }
+
+@media (min-width: 768px) {
+  .mosaic-figure .su-mosaic { width: 200px; }
+  .logo-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .color-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rules-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 /* TOC */

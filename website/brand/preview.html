@@ -4,22 +4,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SportUp — Brand Preview</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+  @font-face { font-family: 'Inter'; font-weight: 400 700; src: url('../fonts/inter-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA; }
+  @font-face { font-family: 'Inter'; font-weight: 400 700; src: url('../fonts/inter-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+2000-206F; }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   :root {
     --navy: #1A2D47; --blue: #388FC3; --white: #fff;
-    --paper: #F8F6F1; --border: #E2DDD6; --muted: #6B7A8D;
+    --surface-2: #F3F6F9; --blue-ink: #2A6F9B; --border: #D5DBE3; --muted: #4A5A70;
     --r: 12px;
   }
-  body { font-family: 'Poppins', sans-serif; background: var(--paper); color: var(--navy); padding: 2.5rem; }
+  body { font-family: 'Inter', system-ui, sans-serif; background: var(--white); color: var(--navy); padding: 2.5rem; }
   h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: 0.25rem; }
   .subtitle { color: var(--muted); font-size: 0.9rem; margin-bottom: 3rem; }
 
   .section { margin-bottom: 3rem; }
   .section-label {
     font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
-    color: var(--blue); margin-bottom: 1rem; padding-bottom: 0.5rem;
+    color: var(--blue-ink); margin-bottom: 1rem; padding-bottom: 0.5rem;
     border-bottom: 1px solid var(--border);
   }
 
@@ -33,7 +34,7 @@
   .variant.light  { background: var(--white); border: 1px solid var(--border); }
   .variant.dark   { background: var(--navy); }
   .variant.color  { background: var(--blue); }
-  .variant.mono   { background: #f0ece5; border: 1px solid var(--border); }
+  .variant.mono   { background: var(--surface-2); border: 1px solid var(--border); }
 
   .variant img { width: 160px; height: auto; }
   .variant .label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
@@ -144,8 +145,8 @@
     <div class="swatch"><div class="swatch-color" style="background:#1A2D47;"></div><div class="swatch-info"><div class="swatch-name">Navy</div><div class="swatch-hex">#1A2D47</div></div></div>
     <div class="swatch"><div class="swatch-color" style="background:#388FC3;"></div><div class="swatch-info"><div class="swatch-name">Blue</div><div class="swatch-hex">#388FC3</div></div></div>
     <div class="swatch"><div class="swatch-color" style="background:#FFFFFF;border:1px solid #e2ddd6;"></div><div class="swatch-info"><div class="swatch-name">White</div><div class="swatch-hex">#FFFFFF</div></div></div>
-    <div class="swatch"><div class="swatch-color" style="background:#F8F6F1;border:1px solid #e2ddd6;"></div><div class="swatch-info"><div class="swatch-name">Paper</div><div class="swatch-hex">#F8F6F1</div></div></div>
-    <div class="swatch"><div class="swatch-color" style="background:#6B7A8D;"></div><div class="swatch-info"><div class="swatch-name">Muted</div><div class="swatch-hex">#6B7A8D</div></div></div>
+    <div class="swatch"><div class="swatch-color" style="background:#F3F6F9;"></div><div class="swatch-info"><div class="swatch-name">Jemná plocha</div><div class="swatch-hex">#F3F6F9</div></div></div>
+    <div class="swatch"><div class="swatch-color" style="background:#4A5A70;"></div><div class="swatch-info"><div class="swatch-name">Muted</div><div class="swatch-hex">#4A5A70</div></div></div>
   </div>
 </div>
 

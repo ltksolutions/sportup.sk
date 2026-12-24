@@ -34,6 +34,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Changed
 
+- **Web podľa Design Systemu v2, časť 2: značka** — úvodná stránka má biely hlavný blok a mozaiku z kruhov s textovou legendou, mozaika je aj na `aktivita.html`. Stránka Značka (`brand.html`) a `BRAND.md` uvádzajú farby, písmo Inter a pravidlá mozaiky podľa DS v2. Design Manual v PDF sa nemení a platí pre logo. Všetkých 10 OG obrázkov je pregenerovaných s písmom Inter z `website/fonts/`.
 - **Web podľa Design Systemu v2, časť 1: základ** (`website/styles.css`, `website/assets/widgets.css`, 16 stránok) — tokeny z `tokens.json`, písmo Inter namiesto Poppins, tmavší odtieň modrej pre text a odkazy (`blue-ink`), `#388FC3` len na výplne a grafiku, nadpisy bez kurzívy, karty bez tieňov a prechodov, nižšia hlavička (64 px, na mobile 56 px). Farby diagramov a ukážok sú zosúladené. Tlačidlá v ukážkach majú na mobile a tablete výšku aspoň 44 px.
 - **Písma z vlastného webu** (`website/fonts/`, licencia OFL-1.1) — Inter a JetBrains Mono sa už nenačítavajú z Google Fonts. Nepoužívané Instrument Serif je odstránené.
 - **Šport pre všetkých** (`website/ciselniky.html`, `ekosystem.html`, `priklady.html`, `docs/`) — pojem „voľnočasový“ nahradený: rola sa volá „Športovec v športe pre všetkých“ (kód `volnocasovy_sportovec` ostáva), scenár 07 je „Hobby aktivita“.
@@ -47,6 +48,8 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Fixed
 
+- **Stránka Značka bez štýlov** — mriežky lôg, vzorky farieb, ukážky písma a tlačidlá nemali v `styles.css` žiadne pravidlá, biele logá nebolo vidno.
+- **Zarovnanie ukážok** — lišta „Technický detail“ v portáli a prepínače v Príkladoch držia rovnaký stĺpec ako zvyšok ukážky.
 - **Číselníky – osobné (hobby) aktivity** (`website/ciselniky.html`) — doplnené dobrovoľné zdieľanie pohybu (`self_tracked`, ADR-017) a QR kód na mieste, text je v súlade so stránkou Aktivita.
 - **Kontakt** (`website/kontakt.html`) — odkaz „Postupné budovanie“ vedie na existujúcu kotvu `technologie.html#roadmap`.
 
