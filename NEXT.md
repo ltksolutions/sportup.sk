@@ -11,7 +11,7 @@ Posledná revízia: 24. 12. 2026
 ## Rozpracované
 
 - [ ] **ČR – nadstavba Národního registru sportu** – stretnutie s ministrom 4. 12. 2026 o 9:30 (30 min). Podklady mimo verejného repozitára (rozdielová analýza, prezentácia 18 slajdov, financovanie z eurofondov, podklad k stratégii EK). Otvorené: schváliť v analýze návrhy (kapitola „Soulad s evropskou strategií“, odsek v manažérskom zhrnutí, typy aktivít a „Sport pro všechny: co změříme a kdo to organizuje“) a potom pregenerovať PDF; rozhodnúť žiadateľa (NSA, alebo kabinet ministra na ÚV); overiť u MMR ďalšiu výzvu IROP SC 1.1; zistiť české národné kontaktné miesto HEPA.
-- [ ] **Športový pas osoby a digitálna športová žiacka knižka** – zaradené do ROADMAP, Fáza 2. Ďalší krok: doménový popis (časová os aktivít a rolí, pravidelnosť, súhlasy a prístup školy a zákonného zástupcu) v `docs/domain/` a návrh obrazovky „Môj športový pas“ v aplikácii.
+- [ ] **Športový pas osoby a digitálna športová žiacka knižka** – doménový popis je v `docs/domain/sport-passport.md` ako návrh. Ostáva: schváliť návrh obrazovky „Môj športový pas“, rozhodnúť otvorené otázky P-01 až P-09 (právny základ zápisu školou, vek pre vlastný prístup dieťaťa, telesná výchova na úrovni triedy alebo žiaka, viac zákonných zástupcov, nové účely pre zdieľanie, materská škola v číselníku) a až potom text na web.
 - [ ] **Aktivita – vlastný záznam pohybu** – pravidlá pre `self_tracked` (zdroje, minimálne trvanie, duplicita s organizovanou aktivitou) a zladenie s indikátormi EÚ po revízii HEPA (Q-029 v `ltksolutions/activity`).
 - [ ] **Výmaz údajov – právny základ historických výsledkov** – po žiadosti o výmaz ostávajú výsledky s kódom namiesto mena (scenár 10). Je to stále osobný údaj. Ukážkové dáta uvádzajú oprávnený záujem; či stačí, má posúdiť právnik.
 - [ ] **Osobné aktivity – QR návštevy: otvorené otázky** – dátový model je v ADR-0004 (`docs/architecture/decisions/0004-qr-site-visits.md`). Ostáva: právny základ a prevádzkovateľ údajov, súhlas s tajomstvom uloženým v prehliadači, posúdenie obmedzenia počtu požiadaviek podľa IP adresy, overenie hranice presnosti GPS (100 m) v teréne, prahy pre nezvyčajné výkyvy a overenie odkazu na platbu.
@@ -22,3 +22,4 @@ Posledná revízia: 24. 12. 2026
 - [ ] `docs/api/endpoints/README.md` – Organizations, Activities, Qualifications, Consents, Catalogs, Public.
 - [ ] `docs/domain/events/README.md` – udalosti Consent a Person.
 - [ ] `docs/operations/` – prevádzka, monitoring, deployment.
+- [ ] Udalosť vzniku vzťahu zákonného zástupcu má v scenári 01 názov `LegalGuardianRelationCreated` a v scenári 08 `GuardianRelationshipEstablished`; zjednotiť pri doplnení udalostí Person.

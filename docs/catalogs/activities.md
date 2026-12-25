@@ -75,4 +75,4 @@ SportUp.sk preto počíta pravidelnosť z pohybových aktivít jednej osoby v č
 
 - **Pravidelnosť pohybu** populácie podľa veku, obce a športu.
 - **Vyťaženosť športovísk** z `facility_id`, času a trvania.
-- **Športový pas osoby** a **digitálna športová žiacka knižka** (ROADMAP, Fáza 2).
+- **Športový pas osoby** a **digitálna športová žiacka knižka** (ROADMAP, Fáza 2) — návrh v [`../domain/sport-passport.md`](../domain/sport-passport.md).

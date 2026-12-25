@@ -8,6 +8,7 @@ Tento adresár obsahuje detailný popis doménového modelu SportUp.sk — entit
 domain/
 ├── README.md             ← ste tu
 ├── overview.md           ← ER diagram, vzťahy, princípy
+├── sport-passport.md     ← športový pas osoby a žiacka knižka (návrh)
 ├── entities/             ← detail každej entity
 │   ├── person.md
 │   ├── affiliation.md
@@ -67,6 +68,12 @@ Všetky entity majú UUID primárny kľúč. Žiadne meaningful keys (napr. rodn
 | **Consent** | ✓ | SportUp | [`entities/consent.md`](entities/consent.md) |
 | **Document** | ✗ | SportUp | [`entities/document.md`](entities/document.md) |
 | **EventParticipation** | ✗ | SportUp | [`entities/event-participation.md`](entities/event-participation.md) |
+
+## Pohľady nad entitami
+
+| Pohľad | Z čoho vzniká | Dokument |
+|---|---|---|
+| **Športový pas osoby** a digitálna športová žiacka knižka | Affiliation, Activity, Qualification | [`sport-passport.md`](sport-passport.md) (návrh) |
 
 ## ER diagram
 
