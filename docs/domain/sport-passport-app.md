@@ -123,6 +123,71 @@ Výhoda od partnera a príspevok pre miesto vyžadujú stupeň 2, lebo inak by s
 - Upozornenia, ktoré vyčítajú.
 - Žrebovanie o ceny, kým nie je právne posúdené.
 
+## Motivácia pre obce, mestá, kraje a štát
+
+Bez samosprávy to nepôjde. Obce a kraje spravujú veľa miest, kde sa ľudia hýbu, a kampaň potrebuje ich mediálnu aj finančnú podporu. Preto majú vlastné odmeny, rovnako ako ľudia.
+
+### Čo samospráva získa
+
+| Kto | Čo ho motivuje | Čo dostane |
+|---|---|---|
+| Obec a mesto | viditeľnosť, spokojní obyvatelia, argument pre investície | titul Aktívna obec, prehľad o využití svojich miest, hlásenia porúch, prístup k spolufinancovaniu |
+| Okres | okres nie je samospráva, slúži ako územie na porovnanie | okresná liga obcí, okresné derby |
+| Kraj | zdravie a cestovný ruch regiónu | titul Aktívny kraj, krajské zbierky pečiatok, mesiac kraja v kampani |
+| Štát | plnenie cieľov v športe a zdraví, porovnanie v EÚ | ukazovateľ pravidelnosti za celé Slovensko, podklad pre financovanie, značka navonok |
+
+### Titul Aktívna obec
+
+Titul má tri stupne a udeľuje sa na rok. Hodnotí sa **snaha aj výsledok**, aby mala šancu aj malá obec bez veľkého rozpočtu.
+
+Snaha, teda to, čo obec môže ovplyvniť sama:
+
+- miesta s QR kódom a aktuálne údaje v katalógu športovísk,
+- ako rýchlo obec vybaví nahlásenú poruchu,
+- podujatia pre verejnosť a ochutnávky s miestnymi klubmi,
+- zapojené školy,
+- zverejnené financie v katalógu financií.
+
+Výsledok:
+
+- overený pohyb na miestach obce v prepočte na obyvateľa,
+- počet ľudí s rytmom, ktorí si obec zvolili ako svoju,
+- počet ľudí, ktorí dokončili Prvý krok.
+
+Titul sa nedá kúpiť. Výška rozpočtu ani výška investície sa nehodnotí.
+
+### Zbieranie odmien za územie
+
+Obec zbiera odmeny podobne ako človek:
+
+- **Míľniky obce.** Prvých 100 ľudí s rytmom, prvé miesto s novým povrchom vďaka pohybu, všetky školy zapojené. Míľnik sa zobrazí na mape kampane a na tabuľkách s QR kódom.
+- **Ligy podľa veľkosti.** Obce sa porovnávajú iba s podobne veľkými. Veľkostné skupiny určíme s partnermi zo samosprávy.
+- **Skokan roka.** Ocenenie za najväčšie zlepšenie oproti vlastnému minulému roku. Vyhrať môže aj obec, ktorá začínala od nuly.
+- **Okresné derby.** Dve susedné obce alebo dva okresy si na mesiac vyhlásia priateľský súboj. Počítajú sa súhrnné počty, nie mená.
+- **Štafeta krajov.** Každý mesiac patrí kampaň jednému z ôsmich krajov. Kraj v tom mesiaci predstaví svoje miesta, zbierky pečiatok a podujatia.
+- **Vyhlásenie roka.** Aktívna obec, mesto, okres a kraj roka, plus skokani roka.
+
+### Finančná motivácia
+
+- **Spolufinancovanie.** Štát alebo kraj pridá k príspevku obce vopred určenú sumu, keď miesto dosiahne cieľ. Obec tak získa na svoje ihrisko viac, než sama vložila.
+- **Partner miesta.** Miestna firma podporí konkrétne ihrisko alebo trasu. Jej meno je na tabuľke s QR kódom a v katalógu financií.
+- **Miestne výhody.** Obec môže za rytmus alebo za zbierku pečiatok ponúknuť vlastnú výhodu, napríklad vstup na plaváreň alebo klzisko. Overuje sa odpoveďou áno alebo nie.
+- **Výzvy.** Titul môže byť jedným z kritérií v dotačných výzvach. Nikdy nie jediným, lebo počty návštev sa dajú nafúknuť.
+
+SportUp peniaze nedrží ani neprerozdeľuje. Každý príspevok vypláca ten, kto ho vyhlásil, a zapíše ho do katalógu financií.
+
+### Mediálna motivácia
+
+- **Mapa Slovenska.** Obce sa na mape kampane rozsvecujú podľa stupňa titulu. Starosta aj obyvatelia vidia svoju obec vedľa susedných.
+- **Balík pre obec.** Tabuľky s QR kódom so znakom obce, plagáty, texty do obecných novín a na sociálne siete.
+- **Príbehy z obcí.** Kampaň ukazuje konkrétne miesta a ľudí, nie iba celoštátne čísla.
+
+### Prehľad pre samosprávu
+
+Obec a kraj vidia iba súhrnné údaje za svoje územie: zaznamenané návštevy miest, vyťaženie podľa hodín, hodnotenie a poruchy, počet ľudí s rytmom. Počet sa zobrazí až od 20 ľudí. Jednotlivé osoby samospráva nevidí nikdy.
+
+Človek si svoju obec volí sám v nastaveniach. Nemusí to byť obec trvalého pobytu.
+
 ## Nastavenia zdieľania
 
 Po inštalácii je všetko súkromné. Každý prepínač sa dá kedykoľvek vypnúť.
@@ -137,30 +202,35 @@ Po inštalácii je všetko súkromné. Každý prepínač sa dá kedykoľvek vyp
 
 Záznamy, ktoré zapísal klub alebo škola, sa riadia vlastnými pravidlami a tieto prepínače ich nemenia.
 
-## Jedna aplikácia, nie dve
+## Jedna aplikácia pre ľudí
 
-Scenár 04 už počíta s aplikáciou osoby (pracovne SportUp-mobil). Activity.SportUp plánuje vlastnú aplikáciu pre aktivity, mentoring a komunikáciu.
+Rozhodnutie Jána Letka z 25. 12. 2026: pre ľudí bude **jedna spoločná aplikácia** s Activity.SportUp. Obsahuje pas, QR kódy, odmeny, overenie pre partnerov aj osobnú časť Activity.
 
-Navrhujeme **jednu aplikáciu pre ľudí**: pas, QR kódy, odmeny a overenie. Odborná práca trénerov, rozhodcov a klubov ostáva v Activity a ClubUp a do pasu sa dostáva cez rozhranie. Technicky stačí na začiatok webová aplikácia v telefóne (PWA), ako odporúča otvorená otázka Q-024 v Activity.
+Scenár 04 ju pracovne volá SportUp-mobil. Odborná práca klubov ostáva v ClubUp a do pasu sa dostáva cez rozhranie. Technicky stačí na začiatok webová aplikácia v telefóne (PWA), ako odporúča otvorená otázka Q-024 v Activity.
 
 ## Rozsah po krokoch
 
 | Krok | Obsah |
 |---|---|
 | 1. Pilot v jednom meste | stupne 0 až 2, rytmus, Prvý krok, pečiatky, odznaky, nastavenia zdieľania |
-| 2. Spolu | spoločná aktivita, partia, cieľ obce, školy a klubu, Môj rok v pohybe |
-| 3. Partneri a miesta | výhody od partnerov, príspevok pre miesto, prepojenie s hodinkami |
+| 2. Spolu | spoločná aktivita, partia, cieľ obce, školy a klubu, prehľad pre samosprávu, Môj rok v pohybe |
+| 3. Partneri a územia | výhody od partnerov, príspevok pre miesto a spolufinancovanie, titul Aktívna obec, ligy a štafeta krajov, prepojenie s hodinkami |
 
 ## Kampaň
 
-Pracovný názov: **Aktívne a zdravé Slovensko**. Kampaň s týmto názvom sme pri prvom hľadaní nenašli, ale názov ani ochranné známky nie sú preverené.
+Značka kampane: **Good Idea Sport Slovakia**. Nadväzuje na značku Slovenska Good Idea Slovakia a SportUp ju už používa ako slogan na webe. Pre štátny koncept je to prirodzené zastrešenie.
+
+Podmienky používania značky Good Idea Slovakia sme neoverili. Podľa prvého hľadania ju spravuje ministerstvo zahraničných vecí a používanie upravuje licencia. Treba to potvrdiť pred prvým verejným použitím v kampani.
+
+Slovenský podtitul navrhujeme doplniť, napríklad „Aktívne a zdravé Slovensko“. Kampaň s týmto názvom sme pri prvom hľadaní nenašli.
 
 - **Hlavná myšlienka:** pre mňa, pre nás, pre miesto.
 - **Výzva:** začni jednou prechádzkou.
 - **Tváre:** obyčajní ľudia zo všetkých skupín, nie iba vrcholoví športovci.
 - **Rok kampane:** jar Prvý krok, leto pečiatky Slovenska, jeseň ochutnávky v kluboch, zima Vitaj späť.
 - **Miesta:** tabuľky s QR kódom sú zároveň plagátom kampane.
-- **Partneri:** obce a kraje (ciele a príspevky pre miesta), školy, zväzy a kluby (ochutnávky), organizácie cestovného ruchu (zbierky pečiatok).
+- **Partneri:** obce, mestá a kraje (tituly, ciele, príspevky pre miesta, vlastné médiá), školy, zväzy a kluby (ochutnávky), organizácie cestovného ruchu (zbierky pečiatok). Vhodné je osloviť aj združenia samosprávy.
+- **Štafeta krajov:** každý mesiac patrí jednému kraju.
 - **Existujúce kampane:** na Slovensku už bežia kampane na podporu pohybu. Treba ich zmapovať a spojiť sa s nimi, nie im konkurovať.
 - **Meranie:** počet ľudí s rytmom a počet tých, ktorí dokončili Prvý krok. Súhrnne.
 
@@ -177,22 +247,28 @@ Kampaň sa spustí až vtedy, keď aplikácia a QR kódy fungujú aspoň v pilot
 | Prázdna aplikácia bez QR kódov v okolí | začať v pilotnom meste s hustou sieťou miest |
 | Odhadnutie osoby z malých počtov | súhrn až od 20 ľudí |
 | Strata telefónu na stupni 1 | export do súboru a upozornenie pri inštalácii |
+| Bohaté obce vyhrajú vždy | ligy podľa veľkosti, hodnotí sa snaha, ocenenie Skokan roka, rozpočet sa nehodnotí |
+| Obec tlačí na ľudí, aby skenovali | hodnotu má iba overený pohyb, titul nestojí iba na počtoch návštev, výkyvy sa preverujú |
 
 ## Otvorené otázky
 
-| Č. | Otázka | Kto rozhodne |
-|---|---|---|
-| A-01 | Jedna aplikácia pre ľudí, alebo samostatná pre pas a pre Activity. | Ján Letko |
-| A-02 | Odmeny bez bodov (návrh), alebo s bodmi. | Ján Letko |
-| A-03 | Názov kampane a jeho preverenie. | Ján Letko |
-| A-04 | Kto aplikáciu prevádzkuje a kto platí príspevky pre miesta. | Ján Letko |
-| A-05 | Prah 20 ľudí pre súhrnné počty a hranica šesť týždňov pre odznak Vitaj späť. | Ján Letko |
-| A-06 | Môže byť výhoda naviazaná na údaj o pohybe bez toho, aby spochybnila dobrovoľnosť súhlasu. | právnik |
-| A-07 | Výhody od zdravotných poisťovní a zamestnávateľov: čo je prípustné. | právnik |
-| A-08 | Odmeny a odznaky pre deti a hranica voči marketingu zameranému na deti. | právnik |
-| A-09 | Žrebovanie o ceny: pravidlá pre súťaže. | právnik |
-| A-10 | Pas iba v telefóne bez overenej totožnosti: je prevádzkovateľ aplikácie prevádzkovateľom údajov? | právnik |
-| A-11 | Príspevok pre miesto z verejných zdrojov: aké pravidlá preň platia. | právnik |
+| Č. | Otázka | Odporúčanie | Kto rozhodne |
+|---|---|---|---|
+| A-01 | Jedna aplikácia pre ľudí, alebo dve. | Rozhodnuté 25. 12. 2026: jedna spoločná aplikácia s Activity. | — |
+| A-02 | Odmeny bez bodov, alebo s bodmi. | Bez bodov. Zbierajú sa odznaky, pečiatky a míľniky. | Ján Letko |
+| A-03 | Značka kampane. | Good Idea Sport Slovakia so slovenským podtitulom. Najprv overiť podmienky používania značky. | Ján Letko |
+| A-04 | Kto aplikáciu prevádzkuje a kto platí príspevky. | Prevádzkuje ju ten, kto prevádzkuje SportUp. Príspevok platí ten, kto ho vyhlásil. SportUp peniaze nedrží. | Ján Letko |
+| A-05 | Prah 20 ľudí pre súhrnné počty a šesť týždňov pre odznak Vitaj späť. | Ponechať pre pilot a po ňom vyhodnotiť. | Ján Letko |
+| A-06 | Môže byť výhoda naviazaná na údaj o pohybe bez toho, aby spochybnila dobrovoľnosť súhlasu. | Výhodu viazať na rytmus, nie na zdieľanie údajov. Rytmus sa počíta aj bez súhlasu so štatistikou. | právnik |
+| A-07 | Výhody od zdravotných poisťovní a zamestnávateľov. | Do posúdenia ich nezaradiť do pilotu. Začať s obcami a miestnymi partnermi. | právnik |
+| A-08 | Odmeny a odznaky pre deti. | Iba odznaky a pečiatky, žiadne komerčné výhody, rozhoduje zákonný zástupca. | právnik |
+| A-09 | Žrebovanie o ceny. | Nerobiť. Odmena má byť istá, nie vecou náhody. | právnik |
+| A-10 | Pas iba v telefóne: je prevádzkovateľ aplikácie prevádzkovateľom údajov? | Navrhnúť stupeň 1 tak, aby server nedostal nič o osobe. | právnik |
+| A-11 | Príspevok pre miesto a spolufinancovanie z verejných zdrojov. | Začať s príspevkami obcí zo schváleného rozpočtu a so sponzormi. Spolufinancovanie štátu až po posúdení. | právnik, štát |
+| A-12 | Kto udeľuje titul Aktívna obec a kto schvaľuje kritériá. | Štát spolu so združeniami samosprávy, kritériá zverejniť vopred na rok. | Ján Letko, štát |
+| A-13 | Veľkostné skupiny pre ligy obcí. | Štyri až päť skupín podľa počtu obyvateľov, určiť so samosprávou. | Ján Letko |
+| A-14 | Ako sa človek priradí k obci. | Vlastnou voľbou, jedna obec, zmena najviac raz za rok. | Ján Letko |
+| A-15 | Pilotné mesto a pilotný kraj. | Mesto s hustou sieťou voľne prístupných miest a ochotnou radnicou. | Ján Letko |
 
 ## Referencie
 
