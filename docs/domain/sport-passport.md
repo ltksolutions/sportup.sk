@@ -88,7 +88,7 @@ Pas počíta pravidelnosť z **pohybových** aktivít osoby (stĺpec Pohybová v
 
 - Pravidlo výpočtu je rovnaké ako pri ukazovateli pre štát. Dnes je iba príkladom: aspoň jedna pohybová aktivita týždenne v 4 zo 6 posledných týždňov. Presnú definíciu určí štát so zväzmi (Q-028 v repozitári `ltksolutions/activity`).
 - Pas uvádza zvlášť týždne s aktivitou od organizátora a týždne iba s vlastným záznamom.
-- Telesná výchova sa žiakovi do pravidelnosti počíta. Týždne, v ktorých mal iba telesnú výchovu, pas uvádza zvlášť (návrh, pozri P-10). Inak by bol počas školského roka pravidelne aktívny takmer každý žiak a ukazovateľ by nič nehovoril o pohybe mimo vyučovania.
+- Telesná výchova sa žiakovi do pravidelnosti počíta. Týždne, v ktorých mal iba telesnú výchovu, pas uvádza zvlášť (rozhodol Ján Letko 25. 12. 2026). Inak by bol počas školského roka pravidelne aktívny takmer každý žiak a ukazovateľ by nič nehovoril o pohybe mimo vyučovania.
 - Štát dostáva telesnú výchovu iba súhrnne, preto sa pravidelnosť žiaka v pase môže líšiť od údaja v štatistike štátu.
 - Výsledok je informácia pre osobu. Nie je to hodnotenie, známka ani podmienka na čokoľvek. Organizácii sa odovzdá iba vtedy, keď ho osoba sama zdieľa.
 - Pas je projekcia. Keď sa definícia zmení, prepočíta sa aj spätne.
@@ -263,7 +263,7 @@ Obrazovka je návrh konceptu, nie hotová aplikácia.
 | P-07 | Vyriešené 25. 12. 2026: materská škola je v číselníku typov organizácií (`skola_materska`). | — |
 | P-08 | Majú sa do knižky dostať výsledky telesných testov žiakov? Návrh ich vynecháva. | Ján Letko, právnik |
 | P-09 | Ako dlho sa uchováva zoznam nahliadnutí do pasu. | právnik |
-| P-10 | Má sa žiak považovať za pravidelne aktívneho iba na základe telesnej výchovy? Návrh: týždne iba s telesnou výchovou počítať, ale uviesť zvlášť. | Ján Letko, neskôr štát so zväzmi (Q-028) |
+| P-10 | Rozhodnuté 25. 12. 2026: týždne iba s telesnou výchovou sa počítajú a pas ich uvádza zvlášť. Či ich započíta aj ukazovateľ pre štát, určí definícia pravidelnosti (Q-028). | — |
 
 ## Referencie
 
