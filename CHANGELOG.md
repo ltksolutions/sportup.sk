@@ -6,7 +6,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Added
 
-- **Materská škola v číselníku typov organizácií** (`docs/catalogs/organization-types.md`) — kód `skola_materska`; počet typov spresnený z ~35 na 40.
+- **Materská škola v číselníku typov organizácií** (`docs/catalogs/organization-types.md`, `website/ciselniky.html`) — kód `skola_materska`; na web doplnené aj centrum voľného času, počet typov spresnený z ~35 na 40.
 - **Športový pas osoby a digitálna športová žiacka knižka – doménový popis** (`docs/domain/sport-passport.md`) — návrh: pas je pohľad nad existujúcimi záznammi, nie nová evidencia; z čoho sa skladá a čo doň nepatrí, časová os, pravidelnosť, školská časť, kto čo vidí, maloletí a dovŕšenie 18 rokov, zdieľanie a export, oprava a výmaz, náčrt obrazovky a otvorené otázky. Telesná výchova sa eviduje za každého žiaka, bez neprítomnosti a jej dôvodu; pre štát ostávajú súhrnné počty. Dobrovoľníctvo a vzdelávanie sú v pase zo všetkých organizácií.
 - **Dátový model QR návštev** (ADR-0004, `docs/domain/entities/site-visit.md`, scenár 12) — entity Checkpoint, SiteVisit a SiteFeedback. Návšteva je záznam o mieste, nie o človeku: poloha sa overí v telefóne a neodosiela sa, jedna návšteva na zariadenie, QR bod a deň, prepojenie s účtom je voliteľné cez `self_tracked`, platby SportUp nespracúva.
 - **Osobné aktivity a QR kód na mieste** (`website/aktivita.html`, `website/sportoviska.html`) — dve dobrovoľné cesty: zdieľanie vlastného pohybu a QR kód na športovisku či trase s hodnotením stavu miesta. Návšteva sa započíta do 200 m od súradníc kódu, poloha sa neukladá. Koncepcia, nie fungujúca služba.
