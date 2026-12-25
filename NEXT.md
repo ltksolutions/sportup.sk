@@ -6,6 +6,7 @@ Posledná revízia: 25. 12. 2026
 
 ## Rozhodnúť
 
+- [ ] **Športový pas v mobile – schváliť návrh** – aplikácia pre každého, motivácia a odmeny (pre mňa, pre nás, pre miesto), nastavenia zdieľania a kostra kampane sú v `docs/domain/sport-passport-app.md`. Rozhodnúť otázky A-01 až A-05. Právne otázky A-06 až A-11 po schválení doplniť do podkladu pre právnika.
 - [ ] **Termíny kampane na sociálnych sieťach** – všetkých osem carouselov je hotových podľa DS v2. `KALENDAR.md` určuje iba poradie, termíny zverejnenia určí Ján Letko.
 
 ## Čaká na právnika
