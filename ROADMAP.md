@@ -11,7 +11,7 @@ Tento dokument popisuje fázy implementácie. Každá fáza je samostatne uvoľn
 - ✓ Architektúra a rozhodnutia (ADR-0001, ADR-0002, ADR-0003)
 - ✓ Doménový model (Person, Affiliation, Organization, Activity, Facility, Qualification, Consent)
 - ✓ **Športová vrstva doménového modelu** (Competition, Team, Match) + Activity typu `camp` (tábory)
-- ✓ Číselníky (31 druhov činnosti, ~35 typov organizácií, 90+ športov, kvalifikácie)
+- ✓ Číselníky (31 druhov činnosti, 40 typov organizácií, 90+ športov, kvalifikácie)
 - ✓ Purpose Catalogue (vrstvený, 11 kategórií)
 - ✓ Statická prezentačná stránka sportup.sk (marketing, brand, Design Manual)
 - ✓ Interaktívne vizualizácie scenárov a katalógu (widgety na Príklady a Účely)

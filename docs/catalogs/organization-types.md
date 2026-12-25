@@ -1,6 +1,6 @@
 # Číselník: Druhy organizácií
 
-> ~35 typov subjektov v 5 kategóriách. Pokrýva celý ekosystém — od zväzov a klubov cez samosprávu až po komerčné subjekty (vrátane cestovného ruchu).
+> 40 typov subjektov v 5 kategóriách. Pokrýva celý ekosystém — od zväzov a klubov cez samosprávu až po komerčné subjekty (vrátane cestovného ruchu).
 
 ## Kategória 1: Športové organizácie
 
@@ -29,6 +29,7 @@
 | `ministerstvo` | Ministerstvo | MCRŠ SR |
 | `statna_organizacia` | Príspevková / rozpočtová | NŠC do decommissioningu, iné |
 | `agentura` | Štátna agentúra | SADA |
+| `skola_materska` | Materská škola | |
 | `skola_zakladna` | Základná škola | |
 | `skola_stredna` | Stredná škola | Gymnáziá so šport. triedami |
 | `vysoka_skola` | Vysoká škola / fakulta | FTVŠ UK, FŠ PU |

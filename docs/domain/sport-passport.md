@@ -37,6 +37,15 @@ Právne otázky tohto návrhu nie sú posúdené právnikom. Sú zhrnuté v čas
 
 Pas zobrazuje aktivity týchto skupín z číselníka [`activities.md`](../catalogs/activities.md): Tréning, Zápas a pretek, Cvičenie a pohyb, Rozhodovanie a kontrola (bez antidopingovej kontroly), Organizácia a dobrovoľníctvo, Vzdelávanie a rozvoj.
 
+### Dobrovoľníctvo a vzdelávanie
+
+Rozhodnutie Jána Letka z 25. 12. 2026: dobrovoľníctvo a vzdelávanie patria do pasu **zo všetkých organizácií**, ktoré ich zapísali, nielen zo športových klubov a zväzov. Na zobrazenie v pase netreba osobitný súhlas, lebo pas ukazuje osobe jej vlastné údaje.
+
+- Zapisuje ich organizátor cez certifikovanú aplikáciu: zväz, klub, škola, obec, VÚC alebo usporiadateľ podujatia.
+- Právny základ samotného zápisu sa tým nemení. Registrácia dobrovoľníka na podujatí je v katalógu účelov na základe súhlasu (`REG-DOBROVOLNIK-001`).
+- Zdieľanie s inou organizáciou je stále samostatný súhlas.
+- Do pravidelnosti pohybu sa nepočítajú, v číselníku nie sú pohybové.
+
 ### Čo do pasu nepatrí
 
 | Záznam | Dôvod |
@@ -250,8 +259,8 @@ Obrazovka je návrh konceptu, nie hotová aplikácia.
 | P-03 | Telesná výchova sa eviduje za každého žiaka (rozhodnuté 25. 12. 2026). Ostáva posúdiť primeranosť takého záznamu a či z chýbajúcich hodín nevzniká údaj o zdraví. | právnik |
 | P-04 | Viac zákonných zástupcov: stačí na zdieľanie súhlas jedného? Ako postupovať, keď sa nezhodnú. | právnik |
 | P-05 | Nové účely pre zdieľanie pasu (so školou, s klubom, jednorazové preukázanie) a ich právny základ. | Ján Letko, právnik |
-| P-06 | Patria do pasu dobrovoľníctvo a vzdelávanie zo všetkých organizácií, alebo iba so súhlasom osoby. | Ján Letko |
-| P-07 | Číselník typov organizácií nemá materskú školu, hoci knižka má pokrývať aj ju. | Ján Letko |
+| P-06 | Rozhodnuté 25. 12. 2026: dobrovoľníctvo a vzdelávanie patria do pasu zo všetkých organizácií. | — |
+| P-07 | Vyriešené 25. 12. 2026: materská škola je v číselníku typov organizácií (`skola_materska`). | — |
 | P-08 | Majú sa do knižky dostať výsledky telesných testov žiakov? Návrh ich vynecháva. | Ján Letko, právnik |
 | P-09 | Ako dlho sa uchováva zoznam nahliadnutí do pasu. | právnik |
 | P-10 | Má sa žiak považovať za pravidelne aktívneho iba na základe telesnej výchovy? Návrh: týždne iba s telesnou výchovou počítať, ale uviesť zvlášť. | Ján Letko, neskôr štát so zväzmi (Q-028) |
