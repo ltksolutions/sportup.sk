@@ -1,6 +1,6 @@
 # Športový pas v mobile: aplikácia pre každého, motivácia a odmeny
 
-> **Návrh na schválenie** (25. 12. 2026). Nadväzuje na [športový pas osoby](sport-passport.md). Je to koncept, nie hotová aplikácia. Právne otázky nie sú posúdené právnikom a sú zhrnuté na konci.
+> **Návrh schválený Jánom Letkom 25. 12. 2026** ako smer ďalšej práce. Nadväzuje na [športový pas osoby](sport-passport.md). Je to koncept, nie hotová aplikácia. Právne otázky nie sú posúdené právnikom a sú zhrnuté na konci.
 
 ## Zámer
 
@@ -33,6 +33,13 @@ Nikto nemusí začať registráciou. Každý stupeň je použiteľný sám osebe
 | 0. Bez aplikácie | iba naskenovať QR kód | návšteva miesta sa započíta, dá sa ohodnotiť stav | o osobe nič ([ADR-0004](../architecture/decisions/0004-qr-site-visits.md)) |
 | 1. Pas iba v telefóne | nainštalovať aplikáciu, bez mena a bez účtu | vlastné záznamy, rytmus, pečiatky, odznaky, plán Prvý krok | iba v telefóne, server o osobe nevie |
 | 2. Overený pas | overenie totožnosti (eID alebo cez organizáciu) | záznamy z klubu, školy a podujatí, zdieľanie, výhody od partnerov, prenos medzi zariadeniami | v SportUp, podľa pravidiel pasu |
+
+Prihlásenie štátnym eID je jednou z možností stupňa 2 (rozhodol Ján Letko 25. 12. 2026). Z registra sa pri ňom dajú prevziať aj ďalšie údaje, napríklad trvalý pobyt. Navrhujeme prevziať iba to, čo aplikácia potrebuje:
+
+- **obec trvalého pobytu**, nie adresu: na priradenie človeka k obci a do ligy obcí,
+- **rok narodenia**: na pravidlá pre deti a mladistvých.
+
+Človek pri prvom prihlásení vidí, čo sa prevzalo, a potvrdí to. Čo všetko sa smie z registra prevziať, má posúdiť právnik (A-16).
 
 Stupeň 1 je odpoveď pre ľudí, ktorí nechcú nikomu nič dávať. Zálohu si urobia exportom do súboru. Pri prechode na stupeň 2 si vyberú, ktoré záznamy z telefónu sa prenesú.
 
@@ -186,7 +193,7 @@ SportUp peniaze nedrží ani neprerozdeľuje. Každý príspevok vypláca ten, k
 
 Obec a kraj vidia iba súhrnné údaje za svoje územie: zaznamenané návštevy miest, vyťaženie podľa hodín, hodnotenie a poruchy, počet ľudí s rytmom. Počet sa zobrazí až od 20 ľudí. Jednotlivé osoby samospráva nevidí nikdy.
 
-Človek si svoju obec volí sám v nastaveniach. Nemusí to byť obec trvalého pobytu.
+Pri prihlásení cez eID sa obec predvyplní podľa trvalého pobytu. Človek ju môže zmeniť, lebo nie každý žije tam, kde má trvalý pobyt. Bez eID si obec volí sám.
 
 ## Nastavenia zdieľania
 
@@ -250,25 +257,28 @@ Kampaň sa spustí až vtedy, keď aplikácia a QR kódy fungujú aspoň v pilot
 | Bohaté obce vyhrajú vždy | ligy podľa veľkosti, hodnotí sa snaha, ocenenie Skokan roka, rozpočet sa nehodnotí |
 | Obec tlačí na ľudí, aby skenovali | hodnotu má iba overený pohyb, titul nestojí iba na počtoch návštev, výkyvy sa preverujú |
 
-## Otvorené otázky
+## Rozhodnutia a otvorené otázky
 
-| Č. | Otázka | Odporúčanie | Kto rozhodne |
+Ján Letko 25. 12. 2026 súhlasil s odporúčaniami. Otázky A-06 až A-11 čakajú na právnika, dovtedy platí odporúčaný postup.
+
+| Č. | Otázka | Odporúčanie | Stav |
 |---|---|---|---|
 | A-01 | Jedna aplikácia pre ľudí, alebo dve. | Rozhodnuté 25. 12. 2026: jedna spoločná aplikácia s Activity. | — |
-| A-02 | Odmeny bez bodov, alebo s bodmi. | Bez bodov. Zbierajú sa odznaky, pečiatky a míľniky. | Ján Letko |
-| A-03 | Značka kampane. | Good Idea Sport Slovakia so slovenským podtitulom. Najprv overiť podmienky používania značky. | Ján Letko |
-| A-04 | Kto aplikáciu prevádzkuje a kto platí príspevky. | Prevádzkuje ju ten, kto prevádzkuje SportUp. Príspevok platí ten, kto ho vyhlásil. SportUp peniaze nedrží. | Ján Letko |
-| A-05 | Prah 20 ľudí pre súhrnné počty a šesť týždňov pre odznak Vitaj späť. | Ponechať pre pilot a po ňom vyhodnotiť. | Ján Letko |
-| A-06 | Môže byť výhoda naviazaná na údaj o pohybe bez toho, aby spochybnila dobrovoľnosť súhlasu. | Výhodu viazať na rytmus, nie na zdieľanie údajov. Rytmus sa počíta aj bez súhlasu so štatistikou. | právnik |
-| A-07 | Výhody od zdravotných poisťovní a zamestnávateľov. | Do posúdenia ich nezaradiť do pilotu. Začať s obcami a miestnymi partnermi. | právnik |
-| A-08 | Odmeny a odznaky pre deti. | Iba odznaky a pečiatky, žiadne komerčné výhody, rozhoduje zákonný zástupca. | právnik |
-| A-09 | Žrebovanie o ceny. | Nerobiť. Odmena má byť istá, nie vecou náhody. | právnik |
-| A-10 | Pas iba v telefóne: je prevádzkovateľ aplikácie prevádzkovateľom údajov? | Navrhnúť stupeň 1 tak, aby server nedostal nič o osobe. | právnik |
-| A-11 | Príspevok pre miesto a spolufinancovanie z verejných zdrojov. | Začať s príspevkami obcí zo schváleného rozpočtu a so sponzormi. Spolufinancovanie štátu až po posúdení. | právnik, štát |
-| A-12 | Kto udeľuje titul Aktívna obec a kto schvaľuje kritériá. | Štát spolu so združeniami samosprávy, kritériá zverejniť vopred na rok. | Ján Letko, štát |
-| A-13 | Veľkostné skupiny pre ligy obcí. | Štyri až päť skupín podľa počtu obyvateľov, určiť so samosprávou. | Ján Letko |
-| A-14 | Ako sa človek priradí k obci. | Vlastnou voľbou, jedna obec, zmena najviac raz za rok. | Ján Letko |
-| A-15 | Pilotné mesto a pilotný kraj. | Mesto s hustou sieťou voľne prístupných miest a ochotnou radnicou. | Ján Letko |
+| A-02 | Odmeny bez bodov, alebo s bodmi. | Bez bodov. Zbierajú sa odznaky, pečiatky a míľniky. | rozhodnuté: bez bodov |
+| A-03 | Značka kampane. | Good Idea Sport Slovakia so slovenským podtitulom. Najprv overiť podmienky používania značky. | rozhodnuté; ostáva overiť podmienky používania značky |
+| A-04 | Kto aplikáciu prevádzkuje a kto platí príspevky. | Prevádzkuje ju ten, kto prevádzkuje SportUp. Príspevok platí ten, kto ho vyhlásil. SportUp peniaze nedrží. | rozhodnuté ako zásada; prevádzkovateľ SportUp nie je určený |
+| A-05 | Prah 20 ľudí pre súhrnné počty a šesť týždňov pre odznak Vitaj späť. | Ponechať pre pilot a po ňom vyhodnotiť. | rozhodnuté pre pilot |
+| A-06 | Môže byť výhoda naviazaná na údaj o pohybe bez toho, aby spochybnila dobrovoľnosť súhlasu. | Výhodu viazať na rytmus, nie na zdieľanie údajov. Rytmus sa počíta aj bez súhlasu so štatistikou. | čaká na právnika |
+| A-07 | Výhody od zdravotných poisťovní a zamestnávateľov. | Do posúdenia ich nezaradiť do pilotu. Začať s obcami a miestnymi partnermi. | čaká na právnika |
+| A-08 | Odmeny a odznaky pre deti. | Iba odznaky a pečiatky, žiadne komerčné výhody, rozhoduje zákonný zástupca. | čaká na právnika |
+| A-09 | Žrebovanie o ceny. | Nerobiť. Odmena má byť istá, nie vecou náhody. | čaká na právnika |
+| A-10 | Pas iba v telefóne: je prevádzkovateľ aplikácie prevádzkovateľom údajov? | Navrhnúť stupeň 1 tak, aby server nedostal nič o osobe. | čaká na právnika |
+| A-11 | Príspevok pre miesto a spolufinancovanie z verejných zdrojov. | Začať s príspevkami obcí zo schváleného rozpočtu a so sponzormi. Spolufinancovanie štátu až po posúdení. | čaká na právnika a štát |
+| A-12 | Kto udeľuje titul Aktívna obec a kto schvaľuje kritériá. | Štát spolu so združeniami samosprávy, kritériá zverejniť vopred na rok. | rozhodnuté ako zásada; treba dohodu so štátom a samosprávou |
+| A-13 | Veľkostné skupiny pre ligy obcí. | Štyri až päť skupín podľa počtu obyvateľov, určiť so samosprávou. | rozhodnuté; skupiny určiť so samosprávou |
+| A-14 | Ako sa človek priradí k obci. | Pri eID predvyplniť podľa trvalého pobytu, inak vlastnou voľbou. Jedna obec, zmena najviac raz za rok. | rozhodnuté |
+| A-15 | Pilotné mesto a pilotný kraj. | Mesto s hustou sieťou voľne prístupných miest a ochotnou radnicou. | kritérium rozhodnuté; mesto a kraj treba vybrať |
+| A-16 | Ktoré údaje sa pri prihlásení cez eID smú prevziať z registra a na akom základe. | Iba totožnosť, rok narodenia a obec trvalého pobytu. Adresu nie. | čaká na právnika |
 
 ## Referencie
 
