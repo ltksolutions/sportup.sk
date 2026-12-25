@@ -29,7 +29,7 @@ Udalosť v čase, ktorú zapisuje ten, kto šport organizuje: zväz, klub, škol
 | `match` | Zápas a pretek | Zápas a pretek | áno | účasť hráča, pretekára alebo člena družstva; zápas či pretek určuje šport |
 | `exercise` | Cvičenie a pohyb | Cvičenie a pohyb | áno | pravidelné aj príležitostné cvičenie mimo súťaží, ktoré zapisuje organizátor: joga, fitness, beh v skupine |
 | `course` | Kurz a lekcia | Cvičenie a pohyb | áno | opakovaná lekcia s lektorom: plávanie, cvičenie seniorov, zdravotné cvičenie |
-| `school_pe` | Školská telesná výchova | Cvičenie a pohyb | áno | hodina telesnej výchovy; zapisuje škola, pre štát len súhrnné počty |
+| `school_pe` | Školská telesná výchova | Cvičenie a pohyb | áno | hodina telesnej výchovy; zapisuje škola, v pase za každého žiaka, pre štát len súhrnné počty |
 | `public_event` | Podujatie pre verejnosť | Cvičenie a pohyb | áno | nesúťažné podujatie: beh pre všetkých, cyklojazda, slet, Európsky týždeň športu |
 | `hiking` | Turistika | Cvičenie a pohyb | áno | turistika, cykloturistika, pohyb v prírode – s oddielom aj individuálne |
 | `self_tracked` | Vlastný záznam | Cvičenie a pohyb | áno | beh, bicykel, chôdza, aktívna doprava z aplikácie alebo hodiniek; **len dobrovoľne**, dá sa vypnúť a zmazať |

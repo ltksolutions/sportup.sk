@@ -77,8 +77,10 @@ Pravidlá:
 
 Pas počíta pravidelnosť z **pohybových** aktivít osoby (stĺpec Pohybová v číselníku). Ukazuje týždne, v ktorých mala osoba aspoň jednu pohybovú aktivitu.
 
-- Definícia je zhodná s ukazovateľom pre štát. Dnes je iba príkladom: aspoň jedna pohybová aktivita týždenne v 4 zo 6 posledných týždňov. Presnú definíciu určí štát so zväzmi (Q-028 v repozitári `ltksolutions/activity`).
+- Pravidlo výpočtu je rovnaké ako pri ukazovateli pre štát. Dnes je iba príkladom: aspoň jedna pohybová aktivita týždenne v 4 zo 6 posledných týždňov. Presnú definíciu určí štát so zväzmi (Q-028 v repozitári `ltksolutions/activity`).
 - Pas uvádza zvlášť týždne s aktivitou od organizátora a týždne iba s vlastným záznamom.
+- Telesná výchova sa žiakovi do pravidelnosti počíta. Týždne, v ktorých mal iba telesnú výchovu, pas uvádza zvlášť (návrh, pozri P-10). Inak by bol počas školského roka pravidelne aktívny takmer každý žiak a ukazovateľ by nič nehovoril o pohybe mimo vyučovania.
+- Štát dostáva telesnú výchovu iba súhrnne, preto sa pravidelnosť žiaka v pase môže líšiť od údaja v štatistike štátu.
 - Výsledok je informácia pre osobu. Nie je to hodnotenie, známka ani podmienka na čokoľvek. Organizácii sa odovzdá iba vtedy, keď ho osoba sama zdieľa.
 - Pas je projekcia. Keď sa definícia zmení, prepočíta sa aj spätne.
 
@@ -92,17 +94,30 @@ Knižka je školská časť pasu žiaka od materskej po vysokú školu. Obsahuje
 |---|---|---|
 | Školský krúžok | `training`, `exercise`, `course` | žiaka (prihlásení a prítomní) |
 | Školská súťaž | `match` (neoficiálne organizovaná) | žiaka (účastníci) |
-| Telesná výchova | `school_pe` | triedy (návrh, pozri P-03) |
+| Telesná výchova | `school_pe` | žiaka (tí, ktorí cvičili) |
 
 Čo knižka **neobsahuje**: známky a hodnotenie z telesnej výchovy, oslobodenie od telesnej výchovy a iné údaje o zdraví, telesné miery, výsledky telesných testov, poznámky o správaní.
 
-Pravidlá:
+### Telesná výchova za každého žiaka
+
+Rozhodnutie Jána Letka z 25. 12. 2026: telesná výchova sa v knižke eviduje za každého žiaka, nie iba za triedu. Platí s výhradou právneho posúdenia (P-01, P-03).
+
+Návrh pravidiel k tomuto rozhodnutiu:
+
+- Škola zapíše hodinu raz a k nej žiakov, ktorí cvičili. Zdrojom je školský systém, učiteľ nič neopisuje druhýkrát.
+- **Kto necvičil, nemá záznam.** Neuvádza sa neprítomnosť ani jej dôvod. Dôvod by mohol prezradiť údaj o zdraví.
+- Pas nevypisuje „chýbajúce“ hodiny a neporovnáva žiaka s triedou.
+- Zákonný zástupca vidí hodiny svojho dieťaťa, nie zoznam triedy.
+
+Zostáva riziko: z dlhodobo chýbajúcich hodín sa dá oslobodenie odhadnúť. Preto sa hodiny telesnej výchovy nezdieľajú jednotlivo a pravidelnosť sa v zdieľanom súhrne neuvádza, ak o to osoba alebo zákonný zástupca výslovne nepožiada.
+
+Pravidlá knižky:
 
 - **Škola vidí iba školskú časť.** Klubové aktivity, vlastné záznamy ani kvalifikácie žiaka nevidí, pokiaľ jej ich zákonný zástupca nezdieľa.
 - **Zákonný zástupca vidí celý pas dieťaťa**, teda aj knižku.
 - **Zmena školy.** Záznamy pôvodnej školy ostávajú v pase žiaka. Nová škola ich nevidí automaticky.
 - **Koniec školy.** Škola stráca prístup k pasu. Vlastné záznamy si uchováva podľa svojich lehôt.
-- **Štát** dostáva zo školskej telesnej výchovy iba súhrnné počty, tak ako to uvádza číselník aktivít.
+- **Štát** dostáva zo školskej telesnej výchovy naďalej iba súhrnné počty, tak ako to uvádza číselník aktivít. Evidencia za žiaka slúži jeho pasu.
 
 ## Kto čo vidí
 
@@ -143,7 +158,7 @@ Zdieľanie je vždy súhlas podľa [ADR-0003](../architecture/decisions/0003-gra
 
 | Rozsah | Obsah |
 |---|---|
-| `summary` | športy, organizácie a roky; pravidelnosť iba áno alebo nie |
+| `summary` | športy, organizácie a roky; pravidelnosť (áno alebo nie) iba na výslovnú voľbu |
 | `timeline` | roly v čase a platné kvalifikácie |
 
 Jednotlivé aktivity (dátum, miesto) sa v prvej verzii nezdieľajú vôbec.
@@ -189,6 +204,7 @@ Projekcia reaguje na udalosti afiliácií a kvalifikácií, na zápis a opravu �
     "definition": "example-4-of-6-weeks",
     "window_weeks": 6,
     "active_weeks_organizer": 4,
+    "active_weeks_school_pe_only": 0,
     "active_weeks_self_only": 1,
     "is_regular": true
   },
@@ -216,7 +232,7 @@ Návrh pre mobil od 390 px, dotykové ciele aspoň 44 px. Zhora nadol:
 
 1. **Hlavička:** meno, rok narodenia, prepínač „Môj pas“ a pas dieťaťa (iba zákonný zástupca).
 2. **Teraz:** aktuálne roly, každá s organizáciou a športom.
-3. **Pravidelnosť:** posledných 6 týždňov ako šesť kruhov. Plný kruh je týždeň s aktivitou od organizátora, obrys je týždeň iba s vlastným záznamom, prázdny je týždeň bez pohybu. Pod tým veta, nie skóre.
+3. **Pravidelnosť:** posledných 6 týždňov ako šesť kruhov. Plný kruh je týždeň s aktivitou od organizátora, polovičný je týždeň iba s telesnou výchovou, obrys je týždeň iba s vlastným záznamom, prázdny je týždeň bez pohybu. Pod tým veta, nie skóre.
 4. **Časová os:** úseky od najnovšieho, s rokmi a časťou pasu (škola, klub, podujatia).
 5. **Kvalifikácie:** názov, vydavateľ, platnosť.
 6. **Zdieľanie:** komu, v akom rozsahu, dokedy; tlačidlo Zrušiť pri každom.
@@ -231,13 +247,14 @@ Obrazovka je návrh konceptu, nie hotová aplikácia.
 |---|---|---|
 | P-01 | Na akom právnom základe škola zapisuje krúžky, súťaže a telesnú výchovu do SportUp a kto je prevádzkovateľom týchto údajov. | právnik |
 | P-02 | Od akého veku môže mať dieťa vlastné prihlásenie a čo smie robiť samo (čítať, zdieľať). Vzťahuje sa na pas § 15 zákona č. 18/2018 Z. z.? | právnik |
-| P-03 | Telesná výchova v knižke: iba hodiny triedy, alebo aj prítomnosť jednotlivého žiaka. | Ján Letko, právnik |
+| P-03 | Telesná výchova sa eviduje za každého žiaka (rozhodnuté 25. 12. 2026). Ostáva posúdiť primeranosť takého záznamu a či z chýbajúcich hodín nevzniká údaj o zdraví. | právnik |
 | P-04 | Viac zákonných zástupcov: stačí na zdieľanie súhlas jedného? Ako postupovať, keď sa nezhodnú. | právnik |
 | P-05 | Nové účely pre zdieľanie pasu (so školou, s klubom, jednorazové preukázanie) a ich právny základ. | Ján Letko, právnik |
 | P-06 | Patria do pasu dobrovoľníctvo a vzdelávanie zo všetkých organizácií, alebo iba so súhlasom osoby. | Ján Letko |
 | P-07 | Číselník typov organizácií nemá materskú školu, hoci knižka má pokrývať aj ju. | Ján Letko |
 | P-08 | Majú sa do knižky dostať výsledky telesných testov žiakov? Návrh ich vynecháva. | Ján Letko, právnik |
 | P-09 | Ako dlho sa uchováva zoznam nahliadnutí do pasu. | právnik |
+| P-10 | Má sa žiak považovať za pravidelne aktívneho iba na základe telesnej výchovy? Návrh: týždne iba s telesnou výchovou počítať, ale uviesť zvlášť. | Ján Letko, neskôr štát so zväzmi (Q-028) |
 
 ## Referencie
 
