@@ -267,6 +267,7 @@ Obrazovka je návrh konceptu, nie hotová aplikácia.
 
 ## Referencie
 
+- [`sport-passport-app.md`](sport-passport-app.md) — návrh aplikácie pre každého, motivácia a odmeny
 - [`entities/person.md`](entities/person.md) — maloletí, zákonní zástupcovia
 - [`entities/affiliation.md`](entities/affiliation.md) — roly v čase
 - [`entities/activity.md`](entities/activity.md), [`../catalogs/activities.md`](../catalogs/activities.md) — aktivity a pravidelnosť

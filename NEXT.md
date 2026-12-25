@@ -10,7 +10,7 @@ Posledná revízia: 25. 12. 2026
 
 ## Čaká na právnika
 
-Podklad s 11 otázkami je pripravený od 25. 12. 2026 mimo verejného repozitára. Odoslanie zabezpečí Ján Letko. Po odpovediach zapracovať do uvedených dokumentov.
+Podklad s 18 otázkami je pripravený od 25. 12. 2026 mimo verejného repozitára. Odoslanie zabezpečí Ján Letko. Po odpovediach zapracovať do uvedených dokumentov.
 
 **Športový pas a deti** (`docs/domain/sport-passport.md`)
 
@@ -32,8 +32,19 @@ Podklad s 11 otázkami je pripravený od 25. 12. 2026 mimo verejného repozitár
 - [ ] 10. Treba súhlas na náhodný kód uložený v prehliadači (predpoklad: zákon č. 452/2021 Z. z., znenie neoverené).
 - [ ] 11. Možno krátkodobo použiť IP adresu na obmedzenie počtu požiadaviek a ako dlho.
 
+**Aplikácia a odmeny** (`docs/domain/sport-passport-app.md`)
+
+- [ ] 12. Môže byť výhoda naviazaná na pravidelný pohyb bez toho, aby spochybnila dobrovoľnosť súhlasu (A-06).
+- [ ] 13. Výhody od zdravotných poisťovní a zamestnávateľov: čo je prípustné (A-07).
+- [ ] 14. Odmeny a odznaky pre deti a hranica voči marketingu zameranému na deti (A-08).
+- [ ] 15. Žrebovanie o ceny; návrh ho nerobí (A-09).
+- [ ] 16. Pas iba v telefóne bez overenej totožnosti: je prevádzkovateľ aplikácie prevádzkovateľom údajov (A-10).
+- [ ] 17. Príspevok pre miesto a spolufinancovanie z verejných zdrojov: aké pravidlá platia (A-11).
+- [ ] 18. Ktoré údaje sa pri prihlásení cez eID smú prevziať z registra (obec trvalého pobytu, rok narodenia) a na akom základe (A-16).
+
 ## Rozpracované
 
+- [ ] **Športový pas v mobile** – návrh v `docs/domain/sport-passport-app.md` schválil Ján Letko 25. 12. 2026 ako smer: jedna spoločná aplikácia s Activity, odmeny bez bodov (pre mňa, pre nás, pre miesto), motivácia pre obce, mestá, kraje a štát, kampaň Good Idea Sport Slovakia. Ostáva: overiť podmienky používania značky Good Idea Slovakia, vybrať pilotné mesto a kraj, dohodnúť titul Aktívna obec so štátom a samosprávou, odpovede právnika (otázky 12 až 18), náčrt obrazoviek a až potom text na web.
 - [ ] **ČR – nadstavba Národního registru sportu** – stretnutie s ministrom 4. 12. 2026 o 9:30 (30 min). Podklady mimo verejného repozitára (rozdielová analýza, prezentácia 18 slajdov, financovanie z eurofondov, podklad k stratégii EK). Otvorené: schváliť v analýze návrhy (kapitola „Soulad s evropskou strategií“, odsek v manažérskom zhrnutí, typy aktivít a „Sport pro všechny: co změříme a kdo to organizuje“) a potom pregenerovať PDF; rozhodnúť žiadateľa (NSA, alebo kabinet ministra na ÚV); overiť u MMR ďalšiu výzvu IROP SC 1.1; zistiť české národné kontaktné miesto HEPA.
 - [ ] **Športový pas osoby a digitálna športová žiacka knižka** – doménový popis je v `docs/domain/sport-passport.md` ako návrh. Obrazovka „Môj športový pas“ je schválená ako náčrt, telesná výchova sa eviduje za každého žiaka, dobrovoľníctvo a vzdelávanie sú v pase zo všetkých organizácií, týždne iba s telesnou výchovou sa uvádzajú zvlášť. Ostáva: odpovede právnika (otázky 1 až 7) a až potom text na web.
 - [ ] **Aktivita – vlastný záznam pohybu** – pravidlá pre `self_tracked` (zdroje, minimálne trvanie, duplicita s organizovanou aktivitou) a zladenie s indikátormi EÚ po revízii HEPA (Q-029 v `ltksolutions/activity`).
