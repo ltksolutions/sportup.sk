@@ -43,7 +43,7 @@ Z YAML sa pri release generuje:
 |---|---|---|
 | Druhy športovej činnosti | 31 druhov v 6 kategóriách | [`sport-roles.md`](sport-roles.md) |
 | Typy aktivít | 12 typov v 8 skupinách, merná jednotka | [`activities.md`](activities.md) |
-| Druhy organizácií | ~35 typov v 5 kategóriách | [`organization-types.md`](organization-types.md) |
+| Druhy organizácií | 40 typov v 5 kategóriách | [`organization-types.md`](organization-types.md) |
 | Športy | 90+ uznaných + neuznané | [`sports.md`](sports.md) |
 | Disciplíny / odvetvia | Pod-úroveň športu | [`disciplines.md`](disciplines.md) |
 | Vekové a výkonnostné kategórie | Spravujú zväzy | [`categories.md`](categories.md) |
