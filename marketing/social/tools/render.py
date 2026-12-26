@@ -557,6 +557,77 @@ def R5(o):
             body="sportup.sk/portal.html", hsize=58)
 
 
+# ══════════════════════════════════════════════════════════════════════════
+# A1 — Športový pas v mobile
+# Podklad: docs/domain/sport-passport-app.md, website/sportovy-pas.html.
+# Obrazovky sú náčrty s vymyslenými údajmi (tools/assets/pas-*.png).
+# ══════════════════════════════════════════════════════════════════════════
+def A1(o):
+    """A1 — Športový pas v mobile: pohyb pre každého, odmeny bez bodov."""
+    B.slide(f"{o}/01.png",
+            "Šport nie je len pre tých, ktorí už športujú.",
+            kicker="SportUp · časť 3 · športový pas",
+            body="Čo keby mal každý svoj športový pas v mobile? Návrh, nie hotová aplikácia.",
+            hsize=58)
+
+    B.slide(f"{o}/02.png", "Pre koho je?",
+            ex_label="Pre každého",
+            example="Kto sa dlho nehýbal — jedna prechádzka týždenne.|"
+                    "Dôchodcovia — prechádzka sa počíta ako tréning.|"
+                    "Rodičia — pas dieťaťa vedľa vlastného.|"
+                    "Registrovaní športovci — klub aj to, čo robia mimo neho.|"
+                    "Tréneri, rozhodcovia a dobrovoľníci.",
+            hsize=60)
+
+    B.slide(f"{o}/03.png", "Tri spôsoby, ako začať.",
+            ex_label="Každý si vyberie sám",
+            example="Bez aplikácie — naskenujete QR kód na ihrisku alebo trase.|"
+                    "Pas iba v telefóne — záznamy ostávajú vo vašom zariadení.|"
+                    "Overený pas — otvára výhody a započítanie do počtov obce.",
+            hsize=58)
+
+    B.slide_image(f"{o}/04.png", "Začni jednou prechádzkou.", "pas-dnes.png",
+                  caption="Náčrt obrazovky. Osoby, obec a údaje sú vymyslené.")
+
+    B.slide(f"{o}/05.png", "Odmeny bez bodov.", accent=True,
+            body="Odmeňuje sa pravidelnosť a prvý krok, nie výkon. "
+                 "Žiadne body, žiadne rebríčky ľudí.", hsize=64)
+
+    B.slide(f"{o}/06.png", "Pre mňa.", badge="01",
+            ex_label="Rytmus namiesto rekordov",
+            example="Pohyb aspoň v štyroch zo šiestich týždňov.|"
+                    "Jeden vynechaný týždeň nič nepokazí.|"
+                    "Pečiatky miest a odznak za návrat po prestávke.")
+
+    B.slide(f"{o}/07.png", "Pre nás.", badge="02",
+            ex_label="Rodina alebo partia",
+            example="Spoločný cieľ namiesto súťaže.|"
+                    "Počíta sa, že ste boli spolu, nie kto bol rýchlejší.|"
+                    "Ostatní vidia iba to, či ste sa tento týždeň hýbali.")
+
+    B.slide_image(f"{o}/08.png", "Pre miesto.", "pas-miesto.png",
+                  caption="Keď ihrisko dosiahne vyhlásený počet návštev, dostane príspevok "
+                          "na opravu. Náčrt obrazovky, miesto aj sumy sú vymyslené.")
+
+    B.slide(f"{o}/09.png", "A čo z toho má obec?",
+            ex_label="Motivácia pre samosprávu",
+            example="Titul Aktívna obec v troch stupňoch.|"
+                    "Koeficient aktivity: počet obyvateľov delený počtom aktívnych.|"
+                    "Prehľad o návštevnosti a stave miest.",
+            hsize=58)
+
+    B.slide(f"{o}/10.png", "Súkromie má v rukách človek.", badge="GDPR",
+            ex_label="Zdieľanie zapínate sami",
+            example="Po inštalácii je všetko súkromné.|"
+                    "Zdieľanie sa dá kedykoľvek vypnúť.|"
+                    "Obec vidí iba počty, a to až od 20 ľudí.",
+            hsize=58)
+
+    B.slide(f"{o}/11.png", "Pozrite si návrh športového pasu.", cta=True,
+            body="sportup.sk/sportovy-pas.html",
+            hsize=56)
+
+
 CAROUSELS = {
     # Otvárací príspevok
     "G1": ("G1-nielen-organizacie", G1),
@@ -569,6 +640,8 @@ CAROUSELS = {
     "R3": ("R3-hotel-overenie", R3),
     "R4": ("R4-prevadzkovatel", R4),
     "R5": ("R5-samosprava", R5),
+    # Časť 3 — športový pas
+    "A1": ("A1-sportovy-pas", A1),
 }
 
 

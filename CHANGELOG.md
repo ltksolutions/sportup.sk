@@ -6,6 +6,8 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Added
 
+- **Karusel A1 Športový pas** (`marketing/social/`) — 11 slidov v dvoch formátoch a PDF pre LinkedIn, texty pre LinkedIn, Facebook a Instagram. Dva slidy sú náčrty obrazoviek s vymyslenými údajmi. Návrh, termín zverejnenia nie je určený.
+- **Test oprávneného záujmu** (`docs/gdpr/legitimate-interest-test.md`) — pracovný návrh pre kluby, zväzy, súkromných organizátorov a partnerov: päť testov, pravidlá pri deťoch, spoločné záruky a päť otázok pre právnika. Scenár 04 dostal poznámku o navrhovanej zmene právneho základu.
 - **Dva pohľady na šport** (`website/index.html`, `website/aktivita.html`) — nový prvý blok úvodnej stránky: pohľad zhora (pozornosť) a pohľad zboku (vek a počet ľudí) vedľa seba, v čom je rozdiel a prečo register nemôže byť iba o registrovaných. Rozdelenie plôch je zhodné s karuselom P2. Na stránke Aktivita nahradil pohľad zboku pásovú mozaiku.
 - **Športový pas na úvodnej stránke** (`website/index.html`) — krátky blok za časťou o aktivite: pre mňa, pre nás, pre miesto, s odkazom na stránku Športový pas.
 - **Stránka Športový pas** (`website/sportovy-pas.html`) — návrh športového pasu v mobile: pre koho je, tri spôsoby, ako začať, odmeny bez bodov, šesť náčrtov obrazoviek (`website/assets/pas/`), motivácia pre obce, mestá a kraje, kto čo vidí, kto za údaje zodpovedá a kampaň Good Idea Sport Slovakia. Položka Športový pas je v menu za Aktivitou, pribudol náhľadový obrázok `og-sportovy-pas.png` a záznam v `sitemap.xml`.

@@ -132,6 +132,8 @@ Ak certifikovaná aplikácia hotela požiada o atribút mimo svojho scope (napr.
 
 ### Odvolanie súhlasu
 
+> **Návrh zmeny, neposúdený právnikom.** [Mapa právnych základov](../gdpr/legal-basis-map.md) navrhuje viesť overenie výhody ako službu na žiadosť človeka, nie na súhlase. Kým to právnik nepotvrdí, platí v tomto scenári aj v katalógu účelov súhlas.
+
 `KOM-BENEFIT-001` stojí na súhlase (`consent`). Ak osoba súhlas odvolá, generovanie tokenov pre tento účel prestane fungovať (`403`, `error_code: consent_withdrawn`), aj keď má stále platnú športovú afiliáciu.
 
 ## Test data

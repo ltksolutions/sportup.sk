@@ -51,6 +51,17 @@ uzatvára kampaň argumentom pre samosprávu, ktorá je kľúčovým partnerom.
 
 ---
 
+## Fáza 2 — športový pas
+
+| Por. | ID | Názov | Ťažisko | Primárne publikum |
+|---|---|---|---|---|
+| 1 | `A1` | Športový pas v mobile | Pohyb pre každého, odmeny bez bodov | široká verejnosť, rodičia, seniori, samospráva |
+
+Termín nie je určený. `A1` nadväzuje na `P2` (šport pre všetkých) a `R5` (samospráva).
+Pred zverejnením treba overiť podmienky používania značky Good Idea Sport Slovakia.
+
+---
+
 ## Formáty podľa siete
 
 | Kanál | Formát | Zdroj | Hashtagy |

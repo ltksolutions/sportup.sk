@@ -109,7 +109,7 @@ Test sa týka zdrojov mimo verejnej moci, teda klubov, zväzov a partnerov. Mini
 2. **Nevyhnutnosť.** Dá sa to dosiahnuť s menej údajmi? Preto idú von iba počty od 20 ľudí.
 3. **Váženie.** Čo to znamená pre človeka: čo očakáva, či ho to môže poškodiť, ako vie namietať. Pri deťoch prísnejšie.
 
-Test spíšeme po schválení modelu odmien a pôjde právnikovi spolu s ostatnými otázkami.
+Test je spísaný v [`legitimate-interest-test.md`](legitimate-interest-test.md) a pôjde právnikovi spolu s ostatnými otázkami.
 
 ## Návrhy zmien zákona
 
