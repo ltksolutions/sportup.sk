@@ -52,7 +52,7 @@ Pri pase iba v telefóne (stupeň 1) centrálna vrstva nedrží nič.
 
 ### Pilot pred zmenou zákona
 
-Kým zákon nie je, centrálna vrstva nemá o čo oprieť povinné ani plošné spracovanie. Návrh pre pilot v Novej Bani:
+Kým zákon nie je, centrálna vrstva nemá o čo oprieť povinné ani plošné spracovanie. Rozsah pilotu v Novej Bani schválil Ján Letko 26. 12. 2026:
 
 | Časť | V pilote | Základ |
 |---|---|---|
