@@ -1,0 +1,58 @@
+{
+  "$comment": "Očakávaný stav po scenári 13. Mimo účtu osoby sú iba počty a odpoveď áno alebo nie.",
+  "person_rewards": {
+    "person_id": "per-vzor-0000-4000-8000-0000000000e1",
+    "badges": [
+      "first_stamp",
+      "together",
+      "first_step",
+      "three_places",
+      "place_helper"
+    ],
+    "stamps": {
+      "collection_id": "col-vzor-0000-4000-8000-0000000000f1",
+      "count": 3,
+      "of": 10
+    },
+    "rhythm": {
+      "weeks_with_movement": 3,
+      "of_weeks": 6,
+      "met": false
+    },
+    "rhythm_verified_met": false,
+    "points": null,
+    "$comment": "Body neexistujú"
+  },
+  "place_goal_progress": {
+    "goal_id": "goal-vzor-0000-4000-8000-000000000101",
+    "verified_visits": 500,
+    "status": "reached"
+  },
+  "territory_stats": {
+    "territory_code": "vzorova",
+    "period": "2026-12",
+    "population": 2400,
+    "active_residents": 312,
+    "activity_coefficient": 7.7,
+    "first_step_completed": 41,
+    "size_group": "S2",
+    "$comment": "Koeficient = počet obyvateľov / počet aktívnych obyvateľov. Jana ešte nemá overený rytmus."
+  },
+  "benefit_verification": {
+    "offer_id": "off-vzor-0000-4000-8000-000000000301",
+    "result": true,
+    "visible_to_person": true
+  },
+  "disclosed_to_partner": {
+    "answer": true,
+    "name": false,
+    "stamp_count": false,
+    "places": false,
+    "sport": false,
+    "age": false
+  },
+  "disclosed_to_municipality": {
+    "counts_only": true,
+    "persons": false
+  }
+}

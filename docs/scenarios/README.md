@@ -18,6 +18,7 @@
 | 10 | [Žiadosť o výmaz dát](10-data-erasure-request.md) | GDPR čl. 17, čo sa zmaže, čo zostáva |
 | 11 | [Dobrovoľník — safeguarding](11-volunteer-safeguarding.md) | Dobrovoľník k maloletým, KVL-SAFEGUARDING-001, mesto ako zdroj |
 | 12 | [QR návšteva na voľne prístupnom kurte](12-qr-site-visit.md) | Checkpoint, SiteVisit, SiteFeedback, overenie polohy v telefóne, žiadne PII |
+| 13 | [Prvý krok, tri pečiatky a odmena pre miesto](13-rewards-first-step.md) | odznaky bez bodov, zbierka pečiatok, výhoda áno/nie, cieľ miesta, koeficient aktivity obce |
 
 ## Princípy formátu
 

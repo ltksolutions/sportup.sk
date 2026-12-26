@@ -69,6 +69,8 @@ SportUp.sk preto počíta pravidelnosť z pohybových aktivít jednej osoby v č
 - aspoň jedna pohybová aktivita týždenne v 4 zo 6 posledných týždňov,
 - doplnkovo minúty pohybovej aktivity týždenne v porovnaní s odporúčaním WHO.
 
+Pravidlá vlastného záznamu (`self_tracked`) a rozdiel medzi vlastným a overeným rytmom sú v [modeli odmien](../domain/entities/rewards.md#vlastný-záznam-pohybu-selfactivity).
+
 Štát a samospráva dostávajú len súhrnné údaje (podľa veku, obce, športu a typu športoviska), nie údaje o jednotlivcoch.
 
 ## Čo z aktivít vzniká

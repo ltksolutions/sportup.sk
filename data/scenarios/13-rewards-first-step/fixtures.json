@@ -1,0 +1,104 @@
+{
+  "$comment": "Vstupný stav pre scenár 13 — odmeny. Osoba, obec, miesta aj sumy sú vymyslené.",
+  "organizations": [
+    {
+      "organization_id": "org-vzor-0000-4000-8000-0000000000a1",
+      "name": "Obec Vzorová",
+      "organization_type": "obec"
+    },
+    {
+      "organization_id": "org-vzor-0000-4000-8000-0000000000a2",
+      "name": "Mestská plaváreň Vzorová",
+      "organization_type": "partner"
+    }
+  ],
+  "persons": [
+    {
+      "person_id": "per-vzor-0000-4000-8000-0000000000e1",
+      "display_name": "Jana",
+      "verification_status": "verified_by_eid",
+      "adult": true,
+      "home_municipality": "vzorova",
+      "sharing": {
+        "state_statistics": false,
+        "my_municipality": true
+      }
+    }
+  ],
+  "facilities": [
+    {
+      "facility_id": "fac-vzor-0000-4000-8000-0000000000c2",
+      "name": "Náučný chodník Háj"
+    },
+    {
+      "facility_id": "fac-vzor-0000-4000-8000-0000000000c3",
+      "name": "Ihrisko pri škole"
+    },
+    {
+      "facility_id": "fac-vzor-0000-4000-8000-0000000000c4",
+      "name": "Park"
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "col-vzor-0000-4000-8000-0000000000f1",
+      "name": "Ihriská a trasy obce Vzorová",
+      "owner_org_id": "org-vzor-0000-4000-8000-0000000000a1",
+      "facility_count": 10,
+      "status": "active"
+    }
+  ],
+  "place_goals": [
+    {
+      "goal_id": "goal-vzor-0000-4000-8000-000000000101",
+      "facility_id": "fac-vzor-0000-4000-8000-0000000000c3",
+      "declared_by_org_id": "org-vzor-0000-4000-8000-0000000000a1",
+      "purpose": "Nový povrch ihriska",
+      "target_visits": 500,
+      "verified_visits": 498,
+      "status": "announced",
+      "pledges": [
+        {
+          "funder": "Obec Vzorová",
+          "kind": "base",
+          "amount_eur": 3000
+        },
+        {
+          "funder": "kraj",
+          "kind": "match",
+          "amount_eur": 3000
+        },
+        {
+          "funder": "miestna firma",
+          "kind": "partner",
+          "amount_eur": 1000
+        }
+      ]
+    }
+  ],
+  "benefit_offers": [
+    {
+      "offer_id": "off-vzor-0000-4000-8000-000000000301",
+      "provider_org_id": "org-vzor-0000-4000-8000-0000000000a2",
+      "title": "Vstup na plaváreň za polovicu",
+      "condition": {
+        "type": "collection_stamps",
+        "collection_id": "col-vzor-0000-4000-8000-0000000000f1",
+        "min": 3
+      },
+      "audience": "adults",
+      "limit_per_person": {
+        "count": 1,
+        "per": "month"
+      },
+      "status": "active"
+    }
+  ],
+  "territory_stats": {
+    "territory_code": "vzorova",
+    "population": 2400,
+    "active_residents": 312,
+    "first_step_completed": 40,
+    "size_group": "S2"
+  }
+}

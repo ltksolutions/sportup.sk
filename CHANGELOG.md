@@ -6,6 +6,8 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Added
 
+- **Model odmien** (`docs/domain/entities/rewards.md`) — pravidlá vlastného záznamu, vlastný a overený rytmus, odznaky, zbierky pečiatok, partie, výhody od partnerov, cieľ miesta s prísľubmi, koeficient aktivity územia (počet obyvateľov / počet aktívnych obyvateľov) a kritériá titulu Aktívna obec.
+- **Scenár 13** (`docs/scenarios/13-rewards-first-step.md`, `data/scenarios/13-rewards-first-step/`) — Prvý krok, tri pečiatky, výhoda overená odpoveďou áno alebo nie a odmena pre miesto.
 - **Obrazovky aplikácie športového pasu** (`docs/domain/sport-passport-app.md`) — popis šiestich schválených obrazoviek (Dnes, Odmeny pre mňa, pre nás, pre miesto, Výhoda od partnera, Súkromie a zdieľanie), spodné menu a pravidlá obrazoviek.
 - **Športový pas v mobile – návrh** (`docs/domain/sport-passport-app.md`) — aplikácia pre každého vrátane neregistrovaných: tri stupne vstupu (bez aplikácie, pas iba v telefóne, overený pas), motivácia a odmeny bez bodov a rebríčkov (pre mňa, pre nás, pre miesto), výhody od partnerov cez overenie áno/nie, motivácia pre obce, mestá, kraje a štát (titul Aktívna obec, ligy podľa veľkosti, spolufinancovanie), nastavenia zdieľania, kostra kampane Good Idea Sport Slovakia a otvorené otázky s odporúčaniami.
 - **Materská škola v číselníku typov organizácií** (`docs/catalogs/organization-types.md`, `website/ciselniky.html`) — kód `skola_materska`; na web doplnené aj centrum voľného času, počet typov spresnený z ~35 na 40.
