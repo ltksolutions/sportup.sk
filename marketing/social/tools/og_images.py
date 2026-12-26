@@ -45,6 +45,11 @@ PAGES = {
         lead="Nie počet registrácií, ale ako pravidelne sa ľudia hýbu "
              "a ako sa skutočne využívajú športoviská.",
     ),
+    "sportovy-pas": dict(
+        eyebrow="SportUp.sk · Návrh",
+        title="Športový pas <em>v mobile</em>",
+        lead="Pohyb pre každého. Odmeny bez bodov: pre mňa, pre nás, pre miesto.",
+    ),
     "sportoviska": dict(
         eyebrow="SportUp.sk · Športoviská",
         title="Jedno športovisko, <em>jeden záznam</em>",

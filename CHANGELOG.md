@@ -6,6 +6,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Added
 
+- **Stránka Športový pas** (`website/sportovy-pas.html`) — návrh športového pasu v mobile: pre koho je, tri spôsoby, ako začať, odmeny bez bodov, šesť náčrtov obrazoviek (`website/assets/pas/`), motivácia pre obce, mestá a kraje, kto čo vidí, kto za údaje zodpovedá a kampaň Good Idea Sport Slovakia. Položka Športový pas je v menu za Aktivitou, pribudol náhľadový obrázok `og-sportovy-pas.png` a záznam v `sitemap.xml`.
 - **Rozhodnutia z 26. 12. 2026** (`NEXT.md`, model odmien, návrh kampane, mapa právnych základov) — nositeľom kampane je štát, prevádzkovateľom je ten, kto údaj vkladá, a tenkú centrálnu vrstvu má ministerstvo, pilot je Nová Baňa a Banskobystrický samosprávny kraj, aktívny obyvateľ má overený rytmus, päť veľkostných skupín obcí. V úlohách pribudla časť Osloviť.
 - **Mapa právnych základov** (`docs/gdpr/legal-basis-map.md`) — pracovný návrh: 18 spracovaní pasu, aplikácie a odmien s právnym základom dnes a po zmene zákona, rozdelenie prevádzkovateľov a sedem námetov na zmenu zákona pre ministerstvá. Neposúdené právnikom.
 - **Návrh kampane Good Idea Sport Slovakia** (`marketing/kampan/good-idea-sport-slovakia.md`) — značka a podtitul, posolstvá pre ľudí a inštitúcie, tri vlny, pilot na 12 týždňov, rok kampane, balík pre obec, kanály, meranie, riziká a otvorené otázky K-01 až K-06.
@@ -43,6 +44,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Changed
 
+- **Účely v menu** — položka sa presunula z hlavného menu do ponuky Dokumentácia. Adresa stránky `ucely.html` sa nemení.
 - **Právny postup** (`NEXT.md`, `docs/domain/sport-passport-app.md`) — právne otázky návrh neblokujú a posúdia sa na záver; právnym základom je primárne oprávnený záujem a zákonná povinnosť. Nová úloha: mapa právnych základov a návrhy zmien zákona.
 - **Otázky pre právnika v úlohách** (`NEXT.md`) — nová časť „Čaká na právnika“ s 11 otázkami k športovému pasu, výmazu údajov a QR návštevám.
 - **Úvodná stránka** (`website/index.html`) — blok „Tri strany jedného celku“ je prvý pod úvodným panelom, pred blokom o aktivitách. Na mobile je úvodný panel kratší, štyri údaje sú v dvoch stĺpcoch.
