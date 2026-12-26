@@ -6,6 +6,7 @@ Posledná revízia: 26. 12. 2026
 
 ## Rozhodnúť
 
+- [ ] **Termíny kampane na sociálnych sieťach** – všetkých osem carouselov je hotových podľa DS v2. `KALENDAR.md` určuje iba poradie, termíny zverejnenia určí Ján Letko.
 
 ## Osloviť
 
@@ -14,8 +15,6 @@ Posledná revízia: 26. 12. 2026
 - [ ] **Štát** – nositeľ kampane a prevádzkovateľ tenkej centrálnej vrstvy (rozhodnuté 26. 12. 2026), udeľovanie titulu Aktívna obec, zdroj počtu obyvateľov k 1. 1. pre koeficient aktivity, námety na zmenu zákona Z-01 až Z-07.
 - [ ] **Združenia samosprávy** – potvrdiť päť veľkostných skupín obcí a kritériá titulu.
 - [ ] **Národné športové centrum** – nadväznosť ochutnávok na Európsky týždeň športu.
-
-- [ ] **Termíny kampane na sociálnych sieťach** – všetkých osem carouselov je hotových podľa DS v2. `KALENDAR.md` určuje iba poradie, termíny zverejnenia určí Ján Letko.
 
 ## Čaká na právnika
 
