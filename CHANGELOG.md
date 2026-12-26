@@ -6,6 +6,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Added
 
+- **Návrh kampane Good Idea Sport Slovakia** (`marketing/kampan/good-idea-sport-slovakia.md`) — značka a podtitul, posolstvá pre ľudí a inštitúcie, tri vlny, pilot na 12 týždňov, rok kampane, balík pre obec, kanály, meranie, riziká a otvorené otázky K-01 až K-06.
 - **Model odmien** (`docs/domain/entities/rewards.md`) — pravidlá vlastného záznamu, vlastný a overený rytmus, odznaky, zbierky pečiatok, partie, výhody od partnerov, cieľ miesta s prísľubmi, koeficient aktivity územia (počet obyvateľov / počet aktívnych obyvateľov) a kritériá titulu Aktívna obec.
 - **Scenár 13** (`docs/scenarios/13-rewards-first-step.md`, `data/scenarios/13-rewards-first-step/`) — Prvý krok, tri pečiatky, výhoda overená odpoveďou áno alebo nie a odmena pre miesto.
 - **Obrazovky aplikácie športového pasu** (`docs/domain/sport-passport-app.md`) — popis šiestich schválených obrazoviek (Dnes, Odmeny pre mňa, pre nás, pre miesto, Výhoda od partnera, Súkromie a zdieľanie), spodné menu a pravidlá obrazoviek.

@@ -265,6 +265,8 @@ Slovenský podtitul navrhujeme doplniť, napríklad „Aktívne a zdravé Sloven
 
 Kampaň sa spustí až vtedy, keď aplikácia a QR kódy fungujú aspoň v pilotnom meste. Dovtedy sa dá hovoriť iba o koncepte.
 
+Podrobný návrh kampane (posolstvá, tri vlny, rok kampane, balík pre obec, kanály) je v [`marketing/kampan/good-idea-sport-slovakia.md`](../../marketing/kampan/good-idea-sport-slovakia.md).
+
 ## Riziká
 
 | Riziko | Opatrenie |
