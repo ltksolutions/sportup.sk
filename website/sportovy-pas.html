@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Športový pas v mobile — SportUp.sk</title>
+<meta name="description" content="Návrh športového pasu v mobile: pohyb pre každého, odmeny bez bodov pre človeka, partiu aj miesto a motivácia pre obce, mestá a kraje.">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="assets/widgets.css">
+<!-- Favicon & PWA — SportUp Brand v2.0 -->
+<link rel="icon" href="favicon/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon/su-icon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#1A2D47">
+
+<!-- Canonical -->
+<link rel="canonical" href="https://sportup.sk/sportovy-pas.html">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Športový pas v mobile — SportUp.sk">
+<meta property="og:description" content="Návrh športového pasu v mobile: pohyb pre každého, odmeny bez bodov pre človeka, partiu aj miesto a motivácia pre obce, mestá a kraje.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sk_SK">
+<meta property="og:site_name" content="SportUp.sk">
+<meta property="og:url" content="https://sportup.sk/sportovy-pas.html">
+<meta property="og:image" content="https://sportup.sk/og-sportovy-pas.png?v=20261226">
+<meta property="og:image:secure_url" content="https://sportup.sk/og-sportovy-pas.png?v=20261226">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SportUp.sk — Športový pas v mobile">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Športový pas v mobile — SportUp.sk">
+<meta name="twitter:description" content="Návrh športového pasu v mobile: pohyb pre každého, odmeny bez bodov pre človeka, partiu aj miesto a motivácia pre obce, mestá a kraje.">
+<meta name="twitter:image" content="https://sportup.sk/og-sportovy-pas.png?v=20261226">
+<meta name="twitter:image:alt" content="SportUp.sk — Športový pas v mobile">
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "SportUp.sk",
+  "alternateName": "Good Idea Sport Slovakia",
+  "url": "https://sportup.sk/",
+  "logo": "https://sportup.sk/sportup-logo.svg",
+  "description": "Otvorené riešenie pre slovenský šport a podporu cestovného ruchu — jednotný národný register osôb, organizácií, aktivít a športovísk.",
+  "sameAs": [
+    "https://github.com/ltksolutions/sportup.sk"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "sportup@ltk.solutions",
+    "contactType": "customer support",
+    "availableLanguage": ["sk", "en"]
+  }
+}
+</script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo" aria-label="SportUp — Good Idea Sport Slovakia">
+      <img src="sportup-logo.svg" alt="SportUp" width="140" height="58">
+    </a>
+    <button class="nav-toggle" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Úvod</a></li>
+      <li><a href="sportoviska.html">Športoviská</a></li>
+      <li><a href="aktivita.html">Aktivita</a></li>
+      <li><a href="sportovy-pas.html">Športový pas</a></li>
+      <li><a href="financie.html">Financie</a></li>
+      <li><a href="portal.html">Verejný portál</a></li>
+      <li><a href="priklady.html">Príklady</a></li>
+      <li class="nav-dropdown"><button class="nav-dropdown-btn" type="button" aria-expanded="false" aria-haspopup="true" data-dropdown="docs">Dokumentácia <svg class="dd-chevron" width="11" height="11" viewBox="0 0 11 11" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="1,3 5.5,8 10,3"/></svg></button><ul class="nav-dropdown-menu" role="menu"><li role="none"><a href="architektura.html" class="dd-item" role="menuitem"><span class="dd-name">Architektúra</span><span class="dd-desc">Vrstvy, event sourcing, zero-trust model</span></a></li><li role="none"><a href="domenovy-model.html" class="dd-item" role="menuitem"><span class="dd-name">Doménový model</span><span class="dd-desc">Entity, vzťahy a časová dimenzia</span></a></li><li role="none"><a href="ciselniky.html" class="dd-item" role="menuitem"><span class="dd-name">Číselníky</span><span class="dd-desc">90 športov, typy organizácií a aktivít</span></a></li><li role="none"><a href="ucely.html" class="dd-item" role="menuitem"><span class="dd-name">Účely</span><span class="dd-desc">Katalóg účelov spracovania osobných údajov</span></a></li><li role="none"><a href="integracie.html" class="dd-item" role="menuitem"><span class="dd-name">Integrácie</span><span class="dd-desc">API, MCP servery, štátne registre</span></a></li><li role="none"><a href="technologie.html" class="dd-item" role="menuitem"><span class="dd-name">Technológie</span><span class="dd-desc">Stack: Next.js, MongoDB, Node.js, OPA</span></a></li><li role="none"><a href="brand.html" class="dd-item" role="menuitem"><span class="dd-name">Brand</span><span class="dd-desc">Logo, farby, typografia a vizuálna identita</span></a></li><li role="none"><a href="brand/SportUp_Design_Manual.pdf" class="dd-item" role="menuitem" target="_blank" rel="noopener"><span class="dd-name">Design Manual ↗</span><span class="dd-desc">PDF — pravidlá používania značky v2.1</span></a></li></ul></li>
+      <li class="nav-dropdown"><button class="nav-dropdown-btn" type="button" aria-expanded="false" aria-haspopup="true" data-dropdown="ecosystem">Ekosystém <svg class="dd-chevron" width="11" height="11" viewBox="0 0 11 11" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="1,3 5.5,8 10,3"/></svg></button><ul class="nav-dropdown-menu" role="menu"><li role="none"><a href="ekosystem.html" class="dd-item" role="menuitem"><span class="dd-name">SportUp.sk</span><span class="dd-desc">Centrálny register osôb a organizácií</span></a></li><li role="none"><a href="https://activity.sportup.sk" class="dd-item" role="menuitem" target="_blank" rel="noopener"><span class="dd-name">Activity.SportUp.sk ↗</span><span class="dd-desc">Podujatia, aktivity a pohybové programy</span></a></li><li role="none"><a href="https://clubup.sk" class="dd-item" role="menuitem" target="_blank" rel="noopener"><span class="dd-name">ClubUp.sk ↗</span><span class="dd-desc">Správa klubov a oddielov</span></a></li></ul></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+      <li><a href="https://github.com/ltksolutions/sportup.sk" class="nav-github" aria-label="GitHub repozitár" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.4 3-.405 1.02.005 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <div class="hero-eyebrow">Návrh · Športový pas</div>
+    <h1>Športový pas <em>v mobile</em></h1>
+    <p class="lead"><strong>Pohyb pre každého. Nielen pre tých, ktorí už športujú.</strong> Športový pas ukáže človeku jeho vlastný šport na jednom mieste: od školského krúžku cez klub až po prechádzky v parku. Je to návrh, nie hotová aplikácia.</p>
+    <div class="hero-meta">
+      <div>Odmeňuje<span>pravidelnosť a prvý krok</span></div>
+      <div>Nemá<span>body ani rebríčky ľudí</span></div>
+      <div>Zdieľanie<span>zapínate sami</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container narrow">
+
+<section>
+<span class="section-number">01 · Pre koho</span>
+<h2>Pre koho je</h2>
+<ul>
+<li><strong>Kto sa dlho nehýbal.</strong> Malý cieľ namiesto výčitiek: jedna prechádzka týždenne, tri týždne.</li>
+<li><strong>Dôchodcovia.</strong> Prechádzka sa počíta rovnako ako tréning športovca.</li>
+<li><strong>Rodičia.</strong> Pas dieťaťa vedľa vlastného a spoločný pohyb rodiny.</li>
+<li><strong>Registrovaní športovci.</strong> Klubové záznamy sa zobrazia samy, pribudne k nim to, čo robia mimo klubu.</li>
+<li><strong>Tréneri, rozhodcovia, dobrovoľníci.</strong> Roky práce pre šport sú konečne vidieť.</li>
+</ul>
+</section>
+
+<section>
+<span class="section-number">02 · Začiatok</span>
+<h2>Tri spôsoby, ako začať</h2>
+<div class="grid cols-3">
+<div class="card"><h4>Bez aplikácie</h4><p>Naskenujete QR kód na ihrisku alebo trase. Bez mena a bez registrácie.</p></div>
+<div class="card"><h4>Pas iba v telefóne</h4><p>Záznamy, odznaky a pečiatky ostávajú vo vašom zariadení. Server o vás nevie nič.</p></div>
+<div class="card"><h4>Overený pas</h4><p>Prihlásite sa štátnym eID alebo cez svoj klub. Až tento stupeň otvára výhody a započítanie do počtov obce.</p></div>
+</div>
+</section>
+
+<section>
+<span class="section-number">03 · Záznam</span>
+<h2>Čo sa zapisuje a čo nie</h2>
+<p>Zapisuje sa, že pohyb bol, aký a približne ako dlho.</p>
+<p>Nezapisuje sa tep, váha, kalórie, trasa z GPS ani výkon. Rýchlosť a kilometre pas nezaujímajú.</p>
+</section>
+
+<section>
+<span class="section-number">04 · Odmeny</span>
+<h2>Odmeny bez bodov</h2>
+<p>Odmeňuje sa <strong>pravidelnosť a prvý krok, nie výkon</strong>. Body ani rebríčky ľudí pas nemá.</p>
+
+<h3>Pre mňa</h3>
+<ul>
+<li><strong>Rytmus:</strong> pohyb aspoň v štyroch zo šiestich týždňov. Jeden vynechaný týždeň nič nepokazí.</li>
+<li><strong>Prvý krok:</strong> trojtýždňový plán pre začínajúcich.</li>
+<li><strong>Vitaj späť:</strong> odznak za návrat po prestávke.</li>
+<li><strong>Pečiatky miest:</strong> každé miesto s QR kódom dá pečiatku, z pečiatok vznikajú zbierky.</li>
+</ul>
+
+<h3>Pre nás</h3>
+<ul>
+<li><strong>Spoločná aktivita:</strong> počíta sa, že ste boli spolu, nie kto bol rýchlejší.</li>
+<li><strong>Partia:</strong> rodina alebo priatelia so spoločným cieľom. Členovia vidia iba to, či ste sa tento týždeň hýbali.</li>
+</ul>
+
+<h3>Pre miesto</h3>
+<ul>
+<li>Obec alebo partner vopred vyhlási: keď ihrisko dosiahne daný počet overených návštev, dostane príspevok na opravu.</li>
+<li>Príspevok sa zapíše do <a href="financie.html">katalógu financií</a>, takže je verejne vidieť, kto dal, koľko a na čo.</li>
+</ul>
+
+<div class="callout">
+<h4>Výhody od partnerov</h4>
+<p>Výhodu poskytuje partner, napríklad plaváreň. Ukážete jednorazový kód a partner dostane iba odpoveď áno alebo nie. Nedozvie sa meno, miesto ani počet aktivít.</p>
+</div>
+</section>
+
+<section id="obrazovky">
+<span class="section-number">05 · Obrazovky</span>
+<h2>Ako by to vyzeralo</h2>
+<p>Šesť obrazoviek aplikácie na jednom príbehu: začiatočníčka v druhom týždni plánu Prvý krok.</p>
+<div class="screens">
+<figure><a href="assets/pas/obrazovka-1.webp"><img src="assets/pas/obrazovka-1.webp" alt="Obrazovka Dnes: plán Prvý krok, tip na najbližšie miesto a šesť kruhov rytmu" width="780" height="2164" loading="lazy" decoding="async"></a><figcaption>1 · Dnes</figcaption></figure>
+<figure><a href="assets/pas/obrazovka-2.webp"><img src="assets/pas/obrazovka-2.webp" alt="Obrazovka Odmeny pre mňa: zbierka pečiatok obce, výhoda za tri pečiatky a odznaky" width="780" height="2408" loading="lazy" decoding="async"></a><figcaption>2 · Odmeny pre mňa</figcaption></figure>
+<figure><a href="assets/pas/obrazovka-3.webp"><img src="assets/pas/obrazovka-3.webp" alt="Obrazovka Odmeny pre nás: rodinná partia a obec s titulom Aktívna obec" width="780" height="2256" loading="lazy" decoding="async"></a><figcaption>3 · Odmeny pre nás</figcaption></figure>
+<figure><a href="assets/pas/obrazovka-4.webp"><img src="assets/pas/obrazovka-4.webp" alt="Obrazovka Odmeny pre miesto: ihrisko s cieľom 500 overených návštev a príspevkami" width="780" height="2010" loading="lazy" decoding="async"></a><figcaption>4 · Odmeny pre miesto</figcaption></figure>
+<figure><a href="assets/pas/obrazovka-5.webp"><img src="assets/pas/obrazovka-5.webp" alt="Obrazovka Výhoda od partnera: jednorazový kód a zoznam toho, čo sa partner nedozvie" width="780" height="1928" loading="lazy" decoding="async"></a><figcaption>5 · Výhoda od partnera</figcaption></figure>
+<figure><a href="assets/pas/obrazovka-6.webp"><img src="assets/pas/obrazovka-6.webp" alt="Obrazovka Súkromie a zdieľanie: prepínače zdieľania, prihlásenie eID a moje údaje" width="780" height="2140" loading="lazy" decoding="async"></a><figcaption>6 · Súkromie a zdieľanie</figcaption></figure>
+</div>
+<p class="text-muted">Náčrt obrazoviek, nie fungujúca aplikácia. Osoby, obec, miesta aj sumy sú vymyslené.</p>
+</section>
+
+<section>
+<span class="section-number">06 · Samospráva</span>
+<h2>Pre obce, mestá a kraje</h2>
+<div class="grid cols-2">
+<div class="card"><h4>Titul Aktívna obec</h4><p>Tri stupne. Hodnotí sa snaha aj výsledok, výška rozpočtu nie.</p></div>
+<div class="card"><h4>Koeficient aktivity</h4><p>Počet obyvateľov delený počtom aktívnych obyvateľov. Hovorí, na koľko obyvateľov pripadá jeden aktívny, a dá sa porovnať medzi obcami rôznej veľkosti.</p></div>
+<div class="card"><h4>Prehľad o miestach</h4><p>Návštevnosť, hodnotenie a nahlásené poruchy.</p></div>
+<div class="card"><h4>Balík pre obec</h4><p>Tabuľky s QR kódom, plagáty a texty do obecných médií.</p></div>
+</div>
+<p>Obec vidí iba počty, a to až od 20 ľudí. Jednotlivé osoby nevidí nikdy.</p>
+</section>
+
+<section>
+<span class="section-number">07 · Ochrana údajov</span>
+<h2>Kto čo vidí</h2>
+<p>Po inštalácii je všetko súkromné. Zdieľanie zapínate sami a kedykoľvek ho vypnete.</p>
+<ul>
+<li><strong>Vy:</strong> všetko.</li>
+<li><strong>Partia:</strong> iba či ste sa tento týždeň hýbali.</li>
+<li><strong>Partner:</strong> odpoveď áno alebo nie.</li>
+<li><strong>Obec a kraj:</strong> súhrnné počty.</li>
+<li><strong>Štát:</strong> štatistiku s kódom namiesto mena, iba ak ju zapnete.</li>
+</ul>
+<p>Záznam s kódom je stále osobný údaj. Je to <strong>pseudonymizácia, nie anonymizácia</strong>.</p>
+</section>
+
+<section>
+<span class="section-number">08 · Zodpovednosť</span>
+<h2>Kto za údaje zodpovedá</h2>
+<p>Navrhujeme jednoduché pravidlo: <strong>kto údaj vkladá, ten zaň zodpovedá.</strong> Mesto za svoje podujatia a miesta, klub za svojich členov, škola za telesnú výchovu.</p>
+<p>Spoločná ostáva iba tenká vrstva: účty, vlastné záznamy a počty za územie. Navrhujeme, aby ju mal štát. Vyžaduje to zmenu zákona.</p>
+</section>
+
+<section>
+<span class="section-number">09 · Kampaň</span>
+<h2>Good Idea Sport Slovakia</h2>
+<p>Aplikácia sama ľudí nerozhýbe. Navrhujeme k nej kampaň <strong>Good Idea Sport Slovakia</strong> s myšlienkou <strong>pre mňa, pre nás, pre miesto</strong> a výzvou <strong>začni jednou prechádzkou</strong>.</p>
+<p>Kampaň stojí na miestach, kde sa ľudia hýbu, a na médiách obcí. Spustí sa až vtedy, keď aplikácia funguje aspoň v jednom meste.</p>
+</section>
+
+<section>
+<span class="section-number">10 · Stav</span>
+<h2>Čo je hotové a čo nie</h2>
+<p>Hotový je návrh: dátový model, pravidlá odmien, obrazovky a kampaň. Aplikácia neexistuje a pilot sa nezačal. Právne otázky posúdi právnik a časť návrhu závisí od zmeny zákona.</p>
+</section>
+
+<section>
+<span class="section-number">Zdroje</span>
+<h2>Podrobnosti</h2>
+<ul>
+<li>Návrh aplikácie a odmien — <a href="https://github.com/ltksolutions/sportup.sk/blob/main/docs/domain/sport-passport-app.md" target="_blank" rel="noopener">dokumentácia na GitHube</a></li>
+<li>Dátový model odmien a koeficient aktivity — <a href="https://github.com/ltksolutions/sportup.sk/blob/main/docs/domain/entities/rewards.md" target="_blank" rel="noopener">dokumentácia na GitHube</a></li>
+<li>Ako vzniká záznam o pohybe — <a href="aktivita.html">Aktivita</a></li>
+</ul>
+</section>
+
+</div>
+</main>
+
+<footer>
+<div class="footer-inner">
+<div>
+<div class="footer-brand"><em>Sport</em>UP<span class="footer-tld">.sk</span></div>
+<div class="footer-slogan">Good Idea Sport Slovakia</div>
+<div>Otvorené riešenie pre šport a cestovný ruch · verzia 0.1</div>
+</div>
+<div>
+<div style="margin-bottom: 0.3rem;"><a href="index.html">Úvod</a> · <a href="architektura.html">Architektúra</a> · <a href="kontakt.html">Kontakt</a></div>
+<div>Ján Letko · <a href="mailto:sportup@ltk.solutions">sportup@ltk.solutions</a></div>
+</div>
+</div>
+</footer>
+
+<script src="script.js"></script>
+<script src="assets/widgets.js"></script>
+</body>
+</html>

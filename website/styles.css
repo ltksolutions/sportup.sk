@@ -1242,6 +1242,17 @@ hr { border: none; border-top: 1px solid var(--border); margin: 3rem 0; }
   text-transform: uppercase;
 }
 
+/* Náčrty obrazoviek aplikácie (sportovy-pas.html) */
+.screens { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); margin: var(--space-8) 0; }
+.screens figure { margin: 0; padding: 0; background: none; border: 0; border-radius: 0; overflow: visible; }
+.screens a { display: block; border-radius: var(--radius-md); }
+.screens img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--radius-md); }
+.screens figcaption { margin-top: var(--space-2); font-size: 14px; line-height: 20px; }
+@media (max-width: 800px) {
+  .screens { display: flex; gap: var(--space-4); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: var(--space-3); }
+  .screens figure { flex: 0 0 78%; max-width: 320px; scroll-snap-align: start; }
+}
+
 @media print {
   .nav, footer, .nav-toggle { display: none; }
   body { background: white; color: black; }
