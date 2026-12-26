@@ -57,6 +57,15 @@ Konkrétne scenáre pre všetky typy osôb a organizácií v športe.
 | `R4` | `R4-prevadzkovatel` | Prevádzkovatelia športovísk a hál | 9 |
 | `R5` | `R5-samosprava` | Mesto, obec a VÚC | 9 |
 
+### Časť 3 — Športový pas
+Podklad: [`website/sportovy-pas.html`](../../website/sportovy-pas.html)
+
+Pas v mobile pre každého vrátane ľudí, ktorí dnes nešportujú. Návrh, nie hotová aplikácia.
+
+| ID | Priečinok | Názov | Slidov |
+|---|---|---|---|
+| `A1` | `A1-sportovy-pas` | Športový pas v mobile | 11 |
+
 ---
 
 ## Formáty a kanály
