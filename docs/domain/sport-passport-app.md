@@ -292,7 +292,7 @@ Ján Letko 25. 12. 2026 súhlasil s odporúčaniami. Otázky A-06 až A-11 čaka
 - Kde bude potrebná zmena zákona, osloví sa príslušné ministerstvo.
 - Dobrovoľné kroky človeka (zapnúť zdieľanie s partiou, ukázať kód partnerovi) ostávajú jeho vlastnou voľbou bez ohľadu na právny základ.
 
-Čo treba pri tom strážiť: oprávnený záujem sa podľa § 13 ods. 1 písm. f) zákona č. 18/2018 Z. z. nevzťahuje na orgány verejnej moci pri plnení ich úloh a pri deťoch má menšiu váhu. Ak bude prevádzkovateľom štát, bude základom zákon. Mapa právnych základov a zoznam navrhovaných zmien zákona sú samostatná úloha v `NEXT.md`.
+Čo treba pri tom strážiť: oprávnený záujem sa podľa § 13 ods. 1 písm. f) zákona č. 18/2018 Z. z. nevzťahuje na orgány verejnej moci pri plnení ich úloh a pri deťoch má menšiu váhu. Ak bude prevádzkovateľom štát, bude základom zákon. Mapa právnych základov a zoznam navrhovaných zmien zákona sú v [`../gdpr/legal-basis-map.md`](../gdpr/legal-basis-map.md).
 
 | Č. | Otázka | Odporúčanie | Stav |
 |---|---|---|---|
