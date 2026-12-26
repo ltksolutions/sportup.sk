@@ -2,11 +2,19 @@
 
 Krátky zoznam toho, čo je rozrobené alebo čaká na rozhodnutie. Pravdou je `git log`; pred tvrdením „toto je otvorené“ over, či sa to medzitým nevyriešilo. Hotové položky sa odtiaľto mažú a zapisujú do `CHANGELOG.md` a devlogu (`docs/devlog/`).
 
-Posledná revízia: 25. 12. 2026
+Posledná revízia: 26. 12. 2026
 
 ## Rozhodnúť
 
 - [ ] **Termíny kampane na sociálnych sieťach** – všetkých osem carouselov je hotových podľa DS v2. `KALENDAR.md` určuje iba poradie, termíny zverejnenia určí Ján Letko.
+
+## Osloviť
+
+- [ ] **Ministerstvo zahraničných vecí** – podmienky používania značky Good Idea Slovakia pre názov Good Idea Sport Slovakia. Pred tvorbou vizuálov (rozhodol Ján Letko 26. 12. 2026).
+- [ ] **Mesto Nová Baňa a Banskobystrický samosprávny kraj** – pilot, prípadne celý okres Žarnovica (vybral Ján Letko 26. 12. 2026). Zatiaľ neoslovené.
+- [ ] **Štát** – nositeľ kampane a prevádzkovateľ tenkej centrálnej vrstvy (rozhodnuté 26. 12. 2026), udeľovanie titulu Aktívna obec, zdroj počtu obyvateľov k 1. 1. pre koeficient aktivity, námety na zmenu zákona Z-01 až Z-07.
+- [ ] **Združenia samosprávy** – potvrdiť päť veľkostných skupín obcí a kritériá titulu.
+- [ ] **Národné športové centrum** – nadväznosť ochutnávok na Európsky týždeň športu.
 
 ## Čaká na právnika
 
@@ -46,10 +54,10 @@ Podklad s 18 otázkami je pripravený od 25. 12. 2026 mimo verejného repozitár
 
 ## Rozpracované
 
-- [ ] **Kampaň Good Idea Sport Slovakia** – návrh v `marketing/kampan/good-idea-sport-slovakia.md`: posolstvá pre ľudí a inštitúcie, tri vlny (pilot, kraj, Slovensko), rok kampane, balík pre obec, kanály, meranie koeficientom aktivity. Ostáva: schválenie Jánom, otázky K-01 až K-06, osloviť ministerstvo zahraničných vecí pre značku a Národné športové centrum pre Európsky týždeň športu, naceniť náklady. Ďalší krok: mapa právnych základov, potom text na web.
-- [ ] **Model odmien** – návrh v `docs/domain/entities/rewards.md` a scenár 13. Obsahuje pravidlá vlastného záznamu, odznaky, zbierky, partie, výhody, cieľ miesta, koeficient aktivity (počet obyvateľov / počet aktívnych obyvateľov, určil Ján Letko 26. 12. 2026) a kritériá titulu Aktívna obec. Ostáva: otázky R-01 až R-05, prahy po pilote.
-- [ ] **Mapa právnych základov a návrhy zmien zákona** – pre každé spracovanie údajov v pase a aplikácii určiť, kto ho robí a na akom základe (primárne oprávnený záujem a zákonná povinnosť), a zostaviť zoznam zmien zákona pre ministerstvá. Pozor: oprávnený záujem podľa § 13 ods. 1 písm. f) zákona č. 18/2018 Z. z. neplatí pre orgány verejnej moci pri plnení ich úloh a zákonná povinnosť musí byť ustanovená zákonom (§ 13 ods. 2).
-- [ ] **Športový pas v mobile** – návrh v `docs/domain/sport-passport-app.md` schválil Ján Letko 25. 12. 2026 ako smer: jedna spoločná aplikácia s Activity, odmeny bez bodov (pre mňa, pre nás, pre miesto), motivácia pre obce, mestá, kraje a štát, kampaň Good Idea Sport Slovakia. Ostáva: overiť podmienky používania značky Good Idea Slovakia, vybrať pilotné mesto a kraj, dohodnúť titul Aktívna obec so štátom a samosprávou, dokončiť riešenie a kampaň, potom text na web. Právne otázky 12 až 18 sa posúdia na záver. Náčrt šiestich obrazoviek je schválený a opísaný v návrhu.
+- [ ] **Kampaň Good Idea Sport Slovakia** – návrh v `marketing/kampan/good-idea-sport-slovakia.md`: posolstvá pre ľudí a inštitúcie, tri vlny (pilot, kraj, Slovensko), rok kampane, balík pre obec, kanály, meranie koeficientom aktivity. Ján Letko 26. 12. 2026 rozhodol: nositeľom je štát, kampaň sa začne až po pilote, tvárou sú obyčajní ľudia. Ostáva: podtitul (K-02), poradie krajov (K-06), naceniť náklady. Ďalší krok: text na web.
+- [ ] **Model odmien** – návrh v `docs/domain/entities/rewards.md` a scenár 13. Obsahuje pravidlá vlastného záznamu, odznaky, zbierky, partie, výhody, cieľ miesta, koeficient aktivity (počet obyvateľov / počet aktívnych obyvateľov, určil Ján Letko 26. 12. 2026) a kritériá titulu Aktívna obec. Ján Letko 26. 12. 2026 súhlasil s odporúčaniami R-01 až R-05: aktívny obyvateľ má overený rytmus, deti sa počítajú so súhlasom zákonného zástupcu, päť veľkostných skupín. Ostáva: prahy titulu po pilote.
+- [ ] **Mapa právnych základov a návrhy zmien zákona** – pracovný návrh v `docs/gdpr/legal-basis-map.md`: 18 spracovaní s právnym základom dnes a po zmene zákona, dva varianty prevádzkovateľa, sedem námetov na zmenu zákona (Z-01 až Z-07). Rozhodnuté 26. 12. 2026: kto údaj vkladá, ten zaň zodpovedá; tenkú centrálnu vrstvu má ministerstvo. Rozsah pilotu pred zmenou zákona je schválený: stupne 0 a 1 a údaje mesta, klubov a škôl naplno, stupeň 2 iba pre dobrovoľníkov. Ostáva: test oprávneného záujmu pre kluby a partnerov, posúdenie právnikom na záver.
+- [ ] **Športový pas v mobile** – návrh v `docs/domain/sport-passport-app.md` schválil Ján Letko 25. 12. 2026 ako smer: jedna spoločná aplikácia s Activity, odmeny bez bodov (pre mňa, pre nás, pre miesto), motivácia pre obce, mestá, kraje a štát, kampaň Good Idea Sport Slovakia. Pilot: Nová Baňa a Banskobystrický samosprávny kraj. Ostáva: text na web; oslovenia sú v časti Osloviť. Právne otázky 12 až 18 sa posúdia na záver. Náčrt šiestich obrazoviek je schválený a opísaný v návrhu.
 - [ ] **ČR – nadstavba Národního registru sportu** – stretnutie s ministrom 4. 12. 2026 o 9:30 (30 min). Podklady mimo verejného repozitára (rozdielová analýza, prezentácia 18 slajdov, financovanie z eurofondov, podklad k stratégii EK). Otvorené: schváliť v analýze návrhy (kapitola „Soulad s evropskou strategií“, odsek v manažérskom zhrnutí, typy aktivít a „Sport pro všechny: co změříme a kdo to organizuje“) a potom pregenerovať PDF; rozhodnúť žiadateľa (NSA, alebo kabinet ministra na ÚV); overiť u MMR ďalšiu výzvu IROP SC 1.1; zistiť české národné kontaktné miesto HEPA.
 - [ ] **Športový pas osoby a digitálna športová žiacka knižka** – doménový popis je v `docs/domain/sport-passport.md` ako návrh. Obrazovka „Môj športový pas“ je schválená ako náčrt, telesná výchova sa eviduje za každého žiaka, dobrovoľníctvo a vzdelávanie sú v pase zo všetkých organizácií, týždne iba s telesnou výchovou sa uvádzajú zvlášť. Ostáva: text na web. Právne otázky 1 až 7 sa posúdia na záver.
 - [ ] **Aktivita – vlastný záznam pohybu** – pravidlá pre `self_tracked` (zdroje, minimálne trvanie, duplicita s organizovanou aktivitou) a zladenie s indikátormi EÚ po revízii HEPA (Q-029 v `ltksolutions/activity`).

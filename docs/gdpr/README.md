@@ -87,5 +87,6 @@ allow {
 
 - ADR-0003 — Granulárny consent
 - [`purpose-catalogue.md`](purpose-catalogue.md) — kompletný katalóg
+- [`legal-basis-map.md`](legal-basis-map.md) — mapa právnych základov pre športový pas, aplikáciu a odmeny (pracovný návrh)
 - [`data-subject-rights.md`](data-subject-rights.md) — práva dotknutej osoby
 - [`../architecture/policy-engine.md`](../architecture/policy-engine.md) — technická implementácia
