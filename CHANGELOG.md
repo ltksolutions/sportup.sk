@@ -6,6 +6,8 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Added
 
+- **Dva pohľady na šport** (`website/index.html`, `website/aktivita.html`) — nový prvý blok úvodnej stránky: pohľad zhora (pozornosť) a pohľad zboku (vek a počet ľudí) vedľa seba, v čom je rozdiel a prečo register nemôže byť iba o registrovaných. Rozdelenie plôch je zhodné s karuselom P2. Na stránke Aktivita nahradil pohľad zboku pásovú mozaiku.
+- **Športový pas na úvodnej stránke** (`website/index.html`) — krátky blok za časťou o aktivite: pre mňa, pre nás, pre miesto, s odkazom na stránku Športový pas.
 - **Stránka Športový pas** (`website/sportovy-pas.html`) — návrh športového pasu v mobile: pre koho je, tri spôsoby, ako začať, odmeny bez bodov, šesť náčrtov obrazoviek (`website/assets/pas/`), motivácia pre obce, mestá a kraje, kto čo vidí, kto za údaje zodpovedá a kampaň Good Idea Sport Slovakia. Položka Športový pas je v menu za Aktivitou, pribudol náhľadový obrázok `og-sportovy-pas.png` a záznam v `sitemap.xml`.
 - **Rozhodnutia z 26. 12. 2026** (`NEXT.md`, model odmien, návrh kampane, mapa právnych základov) — nositeľom kampane je štát, prevádzkovateľom je ten, kto údaj vkladá, a tenkú centrálnu vrstvu má ministerstvo, pilot je Nová Baňa a Banskobystrický samosprávny kraj, aktívny obyvateľ má overený rytmus, päť veľkostných skupín obcí. V úlohách pribudla časť Osloviť.
 - **Mapa právnych základov** (`docs/gdpr/legal-basis-map.md`) — pracovný návrh: 18 spracovaní pasu, aplikácie a odmien s právnym základom dnes a po zmene zákona, rozdelenie prevádzkovateľov a sedem námetov na zmenu zákona pre ministerstvá. Neposúdené právnikom.
@@ -64,6 +66,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Fixed
 
+- **Prekrývajúce sa značky na mape portálu** (`website/assets/widgets.js`) — miesta, ktoré sú na mape bližšie než šírka značky, sa rozostúpia do mriežky okolo skutočnej polohy. Súradnice sa nemenia a po priblížení sa značky vrátia na svoje miesto.
 - **Karusel R1, slide 5** (`marketing/social/`) — „Tri účely“ namiesto „Tri súhlasy“. Súhlas je iba pri fotografiách, registrácia je zmluvná a výskum je verejná úloha.
 - **Pseudonymizácia, nie anonymizácia** (web, `docs/`, `data/scenarios/10-data-erasure-request/`) — „anonymizované“ nahradili súhrnné, pseudonymizované alebo údaje bez osobných údajov podľa toho, o čo ide. Pri výmaze sa meno vo výsledkoch nahrádza kódom, event je `PersonalDataPseudonymized`. Scenár 01: výskum je verejná úloha, nie súhlas, kód účelu je `VYS-DEMOGRAFIA-001`.
 - **Mapa portálu na mobile a tablete** (`website/assets/widgets.css`) — značky na mape boli zvisle roztiahnuté, lebo dostali najmenšiu výšku tlačidiel 44 px. Držia si tvar 30 × 30 px a dotyková plocha okolo nich má 44 px. Tlačidlá priblíženia a zatvorenie bubliny majú 44 × 44 px a bublina už nie je pod ovládaním mapy.
