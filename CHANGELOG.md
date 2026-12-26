@@ -6,8 +6,8 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Added
 
-- **Rozhodnutia z 26. 12. 2026** (`NEXT.md`, model odmien, návrh kampane, mapa právnych základov) — nositeľom kampane je štát, pilot je Nová Baňa a Banskobystrický samosprávny kraj, aktívny obyvateľ má overený rytmus, päť veľkostných skupín obcí. V úlohách pribudla časť Osloviť.
-- **Mapa právnych základov** (`docs/gdpr/legal-basis-map.md`) — pracovný návrh: 18 spracovaní pasu, aplikácie a odmien s právnym základom dnes a po zmene zákona, dva varianty prevádzkovateľa a šesť námetov na zmenu zákona pre ministerstvá. Neposúdené právnikom.
+- **Rozhodnutia z 26. 12. 2026** (`NEXT.md`, model odmien, návrh kampane, mapa právnych základov) — nositeľom kampane je štát, prevádzkovateľom je ten, kto údaj vkladá, a tenkú centrálnu vrstvu má ministerstvo, pilot je Nová Baňa a Banskobystrický samosprávny kraj, aktívny obyvateľ má overený rytmus, päť veľkostných skupín obcí. V úlohách pribudla časť Osloviť.
+- **Mapa právnych základov** (`docs/gdpr/legal-basis-map.md`) — pracovný návrh: 18 spracovaní pasu, aplikácie a odmien s právnym základom dnes a po zmene zákona, rozdelenie prevádzkovateľov a sedem námetov na zmenu zákona pre ministerstvá. Neposúdené právnikom.
 - **Návrh kampane Good Idea Sport Slovakia** (`marketing/kampan/good-idea-sport-slovakia.md`) — značka a podtitul, posolstvá pre ľudí a inštitúcie, tri vlny, pilot na 12 týždňov, rok kampane, balík pre obec, kanály, meranie, riziká a otvorené otázky K-01 až K-06.
 - **Model odmien** (`docs/domain/entities/rewards.md`) — pravidlá vlastného záznamu, vlastný a overený rytmus, odznaky, zbierky pečiatok, partie, výhody od partnerov, cieľ miesta s prísľubmi, koeficient aktivity územia (počet obyvateľov / počet aktívnych obyvateľov) a kritériá titulu Aktívna obec.
 - **Scenár 13** (`docs/scenarios/13-rewards-first-step.md`, `data/scenarios/13-rewards-first-step/`) — Prvý krok, tri pečiatky, výhoda overená odpoveďou áno alebo nie a odmena pre miesto.

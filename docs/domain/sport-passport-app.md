@@ -299,7 +299,7 @@ Ján Letko 25. 12. 2026 súhlasil s odporúčaniami. Otázky A-06 až A-11 čaka
 | A-01 | Jedna aplikácia pre ľudí, alebo dve. | Rozhodnuté 25. 12. 2026: jedna spoločná aplikácia s Activity. | — |
 | A-02 | Odmeny bez bodov, alebo s bodmi. | Bez bodov. Zbierajú sa odznaky, pečiatky a míľniky. | rozhodnuté: bez bodov |
 | A-03 | Značka kampane. | Good Idea Sport Slovakia so slovenským podtitulom. Najprv overiť podmienky používania značky. | rozhodnuté; ministerstvo zahraničných vecí oslovíme pred tvorbou vizuálov |
-| A-04 | Kto aplikáciu prevádzkuje a kto platí príspevky. | Prevádzkuje ju ten, kto prevádzkuje SportUp. Príspevok platí ten, kto ho vyhlásil. SportUp peniaze nedrží. | rozhodnuté ako zásada; prevádzkovateľ SportUp nie je určený |
+| A-04 | Kto aplikáciu prevádzkuje a kto platí príspevky. | Prevádzkuje ju ten, kto prevádzkuje SportUp. Príspevok platí ten, kto ho vyhlásil. SportUp peniaze nedrží. | rozhodnuté 26. 12. 2026: kto údaj vkladá, ten zaň zodpovedá; tenkú centrálnu vrstvu má ministerstvo zodpovedné za šport ([mapa právnych základov](../gdpr/legal-basis-map.md)) |
 | A-05 | Prah 20 ľudí pre súhrnné počty a šesť týždňov pre odznak Vitaj späť. | Ponechať pre pilot a po ňom vyhodnotiť. | rozhodnuté pre pilot |
 | A-06 | Môže byť výhoda naviazaná na údaj o pohybe bez toho, aby spochybnila dobrovoľnosť súhlasu. | Výhodu viazať na rytmus, nie na zdieľanie údajov. Rytmus sa počíta aj bez súhlasu so štatistikou. | čaká na právnika |
 | A-07 | Výhody od zdravotných poisťovní a zamestnávateľov. | Do posúdenia ich nezaradiť do pilotu. Začať s obcami a miestnymi partnermi. | čaká na právnika |
