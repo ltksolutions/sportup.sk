@@ -158,7 +158,7 @@ Snaha, teda to, čo obec môže ovplyvniť sama:
 Výsledok:
 
 - overený pohyb na miestach obce v prepočte na obyvateľa,
-- počet ľudí s rytmom, ktorí si obec zvolili ako svoju,
+- počet aktívnych obyvateľov, teda ľudí s overeným rytmom, ktorí si obec zvolili ako svoju; porovnáva sa **koeficientom aktivity** (počet obyvateľov / počet aktívnych obyvateľov, čím nižší, tým lepšie),
 - počet ľudí, ktorí dokončili Prvý krok.
 
 Titul sa nedá kúpiť. Výška rozpočtu ani výška investície sa nehodnotí.
@@ -315,6 +315,8 @@ Ján Letko 25. 12. 2026 súhlasil s odporúčaniami. Otázky A-06 až A-11 čaka
 
 - [`sport-passport.md`](sport-passport.md) — športový pas osoby a žiacka knižka
 - [`entities/site-visit.md`](entities/site-visit.md), [ADR-0004](../architecture/decisions/0004-qr-site-visits.md) — QR návštevy
+- [`entities/rewards.md`](entities/rewards.md) — dátový model odmien, pravidlá vlastného záznamu, koeficient aktivity a kritériá titulu
+- [`../scenarios/13-rewards-first-step.md`](../scenarios/13-rewards-first-step.md) — ukážkový scenár odmien
 - [`../catalogs/activities.md`](../catalogs/activities.md) — typy aktivít a `self_tracked`
 - [Scenár 04](../scenarios/04-commercial-verification.md) — overenie bez osobných údajov
 - [`entities/person.md`](entities/person.md) — stav overenia totožnosti

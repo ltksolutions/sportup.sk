@@ -1,0 +1,158 @@
+{
+  "$comment": "Očakávaná sekvencia eventov pre scenár 13 — odmeny. Eventy cieľa miesta nenesú žiadnu osobu.",
+  "events": [
+    {
+      "event_type": "SelfActivityRecorded",
+      "aggregate": "Person",
+      "aggregate_id": "per-vzor-0000-4000-8000-0000000000e1",
+      "occurred_at": "2026-12-12T12:00:00Z",
+      "data": {
+        "activity_id": "act-vzor-0000-4000-8000-000000000201",
+        "source": "qr_checkin",
+        "movement_kind": "walk",
+        "occurred_on": "2026-12-12",
+        "duration_band": "30_60",
+        "facility_id": "fac-vzor-0000-4000-8000-0000000000c2",
+        "verified": true,
+        "together": false
+      }
+    },
+    {
+      "event_type": "BadgeAwarded",
+      "aggregate": "Person",
+      "aggregate_id": "per-vzor-0000-4000-8000-0000000000e1",
+      "occurred_at": "2026-12-12T12:00:00Z",
+      "data": {
+        "badge_code": "first_stamp"
+      }
+    },
+    {
+      "event_type": "SelfActivityRecorded",
+      "aggregate": "Person",
+      "aggregate_id": "per-vzor-0000-4000-8000-0000000000e1",
+      "occurred_at": "2026-12-19T12:00:00Z",
+      "data": {
+        "activity_id": "act-vzor-0000-4000-8000-000000000202",
+        "source": "qr_checkin",
+        "movement_kind": "walk",
+        "occurred_on": "2026-12-19",
+        "duration_band": "30_60",
+        "facility_id": "fac-vzor-0000-4000-8000-0000000000c3",
+        "verified": true,
+        "together": true
+      }
+    },
+    {
+      "event_type": "BadgeAwarded",
+      "aggregate": "Person",
+      "aggregate_id": "per-vzor-0000-4000-8000-0000000000e1",
+      "occurred_at": "2026-12-19T12:00:00Z",
+      "data": {
+        "badge_code": "together"
+      }
+    },
+    {
+      "event_type": "PlaceGoalProgressed",
+      "aggregate": "PlaceGoal",
+      "aggregate_id": "goal-vzor-0000-4000-8000-000000000101",
+      "occurred_at": "2026-12-19T12:00:00Z",
+      "data": {
+        "verified_visits": 499
+      }
+    },
+    {
+      "event_type": "SelfActivityRecorded",
+      "aggregate": "Person",
+      "aggregate_id": "per-vzor-0000-4000-8000-0000000000e1",
+      "occurred_at": "2026-12-26T12:00:00Z",
+      "data": {
+        "activity_id": "act-vzor-0000-4000-8000-000000000203",
+        "source": "qr_checkin",
+        "movement_kind": "walk",
+        "occurred_on": "2026-12-26",
+        "duration_band": "30_60",
+        "facility_id": "fac-vzor-0000-4000-8000-0000000000c4",
+        "verified": true,
+        "together": false
+      }
+    },
+    {
+      "event_type": "BadgeAwarded",
+      "aggregate": "Person",
+      "aggregate_id": "per-vzor-0000-4000-8000-0000000000e1",
+      "occurred_at": "2026-12-26T12:00:00Z",
+      "data": {
+        "badge_code": "first_step"
+      }
+    },
+    {
+      "event_type": "BadgeAwarded",
+      "aggregate": "Person",
+      "aggregate_id": "per-vzor-0000-4000-8000-0000000000e1",
+      "occurred_at": "2026-12-26T12:00:00Z",
+      "data": {
+        "badge_code": "three_places"
+      }
+    },
+    {
+      "event_type": "VerificationTokenIssued",
+      "aggregate": "Person",
+      "aggregate_id": "per-vzor-0000-4000-8000-0000000000e1",
+      "occurred_at": "2026-12-26T15:00:00Z",
+      "data": {
+        "purpose": "KOM-BENEFIT-001",
+        "offer_id": "off-vzor-0000-4000-8000-000000000301",
+        "valid_until": "2026-12-26T15:05:00Z"
+      }
+    },
+    {
+      "event_type": "VerificationPerformed",
+      "aggregate": "Person",
+      "aggregate_id": "per-vzor-0000-4000-8000-0000000000e1",
+      "occurred_at": "2026-12-26T15:01:00Z",
+      "data": {
+        "purpose": "KOM-BENEFIT-001",
+        "offer_id": "off-vzor-0000-4000-8000-000000000301",
+        "verifier_organization_id": "org-vzor-0000-4000-8000-0000000000a2",
+        "attributes_disclosed": [
+          "benefit_condition_met"
+        ],
+        "data_form": "boolean_only_no_pii"
+      }
+    },
+    {
+      "event_type": "PlaceGoalProgressed",
+      "aggregate": "PlaceGoal",
+      "aggregate_id": "goal-vzor-0000-4000-8000-000000000101",
+      "occurred_at": "2026-12-27T10:00:00Z",
+      "data": {
+        "verified_visits": 500
+      }
+    },
+    {
+      "event_type": "PlaceGoalReviewStarted",
+      "aggregate": "PlaceGoal",
+      "aggregate_id": "goal-vzor-0000-4000-8000-000000000101",
+      "occurred_at": "2026-12-27T10:00:00Z",
+      "data": {}
+    },
+    {
+      "event_type": "PlaceGoalReached",
+      "aggregate": "PlaceGoal",
+      "aggregate_id": "goal-vzor-0000-4000-8000-000000000101",
+      "occurred_at": "2026-12-28T09:00:00Z",
+      "data": {
+        "verified_visits": 500
+      }
+    },
+    {
+      "event_type": "BadgeAwarded",
+      "aggregate": "Person",
+      "aggregate_id": "per-vzor-0000-4000-8000-0000000000e1",
+      "occurred_at": "2026-12-28T12:00:00Z",
+      "data": {
+        "badge_code": "place_helper"
+      }
+    }
+  ]
+}

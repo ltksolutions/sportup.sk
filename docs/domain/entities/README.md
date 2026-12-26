@@ -15,5 +15,6 @@
 | Document | [`document.md`](document.md) |
 | EventParticipation | [`event-participation.md`](event-participation.md) |
 | Checkpoint, SiteVisit, SiteFeedback | [`site-visit.md`](site-visit.md) |
+| Odmeny: odznak, pečiatka, zbierka, partia, výhoda, cieľ miesta, titul obce | [`rewards.md`](rewards.md) |
 
 Vyššia úroveň v [`../README.md`](../README.md).
