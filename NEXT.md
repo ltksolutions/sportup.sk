@@ -12,6 +12,8 @@ Posledná revízia: 25. 12. 2026
 
 Podklad s 18 otázkami je pripravený od 25. 12. 2026 mimo verejného repozitára. Odoslanie zabezpečí Ján Letko. Po odpovediach zapracovať do uvedených dokumentov.
 
+**Postup** (rozhodol Ján Letko 26. 12. 2026): riešenie aj kampane sa navrhujú do konca, otvorené právne otázky návrh neblokujú. Právnici sa vyjadria na záver. Kde bude potrebná zmena zákona, osloví sa príslušné ministerstvo. Právnym základom je primárne oprávnený záujem a zákonná povinnosť.
+
 **Športový pas a deti** (`docs/domain/sport-passport.md`)
 
 - [ ] 1. Na akom právnom základe môže škola zapisovať športové aktivity žiaka a kto je prevádzkovateľom údajov (P-01).
@@ -44,11 +46,12 @@ Podklad s 18 otázkami je pripravený od 25. 12. 2026 mimo verejného repozitár
 
 ## Rozpracované
 
-- [ ] **Športový pas v mobile** – návrh v `docs/domain/sport-passport-app.md` schválil Ján Letko 25. 12. 2026 ako smer: jedna spoločná aplikácia s Activity, odmeny bez bodov (pre mňa, pre nás, pre miesto), motivácia pre obce, mestá, kraje a štát, kampaň Good Idea Sport Slovakia. Ostáva: overiť podmienky používania značky Good Idea Slovakia, vybrať pilotné mesto a kraj, dohodnúť titul Aktívna obec so štátom a samosprávou, odpovede právnika (otázky 12 až 18) a až potom text na web. Náčrt šiestich obrazoviek je schválený a opísaný v návrhu.
+- [ ] **Mapa právnych základov a návrhy zmien zákona** – pre každé spracovanie údajov v pase a aplikácii určiť, kto ho robí a na akom základe (primárne oprávnený záujem a zákonná povinnosť), a zostaviť zoznam zmien zákona pre ministerstvá. Pozor: oprávnený záujem podľa § 13 ods. 1 písm. f) zákona č. 18/2018 Z. z. neplatí pre orgány verejnej moci pri plnení ich úloh a zákonná povinnosť musí byť ustanovená zákonom (§ 13 ods. 2).
+- [ ] **Športový pas v mobile** – návrh v `docs/domain/sport-passport-app.md` schválil Ján Letko 25. 12. 2026 ako smer: jedna spoločná aplikácia s Activity, odmeny bez bodov (pre mňa, pre nás, pre miesto), motivácia pre obce, mestá, kraje a štát, kampaň Good Idea Sport Slovakia. Ostáva: overiť podmienky používania značky Good Idea Slovakia, vybrať pilotné mesto a kraj, dohodnúť titul Aktívna obec so štátom a samosprávou, dokončiť riešenie a kampaň, potom text na web. Právne otázky 12 až 18 sa posúdia na záver. Náčrt šiestich obrazoviek je schválený a opísaný v návrhu.
 - [ ] **ČR – nadstavba Národního registru sportu** – stretnutie s ministrom 4. 12. 2026 o 9:30 (30 min). Podklady mimo verejného repozitára (rozdielová analýza, prezentácia 18 slajdov, financovanie z eurofondov, podklad k stratégii EK). Otvorené: schváliť v analýze návrhy (kapitola „Soulad s evropskou strategií“, odsek v manažérskom zhrnutí, typy aktivít a „Sport pro všechny: co změříme a kdo to organizuje“) a potom pregenerovať PDF; rozhodnúť žiadateľa (NSA, alebo kabinet ministra na ÚV); overiť u MMR ďalšiu výzvu IROP SC 1.1; zistiť české národné kontaktné miesto HEPA.
-- [ ] **Športový pas osoby a digitálna športová žiacka knižka** – doménový popis je v `docs/domain/sport-passport.md` ako návrh. Obrazovka „Môj športový pas“ je schválená ako náčrt, telesná výchova sa eviduje za každého žiaka, dobrovoľníctvo a vzdelávanie sú v pase zo všetkých organizácií, týždne iba s telesnou výchovou sa uvádzajú zvlášť. Ostáva: odpovede právnika (otázky 1 až 7) a až potom text na web.
+- [ ] **Športový pas osoby a digitálna športová žiacka knižka** – doménový popis je v `docs/domain/sport-passport.md` ako návrh. Obrazovka „Môj športový pas“ je schválená ako náčrt, telesná výchova sa eviduje za každého žiaka, dobrovoľníctvo a vzdelávanie sú v pase zo všetkých organizácií, týždne iba s telesnou výchovou sa uvádzajú zvlášť. Ostáva: text na web. Právne otázky 1 až 7 sa posúdia na záver.
 - [ ] **Aktivita – vlastný záznam pohybu** – pravidlá pre `self_tracked` (zdroje, minimálne trvanie, duplicita s organizovanou aktivitou) a zladenie s indikátormi EÚ po revízii HEPA (Q-029 v `ltksolutions/activity`).
-- [ ] **Osobné aktivity – QR návštevy: otvorené otázky** – dátový model je v ADR-0004 (`docs/architecture/decisions/0004-qr-site-visits.md`). Ostáva: odpovede právnika (otázky 9 až 11), overenie hranice presnosti GPS (100 m) v teréne, prahy pre nezvyčajné výkyvy a overenie odkazu na platbu.
+- [ ] **Osobné aktivity – QR návštevy: otvorené otázky** – dátový model je v ADR-0004 (`docs/architecture/decisions/0004-qr-site-visits.md`). Ostáva: overenie hranice presnosti GPS (100 m) v teréne, prahy pre nezvyčajné výkyvy a overenie odkazu na platbu.
 - [ ] **Aktivita – definícia pravidelnosti** – na webe a v číselníku uvedená ako príklad (aspoň 1 pohybová aktivita týždenne v 4 zo 6 týždňov); presnú definíciu určí štát so zväzmi (Q-028 v `ltksolutions/activity`).
 
 ## Fáza 1 – prázdne miesta v dokumentácii

@@ -38,6 +38,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Changed
 
+- **Právny postup** (`NEXT.md`, `docs/domain/sport-passport-app.md`) — právne otázky návrh neblokujú a posúdia sa na záver; právnym základom je primárne oprávnený záujem a zákonná povinnosť. Nová úloha: mapa právnych základov a návrhy zmien zákona.
 - **Otázky pre právnika v úlohách** (`NEXT.md`) — nová časť „Čaká na právnika“ s 11 otázkami k športovému pasu, výmazu údajov a QR návštevám.
 - **Úvodná stránka** (`website/index.html`) — blok „Tri strany jedného celku“ je prvý pod úvodným panelom, pred blokom o aktivitách. Na mobile je úvodný panel kratší, štyri údaje sú v dvoch stĺpcoch.
 - **Carousely podľa Design Systemu v2, časť 2** (`marketing/social/`) — `G1`, `P1` a `R1`–`R5` sú pregenerované v novom vzhľade. Opravené texty: šport pre všetkých namiesto „voľnočasový“, tvrdenie NKÚ s rokom 2021 a odkazom na zdroj, súhrnné údaje bez mien namiesto „anonymné“, vypustené neoverené „polovica informácií“ a veta „nejde o náhradu, ale o doplnenie“. `G1` má novú snímku portálu. Kalendár kampane určuje iba poradie, bez dátumov.
