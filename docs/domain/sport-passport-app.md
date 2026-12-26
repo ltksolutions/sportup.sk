@@ -1,6 +1,6 @@
 # Športový pas v mobile: aplikácia pre každého, motivácia a odmeny
 
-> **Návrh schválený Jánom Letkom 25. 12. 2026** ako smer ďalšej práce. Nadväzuje na [športový pas osoby](sport-passport.md). Je to koncept, nie hotová aplikácia. Právne otázky nie sú posúdené právnikom a sú zhrnuté na konci.
+> **Návrh schválený Jánom Letkom 25. 12. 2026** ako smer ďalšej práce. Nadväzuje na [športový pas osoby](sport-passport.md). Je to koncept, nie hotová aplikácia. Právne otázky nie sú posúdené právnikom a sú zhrnuté na konci. Návrh neblokujú, posúdia sa na záver.
 
 ## Zámer
 
@@ -282,6 +282,15 @@ Kampaň sa spustí až vtedy, keď aplikácia a QR kódy fungujú aspoň v pilot
 ## Rozhodnutia a otvorené otázky
 
 Ján Letko 25. 12. 2026 súhlasil s odporúčaniami. Otázky A-06 až A-11 čakajú na právnika, dovtedy platí odporúčaný postup.
+
+**Právny postup** (rozhodol Ján Letko 26. 12. 2026):
+
+- Riešenie aj kampaň sa navrhujú do konca. Právnici sa vyjadria na záver.
+- Právnym základom je primárne **oprávnený záujem** a **zákonná povinnosť**.
+- Kde bude potrebná zmena zákona, osloví sa príslušné ministerstvo.
+- Dobrovoľné kroky človeka (zapnúť zdieľanie s partiou, ukázať kód partnerovi) ostávajú jeho vlastnou voľbou bez ohľadu na právny základ.
+
+Čo treba pri tom strážiť: oprávnený záujem sa podľa § 13 ods. 1 písm. f) zákona č. 18/2018 Z. z. nevzťahuje na orgány verejnej moci pri plnení ich úloh a pri deťoch má menšiu váhu. Ak bude prevádzkovateľom štát, bude základom zákon. Mapa právnych základov a zoznam navrhovaných zmien zákona sú samostatná úloha v `NEXT.md`.
 
 | Č. | Otázka | Odporúčanie | Stav |
 |---|---|---|---|
