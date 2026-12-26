@@ -75,7 +75,7 @@ Body ani virtuálnu menu nenavrhujeme. Okolo bodov, ktoré sa dajú vymeniť, vz
 - **Rytmus.** Šesť kruhov z pasu. Rytmus má ten, kto sa hýbal aspoň v 4 zo 6 posledných týždňov. Jeden vynechaný týždeň ho nepokazí. Je to tá istá pravidelnosť, ktorú sleduje štát, takže človek aj štatistika hovoria rovnakou rečou.
 - **Prvý krok.** Trojtýždňový plán pre začínajúcich: jeden pohyb týždenne. Aplikácia ponúkne najbližšie miesto z katalógu športovísk a najbližšie podujatie pre verejnosť. Za dokončenie je prvý odznak.
 - **Vitaj späť.** Odznak za návrat po prestávke dlhšej ako šesť týždňov. Návrat má väčšiu váhu než dlhá séria, lebo je ťažší.
-- **Pečiatky miest.** Každé miesto s QR kódom dá do pasu pečiatku, podobne ako turistické známky. Pečiatky tvoria zbierky: ihriská môjho mesta, cyklotrasy okresu, plavárne kraja, vrcholy pohoria. Zbierky zostavuje obec, kraj alebo organizácia cestovného ruchu.
+- **Pečiatky miest.** Každé miesto s QR kódom dá do pasu pečiatku, podobne ako turistické známky. Pečiatky tvoria zbierky: ihriská môjho mesta, cyklotrasy okresu, plavárne kraja, vrcholy pohoria. Zbierky zostavuje obec, kraj alebo organizácia cestovného ruchu. Prvá výhoda môže prísť už za prvé tri pečiatky, aby ju začiatočník získal skôr než rytmus.
 - **Ochutnávky.** Odznak za prvú skúsenosť s novým športom. Kluby a obce môžu vypísať otvorenú hodinu pre verejnosť. Pre klub je to nábor, pre človeka cesta z neregistrovaného pohybu do klubu.
 - **Poďakovanie.** Roky a hodiny v role trénera, rozhodcu či dobrovoľníka. Raz ročne poďakovanie od organizácie, pre ktorú človek pracoval.
 - **Môj rok v pohybe.** Súkromný ročný súhrn v decembri: miesta, športy, týždne s rytmom. Kto chce, uloží si ho ako obrázok a pošle ďalej sám.
@@ -214,6 +214,28 @@ Záznamy, ktoré zapísal klub alebo škola, sa riadia vlastnými pravidlami a t
 Rozhodnutie Jána Letka z 25. 12. 2026: pre ľudí bude **jedna spoločná aplikácia** s Activity.SportUp. Obsahuje pas, QR kódy, odmeny, overenie pre partnerov aj osobnú časť Activity.
 
 Scenár 04 ju pracovne volá SportUp-mobil. Odborná práca klubov ostáva v ClubUp a do pasu sa dostáva cez rozhranie. Technicky stačí na začiatok webová aplikácia v telefóne (PWA), ako odporúča otvorená otázka Q-024 v Activity.
+
+## Obrazovky aplikácie
+
+Náčrt šiestich obrazoviek schválil Ján Letko 25. 12. 2026. Návrh je pre mobil od 390 px, dotykové ciele majú aspoň 44 px. Je to náčrt konceptu, nie hotová aplikácia.
+
+Spodné menu má päť položiek: **Dnes, Odmeny, Spolu, Miesta, Pas**. Pas je obrazovka „Môj športový pas“ z [popisu pasu](sport-passport.md#obrazovka-môj-športový-pas) a patria k nemu aj nastavenia.
+
+| Obrazovka | Čo ukazuje |
+|---|---|
+| 1. Dnes | plán Prvý krok s tromi týždňami, tip na najbližšie miesto, tlačidlá Naskenovať QR kód a Zapísať pohyb ručne, šesť kruhov rytmu, podujatia a ochutnávky v okolí |
+| 2. Odmeny pre mňa | zbierka pečiatok obce, výhoda za prvé tri pečiatky a za celú zbierku, odznaky získané aj rozpracované, Môj rok v pohybe |
+| 3. Odmeny pre nás | partia s cieľom týždňa a tým, kto sa už hýbal; obec so stupňom titulu, počtom ľudí s rytmom, míľnikom, ligou a okresným derby |
+| 4. Odmeny pre miesto | pečiatka miesta, cieľ v počte overených návštev, príspevky obce, kraja a partnera miesta, stav miesta a nahlásené poruchy |
+| 5. Výhoda od partnera | jednorazový kód s krátkou platnosťou, zoznam toho, čo sa partner nedozvie, ďalšie výhody v okolí |
+| 6. Súkromie a zdieľanie | prepínače zdieľania, prihlásenie štátnym eID a prevzaté údaje, moja obec, prehľad overení, stiahnutie a zmazanie vlastných údajov |
+
+Pravidlá obrazoviek:
+
+- Každá odmena ukazuje aj to, čo ešte chýba. Rozpracovaný odznak je obrys s počtom, napríklad 2 zo 4 týždňov.
+- Kde sa počíta spoločenstvo, je na obrazovke veta, že počty sú súhrnné a prečo je v nich človek započítaný.
+- Pri výhode je vždy vidieť, kto ju poskytuje a čo sa partner nedozvie.
+- Obrazovka Dnes nikdy nevyčíta. Pri prázdnom týždni ponúkne najmenší možný krok.
 
 ## Rozsah po krokoch
 
