@@ -848,6 +848,8 @@
     // ── Reálna mapa (MapLibre GL + OSM) s fallbackom na schematické pozadie ──
     let mapObj = null;
     let markerObjs = [];
+    let pointMarkers = [];
+    let spreadBound = false;
     let mapReady = false;
     let mapTried = false;
 
@@ -918,7 +920,7 @@
     }
     function placeMatchMarkers() {
       markerObjs.forEach((mk) => mk.remove());
-      markerObjs = [];
+      markerObjs = []; pointMarkers = [];
       if (hoverPopup) { hoverPopup.remove(); hoverPopup = null; }
       if (clickPopup) { clickPopup.remove(); clickPopup = null; }
       MATCHES.forEach((m) => {
@@ -971,7 +973,7 @@
     }
     function placeCampMarkers() {
       markerObjs.forEach((mk) => mk.remove());
-      markerObjs = [];
+      markerObjs = []; pointMarkers = [];
       if (hoverPopup) { hoverPopup.remove(); hoverPopup = null; }
       if (clickPopup) { clickPopup.remove(); clickPopup = null; }
       CAMPS.forEach((c) => {
@@ -1036,6 +1038,7 @@
     function placeMarkers() {
       markerObjs.forEach((m) => m.remove());
       markerObjs = [];
+      pointMarkers = [];
       if (hoverPopup) { hoverPopup.remove(); hoverPopup = null; }
       if (clickPopup) { clickPopup.remove(); clickPopup = null; }
       POINTS.forEach((p) => {
@@ -1068,6 +1071,7 @@
           .setLngLat([p.lng, p.lat])
           .addTo(mapObj);
         markerObjs.push(mk);
+        pointMarkers.push({ mk: mk, lng: p.lng, lat: p.lat });
       });
       // stred — Nová Baňa
       const cEl = document.createElement('div');
@@ -1078,6 +1082,45 @@
       // Nastav výrez tak, aby boli vidno VŠETKY body naraz (vrátane centra).
       // Funguje aj keď pribudnú ďalšie body — netreba ručne ladiť zoom.
       fitToPoints();
+      spreadMarkers();
+      if (!spreadBound) { spreadBound = true; mapObj.on('zoomend', spreadMarkers); }
+    }
+
+    // Miesta, ktoré sú na mape bližšie než šírka značky, sa rozostúpia do strán.
+    // Súradnice sa nemenia, posúva sa iba značka na obrazovke.
+    function spreadMarkers() {
+      if (!mapObj || !pointMarkers.length) return;
+      const NEAR = 48, STEP_PX = 32;
+      const pts = pointMarkers.map((m) => mapObj.project([m.lng, m.lat]));
+      const group = pointMarkers.map(() => -1);
+      const groups = [];
+      pts.forEach((p, i) => {
+        if (group[i] !== -1) return;
+        const g = [i]; group[i] = groups.length;
+        for (let k = 0; k < g.length; k++) {
+          pts.forEach((q, j) => {
+            if (group[j] === -1 && Math.hypot(q.x - pts[g[k]].x, q.y - pts[g[k]].y) < NEAR) { group[j] = groups.length; g.push(j); }
+          });
+        }
+        groups.push(g);
+      });
+      groups.forEach((g) => {
+        if (g.length === 1) { pointMarkers[g[0]].mk.setOffset([0, 0]); return; }
+        // Mriežka okolo ťažiska skupiny: riadky podľa polohy zhora nadol, v riadku zľava doprava.
+        const cols = Math.ceil(Math.sqrt(g.length));
+        const rows = Math.ceil(g.length / cols);
+        const cx = g.reduce((s, i) => s + pts[i].x, 0) / g.length;
+        const cy = g.reduce((s, i) => s + pts[i].y, 0) / g.length;
+        g.sort((a, b) => pts[a].y - pts[b].y);
+        for (let r = 0; r < rows; r++) {
+          const row = g.slice(r * cols, (r + 1) * cols).sort((a, b) => pts[a].x - pts[b].x);
+          row.forEach((i, n) => {
+            const x = cx + (n - (row.length - 1) / 2) * STEP_PX;
+            const y = cy + (r - (rows - 1) / 2) * STEP_PX;
+            pointMarkers[i].mk.setOffset([x - pts[i].x, y - pts[i].y]);
+          });
+        }
+      });
     }
 
     function fitToPoints() {
