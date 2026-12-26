@@ -262,7 +262,7 @@ Zdroj počtu obyvateľov treba určiť spolu so štátom.
 | `S4` | 20 001 až 50 000 |
 | `S5` | nad 50 000 |
 
-Skupiny potvrdí samospráva (otázka A-13). Liga porovnáva koeficient iba v rámci skupiny a okresu.
+Päť skupín schválil Ján Letko 26. 12. 2026. Potvrdiť ich má ešte samospráva (otázka A-13). Liga porovnáva koeficient iba v rámci skupiny a okresu.
 
 ## Titul Aktívna obec (`TerritoryTitle`)
 
@@ -288,7 +288,7 @@ Titul sa udeľuje na rok. Hodnotí sa osem kritérií, každé je splnené alebo
 - Výška rozpočtu ani investície nie je kritériom. Titul sa nedá kúpiť.
 - Kritériá sa zverejnia vopred na celý rok a počas roka sa nemenia.
 - Malá obec získa prvý stupeň iba snahou, bez ohľadu na počty.
-- Prahy sú návrh. Nastavia sa podľa údajov z pilotu.
+- Prahy sú pracovný návrh. Nastavia sa podľa údajov z pilotu (rozhodnuté 26. 12. 2026).
 
 | Pole `TerritoryTitle` | Typ | Popis |
 |---|---|---|
@@ -328,12 +328,14 @@ Titul sa udeľuje na rok. Hodnotí sa osem kritérií, každé je splnené alebo
 - Titul nie je jediným kritériom v dotačnej výzve.
 - Nič sa nedá previesť na iného človeka ani vymeniť.
 
-## Otvorené
+## Rozhodnutia
 
-| # | Otázka | Odporúčanie |
+Ján Letko 26. 12. 2026 súhlasil so všetkými odporúčaniami.
+
+| # | Otázka | Rozhodnutie |
 |---|---|---|
-| R-01 | Má sa do aktívnych obyvateľov počítať `rhythm_verified`, alebo `rhythm`? | `rhythm_verified`. Počet sa používa na porovnanie obcí a titul, preto musí byť overiteľný. |
-| R-02 | Odkiaľ sa berie počet obyvateľov a ku ktorému dňu? | Z úradnej štatistiky k 1. 1., určiť so štátom. |
+| R-01 | Má sa do aktívnych obyvateľov počítať `rhythm_verified`, alebo `rhythm`? | Iba overený rytmus (`rhythm_verified`). Počet sa používa na porovnanie obcí a titul, preto musí byť overiteľný. |
+| R-02 | Odkiaľ sa berie počet obyvateľov a ku ktorému dňu? | Z úradnej štatistiky k 1. 1.; zdroj treba dohodnúť so štátom. |
 | R-03 | Majú sa do počtu aktívnych obyvateľov dostať aj deti? | Áno, ak prepínač zapne zákonný zástupca. Počet detí sa zvlášť nezverejňuje. |
 | R-04 | Prahy kritérií titulu. | Nastaviť po pilote podľa skutočných údajov. |
 | R-05 | Môže stupeň 1 získať výhodu bez účtu? | Nie v pilote. Overenie bez servera by sa dalo obísť. |

@@ -27,6 +27,12 @@ Preto rozhoduje, **kto je prevádzkovateľom**:
 
 **Odporúčanie:** pilot pripraviť vo variante A a súčasne pripraviť návrhy zmien zákona pre variant B. Návrh je postavený tak, aby prechod z A na B nemenil to, čo vidí človek.
 
+**Stav po 26. 12. 2026:** nositeľom kampane je štát (rozhodol Ján Letko). Kto bude prevádzkovateľom údajov v pilote, je otvorené. Odporúčanie:
+
+- **Prevádzkovateľ údajov** má byť neutrálny subjekt bez obchodného záujmu na údajoch, napríklad združenie, v ktorom sú mesto, kraj a športové organizácie. Obchodná spoločnosť sa o oprávnený záujem opiera ťažšie a zásada „odmena nie je cenou za údaje“ by pri nej bola menej dôveryhodná.
+- **Technický dodávateľ** je samostatná rola. Pracuje ako sprostredkovateľ podľa pokynov prevádzkovateľa a nemá k údajom vlastné práva. Pri verejných zdrojoch ho vyberá obstarávanie.
+- Autor konceptu a dodávateľ pilotu nemá byť zároveň prevádzkovateľom údajov.
+
 ## Mapa spracovaní
 
 „Dnes“ znamená pilot vo variante A. „Cieľ“ je stav po zmene zákona.

@@ -76,10 +76,12 @@ Všetko sú súhrnné počty. Východiskové hodnoty dnes nepoznáme, zmeria ich
 
 ## Tri vlny
 
+Pilot vybral Ján Letko 26. 12. 2026: **mesto Nová Baňa a Banskobystrický samosprávny kraj**, prípadne celý okres Žarnovica. Mesto ani kraj zatiaľ oslovené neboli.
+
 | Vlna | Kde | Čo musí fungovať | Čo kampaň robí |
 |---|---|---|---|
-| 1. Pilot | jedno mesto | QR kódy, pas, Prvý krok, pečiatky, odznaky | miestna kampaň, 12 týždňov |
-| 2. Kraj | pilotný kraj a prvé obce mimo neho | partie, cieľ obce, prehľad pre samosprávu, prvé ciele miest | balík pre obec, prvé tituly |
+| 1. Pilot | Nová Baňa, prípadne okres Žarnovica | QR kódy, pas, Prvý krok, pečiatky, odznaky | miestna kampaň, 12 týždňov |
+| 2. Kraj | Banskobystrický kraj a prvé obce mimo neho | partie, cieľ obce, prehľad pre samosprávu, prvé ciele miest | balík pre obec, prvé tituly |
 | 3. Slovensko | všetky kraje | výhody, spolufinancovanie, ligy, štafeta krajov | celoštátna kampaň s ročným kalendárom |
 
 ### Pilot: 12 týždňov v jednom meste
@@ -197,16 +199,18 @@ Príspevky pre miesta a výhody nie sú nákladom kampane. Platí ich ten, kto i
 | kampaň osloví iba športujúcich | hlavná výzva aj fotografie mieria na neaktívnych |
 | súťaž s existujúcimi kampaňami | spojiť sa s nimi pred spustením |
 
-## Otvorené
+## Rozhodnutia a otvorené otázky
 
-| # | Otázka | Odporúčanie |
+Stav po rozhodnutiach Jána Letka z 26. 12. 2026.
+
+| # | Otázka | Stav |
 |---|---|---|
-| K-01 | Dá sa použiť značka Good Idea Sport Slovakia? | Osloviť ministerstvo zahraničných vecí pred tvorbou vizuálov. |
-| K-02 | Slovenský podtitul. | „Aktívne a zdravé Slovensko“. Pred použitím overiť, že názov nikto nepoužíva. |
-| K-03 | Kto je nositeľom kampane. | Štát so záštitou, výkon s partnermi zo samosprávy. Ide spolu s otázkou, kto prevádzkuje SportUp. |
-| K-04 | Kedy sa kampaň začne. | Až po pilote. Celoštátny rok začať v marci témou Prvý krok. |
-| K-05 | Tvár kampane. | Obyčajní ľudia z pilotného mesta. Známy športovec iba ako ten, kto pozýva. |
-| K-06 | Poradie krajov v štafete. | Dohodnúť s krajmi; začať pilotným krajom. |
+| K-01 | Dá sa použiť značka Good Idea Sport Slovakia? | Rozhodnuté: ministerstvo zahraničných vecí oslovíme pred tvorbou vizuálov. Úloha je v `NEXT.md`. |
+| K-02 | Slovenský podtitul. | Otvorené. Návrh: „Aktívne a zdravé Slovensko“. Pred použitím overiť, že názov nikto nepoužíva. |
+| K-03 | Kto je nositeľom kampane. | Rozhodnuté: štát. |
+| K-04 | Kedy sa kampaň začne. | Rozhodnuté: až po pilote, celoštátny rok sa začne v marci témou Prvý krok. |
+| K-05 | Tvár kampane. | Rozhodnuté: obyčajní ľudia z pilotného mesta. Známy športovec iba ako ten, kto pozýva. |
+| K-06 | Poradie krajov v štafete. | Otvorené. Dohodnúť s krajmi; začať pilotným krajom, teda Banskobystrickým. |
 
 ## Zdroje
 

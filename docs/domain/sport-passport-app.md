@@ -298,7 +298,7 @@ Ján Letko 25. 12. 2026 súhlasil s odporúčaniami. Otázky A-06 až A-11 čaka
 |---|---|---|---|
 | A-01 | Jedna aplikácia pre ľudí, alebo dve. | Rozhodnuté 25. 12. 2026: jedna spoločná aplikácia s Activity. | — |
 | A-02 | Odmeny bez bodov, alebo s bodmi. | Bez bodov. Zbierajú sa odznaky, pečiatky a míľniky. | rozhodnuté: bez bodov |
-| A-03 | Značka kampane. | Good Idea Sport Slovakia so slovenským podtitulom. Najprv overiť podmienky používania značky. | rozhodnuté; ostáva overiť podmienky používania značky |
+| A-03 | Značka kampane. | Good Idea Sport Slovakia so slovenským podtitulom. Najprv overiť podmienky používania značky. | rozhodnuté; ministerstvo zahraničných vecí oslovíme pred tvorbou vizuálov |
 | A-04 | Kto aplikáciu prevádzkuje a kto platí príspevky. | Prevádzkuje ju ten, kto prevádzkuje SportUp. Príspevok platí ten, kto ho vyhlásil. SportUp peniaze nedrží. | rozhodnuté ako zásada; prevádzkovateľ SportUp nie je určený |
 | A-05 | Prah 20 ľudí pre súhrnné počty a šesť týždňov pre odznak Vitaj späť. | Ponechať pre pilot a po ňom vyhodnotiť. | rozhodnuté pre pilot |
 | A-06 | Môže byť výhoda naviazaná na údaj o pohybe bez toho, aby spochybnila dobrovoľnosť súhlasu. | Výhodu viazať na rytmus, nie na zdieľanie údajov. Rytmus sa počíta aj bez súhlasu so štatistikou. | čaká na právnika |
@@ -308,9 +308,9 @@ Ján Letko 25. 12. 2026 súhlasil s odporúčaniami. Otázky A-06 až A-11 čaka
 | A-10 | Pas iba v telefóne: je prevádzkovateľ aplikácie prevádzkovateľom údajov? | Navrhnúť stupeň 1 tak, aby server nedostal nič o osobe. | čaká na právnika |
 | A-11 | Príspevok pre miesto a spolufinancovanie z verejných zdrojov. | Začať s príspevkami obcí zo schváleného rozpočtu a so sponzormi. Spolufinancovanie štátu až po posúdení. | čaká na právnika a štát |
 | A-12 | Kto udeľuje titul Aktívna obec a kto schvaľuje kritériá. | Štát spolu so združeniami samosprávy, kritériá zverejniť vopred na rok. | rozhodnuté ako zásada; treba dohodu so štátom a samosprávou |
-| A-13 | Veľkostné skupiny pre ligy obcí. | Štyri až päť skupín podľa počtu obyvateľov, určiť so samosprávou. | rozhodnuté; skupiny určiť so samosprávou |
+| A-13 | Veľkostné skupiny pre ligy obcí. | Štyri až päť skupín podľa počtu obyvateľov, určiť so samosprávou. | rozhodnuté 26. 12. 2026: päť skupín podľa [modelu odmien](entities/rewards.md); potvrdiť so samosprávou |
 | A-14 | Ako sa človek priradí k obci. | Pri eID predvyplniť podľa trvalého pobytu, inak vlastnou voľbou. Jedna obec, zmena najviac raz za rok. | rozhodnuté |
-| A-15 | Pilotné mesto a pilotný kraj. | Mesto s hustou sieťou voľne prístupných miest a ochotnou radnicou. | kritérium rozhodnuté; mesto a kraj treba vybrať |
+| A-15 | Pilotné mesto a pilotný kraj. | Mesto s hustou sieťou voľne prístupných miest a ochotnou radnicou. | rozhodnuté 26. 12. 2026: Nová Baňa a Banskobystrický samosprávny kraj, prípadne okres Žarnovica; mesto a kraj treba osloviť |
 | A-16 | Ktoré údaje sa pri prihlásení cez eID smú prevziať z registra a na akom základe. | Iba totožnosť, rok narodenia a obec trvalého pobytu. Adresu nie. | čaká na právnika |
 
 ## Referencie
