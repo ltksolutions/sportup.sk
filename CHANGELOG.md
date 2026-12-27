@@ -6,6 +6,7 @@ Tento súbor sleduje významné zmeny v projekte. Formát je založený na [Keep
 
 ### Added
 
+- **Dependabot** (`.github/dependabot.yml`) — raz mesačne pripraví PR s aktualizáciou GitHub Actions. Nič sa nezlučuje samo.
 - **Karusel A1 Športový pas** (`marketing/social/`) — 11 slidov v dvoch formátoch a PDF pre LinkedIn, texty pre LinkedIn, Facebook a Instagram. Dva slidy sú náčrty obrazoviek s vymyslenými údajmi. Návrh, termín zverejnenia nie je určený.
 - **Test oprávneného záujmu** (`docs/gdpr/legitimate-interest-test.md`) — pracovný návrh pre kluby, zväzy, súkromných organizátorov a partnerov: päť testov, pravidlá pri deťoch, spoločné záruky a päť otázok pre právnika. Scenár 04 dostal poznámku o navrhovanej zmene právneho základu.
 - **Dva pohľady na šport** (`website/index.html`, `website/aktivita.html`) — nový prvý blok úvodnej stránky: pohľad zhora (pozornosť) a pohľad zboku (vek a počet ľudí) vedľa seba, v čom je rozdiel a prečo register nemôže byť iba o registrovaných. Rozdelenie plôch je zhodné s karuselom P2. Na stránke Aktivita nahradil pohľad zboku pásovú mozaiku.
